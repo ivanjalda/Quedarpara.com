@@ -342,7 +342,14 @@ footer a:hover{color:var(--txt)}
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>
 /* ===== AJUSTES ===== */
-var FIREBASE_CONFIG = null;          // se rellena al crear el proyecto gratuito de Firebase
+var FIREBASE_CONFIG = {               // proyecto gratuito de Firebase (plan Spark)
+  apiKey: "AIzaSyB6gNsE3lGo2p0f7XlN9DUnTkscDDj6ZVw",
+  authDomain: "quedarpara.firebaseapp.com",
+  projectId: "quedarpara",
+  storageBucket: "quedarpara.firebasestorage.app",
+  messagingSenderId: "677794495766",
+  appId: "1:677794495766:web:e8324185c1aaceffcc2437"
+};
 var ENLACE_PAGO = "";                // enlace de pago de Stripe (solo con permiso del dueño)
 var DUENO = "community16jalda@gmail.com";
 
