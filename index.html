@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>QuedarPara · Encuentra gente para quedar hoy</title>
+<meta name="description" content="Quedar para correr, para salir de fiesta, para cenar, para hablar o para conocer gente. Elige tu plan, apúntate y encuentra gente de tu ciudad que quiere lo mismo.">
+<meta name="theme-color" content="#0b0b12">
+<meta property="og:title" content="QuedarPara · ¿Para qué quieres quedar hoy?">
+<meta property="og:description" content="Deporte, fiesta, planes locos, grupos de apoyo y citas. Gente de tu ciudad con tu mismo plan.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff3d7f'/%3E%3Cstop offset='1' stop-color='%23ff9a3d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ccircle cx='24' cy='28' r='9' fill='%23fff'/%3E%3Ccircle cx='40' cy='28' r='9' fill='%23fff' fill-opacity='.75'/%3E%3Cpath d='M14 50c2-8 8-11 10-11s8 3 10 11zM30 50c2-8 8-11 10-11s8 3 10 11z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"QuedarPara","url":"https://quedarpara.com/","email":"community16jalda@gmail.com","parentOrganization":{"@type":"Organization","name":"Community16 LLC"}}
+</script>
+<style>
+:root{
+  --bg:#0b0b12;--bg2:#12121c;--card:#171724;--line:#262638;--txt:#f3f3f8;--mut:#9a9ab3;
+  --a1:#ff3d7f;--a2:#ff9a3d;--ok:#2fd48a;--gold:#ffc94d;
+  --grad:linear-gradient(135deg,var(--a1),var(--a2));
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--txt);font-family:Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0}
+input,select,textarea{font-family:inherit}
+.wrap{width:100%;max-width:1400px;margin:0 auto;padding:0 16px}
+
+/* cabecera */
+header{position:sticky;top:0;z-index:40;background:rgba(11,11,18,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;letter-spacing:-.5px}
+.logo svg{width:36px;height:36px}
+.logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.actions{display:flex;gap:8px;align-items:center}
+.btn{padding:10px 18px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .15s,opacity .15s}
+.btn:active{transform:scale(.97)}
+.btn-main{background:var(--grad);color:#fff;box-shadow:0 6px 24px rgba(255,61,127,.35)}
+.btn-ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+.btn-gold{background:linear-gradient(135deg,#ffd66b,#ff9a3d);color:#1a1205}
+.chip-premium{display:none;align-items:center;gap:6px;background:rgba(255,201,77,.12);color:var(--gold);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+
+/* portada */
+.hero{padding:40px 0 18px;text-align:center}
+.hero h1{font-size:clamp(30px,5vw,56px);line-height:1.05;font-weight:800;letter-spacing:-1.5px}
+.hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);font-size:clamp(15px,2vw,19px);margin:14px auto 22px;max-width:640px}
+.search{display:flex;gap:8px;max-width:720px;margin:0 auto;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:6px}
+.search input{flex:1;min-width:0;background:transparent;border:0;color:var(--txt);font-size:16px;padding:10px 14px;outline:none}
+.search input+input{border-left:1px solid var(--line);max-width:200px}
+.stats{display:flex;justify-content:center;gap:28px;margin-top:22px;color:var(--mut);font-size:14px;flex-wrap:wrap}
+.stats b{display:block;color:var(--txt);font-size:22px}
+
+/* pestañas */
+.tabs{display:flex;gap:10px;overflow-x:auto;padding:18px 0 8px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:16px;background:var(--bg2);border:1px solid var(--line);color:var(--txt);font-weight:600;font-size:15px;white-space:nowrap}
+.tab.on{background:var(--grad);border-color:transparent;box-shadow:0 6px 24px rgba(255,61,127,.3)}
+.tab .lk{font-size:12px;opacity:.85}
+.subs{display:flex;gap:8px;flex-wrap:wrap;padding:6px 0 14px}
+.sub{padding:7px 14px;border-radius:999px;background:transparent;border:1px solid var(--line);color:var(--mut);font-size:14px;font-weight:500}
+.sub.on{color:#fff;border-color:var(--a1);background:rgba(255,61,127,.12)}
+
+/* avisos */
+.banner{display:none;align-items:center;gap:14px;padding:14px 18px;border-radius:var(--r);margin-bottom:16px;font-size:15px}
+.banner.apoyo{background:rgba(47,212,138,.08);border:1px solid rgba(47,212,138,.3)}
+.banner.locked{background:rgba(255,201,77,.08);border:1px solid rgba(255,201,77,.3);justify-content:space-between;flex-wrap:wrap}
+.banner b{color:var(--ok)}
+
+/* tarjetas */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding-bottom:40px}
+.card{position:relative;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);aspect-ratio:3/4.2;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.card .ph{position:absolute;inset:0;background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;font-size:84px}
+.card .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.88) 100%)}
+.card .info{position:relative;padding:16px}
+.card h3{font-size:21px;font-weight:700}
+.card .city{color:#d6d6e6;font-size:14px;margin:2px 0 10px}
+.tagq{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;margin:0 4px 6px 0}
+.card .row{display:flex;gap:8px;margin-top:8px}
+.card .row .btn{flex:1;padding:10px;font-size:14px}
+.mini{width:40px;flex:0 0 40px!important;padding:0!important;background:rgba(255,255,255,.12);color:#fff;border-radius:999px;font-size:16px}
+.badge-ej{position:absolute;top:12px;left:12px;z-index:2;background:rgba(0,0,0,.6);color:#fff;font-size:11px;font-weight:700;letter-spacing:.8px;padding:5px 10px;border-radius:999px}
+.badge-pro{position:absolute;top:12px;right:12px;z-index:2;background:var(--gold);color:#1a1205;font-size:11px;font-weight:800;padding:5px 10px;border-radius:999px}
+.card.blur .ph,.card.blur .info{filter:blur(12px)}
+.card .lockov{display:none;position:absolute;inset:0;z-index:3;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px}
+.card.blur .lockov{display:flex}
+.empty{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--mut);border:1px dashed var(--line);border-radius:var(--r)}
+.empty b{display:block;color:var(--txt);font-size:20px;margin-bottom:8px}
+
+/* premium */
+.why{padding:30px 0 50px}
+.why h2{font-size:clamp(24px,3.5vw,36px);text-align:center;margin-bottom:22px;letter-spacing:-.5px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.plan{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:26px}
+.plan.pro{border:1px solid var(--gold);box-shadow:0 0 0 4px rgba(255,201,77,.08)}
+.plan h3{font-size:20px}
+.plan .price{font-size:40px;font-weight:800;margin:10px 0}
+.plan .price small{font-size:16px;color:var(--mut);font-weight:500}
+.plan ul{list-style:none;margin:14px 0 20px}
+.plan li{padding:7px 0;color:#dcdcea;font-size:15px}
+.plan li:before{content:"✓ ";color:var(--ok);font-weight:700}
+
+/* ventanas */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.7);backdrop-filter:blur(6px);display:none;align-items:flex-end;justify-content:center}
+.modal.on{display:flex}
+.box{width:100%;max-width:520px;max-height:92vh;overflow-y:auto;background:var(--bg2);border:1px solid var(--line);border-radius:26px 26px 0 0;padding:26px 22px 30px;animation:up .25s ease}
+@media(min-width:640px){.modal{align-items:center}.box{border-radius:26px}}
+@keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.box h2{font-size:24px;margin-bottom:6px}
+.box p.s{color:var(--mut);margin-bottom:18px;font-size:15px}
+.x{float:right;background:var(--card);color:var(--txt);width:36px;height:36px;border-radius:50%;font-size:18px}
+.f{display:block;margin-bottom:14px}
+.f span{display:block;font-size:13px;color:var(--mut);margin-bottom:6px;font-weight:500}
+.f input,.f select,.f textarea{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--txt);border-radius:14px;padding:13px 14px;font-size:16px;outline:none}
+.f input:focus,.f textarea:focus{border-color:var(--a1)}
+.full{width:100%;padding:14px;font-size:16px;margin-top:6px}
+.or{text-align:center;color:var(--mut);font-size:13px;margin:14px 0}
+.gbtn{width:100%;padding:13px;border-radius:999px;background:#fff;color:#222;font-weight:600;font-size:15px;display:flex;align-items:center;justify-content:center;gap:10px}
+.swap{text-align:center;margin-top:16px;color:var(--mut);font-size:14px}
+.swap a{color:var(--a1);font-weight:600;cursor:pointer}
+.err{color:#ff6b8a;font-size:14px;min-height:18px;margin-top:8px}
+.photo{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.photo .pv{width:92px;height:92px;border-radius:50%;background:var(--card) center/cover;border:2px dashed var(--line);display:flex;align-items:center;justify-content:center;font-size:30px;flex:0 0 92px}
+.pick h4{font-size:14px;margin:14px 0 8px;color:var(--mut);font-weight:600}
+.pick .opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--txt);font-size:14px}
+.opt.on{background:var(--grad);border-color:transparent}
+.opt.lock{opacity:.5}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#dcdcea;margin:12px 0}
+.chk input{margin-top:3px;width:18px;height:18px;accent-color:var(--a1)}
+
+/* panel dueño */
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:14px 0}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px}
+.kpi b{display:block;font-size:26px}
+.kpi span{color:var(--mut);font-size:13px}
+.st{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.st i{font-style:normal;font-weight:600}
+.green{color:var(--ok)}.amber{color:var(--gold)}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:var(--card);border:1px solid var(--line);padding:14px 20px;border-radius:16px;z-index:80;transition:transform .3s;font-weight:500;max-width:90vw}
+.toast.on{transform:translateX(-50%) translateY(0)}
+
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--mut);font-size:14px}
+footer .cols{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{margin-right:16px;cursor:pointer}
+footer a:hover{color:var(--txt)}
+.legal{max-width:800px}
+.legal h3{margin:16px 0 6px;color:var(--txt)}
+.legal p{line-height:1.6;margin-bottom:8px}
+@media(max-width:560px){.search{flex-wrap:wrap;border-radius:20px}.search input+input{border-left:0;border-top:1px solid var(--line);max-width:none}.search .btn{width:100%}.top .btn{padding:9px 14px;font-size:14px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap top">
+    <a class="logo" href="#" onclick="irA('todo');return false">
+      <svg viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3d7f"/><stop offset="1" stop-color="#ff9a3d"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lg)"/><circle cx="24" cy="28" r="9" fill="#fff"/><circle cx="40" cy="28" r="9" fill="#fff" fill-opacity=".75"/><path d="M14 50c2-8 8-11 10-11s8 3 10 11zM30 50c2-8 8-11 10-11s8 3 10 11z" fill="#fff"/></svg>
+      <span>Quedar<b>Para</b></span>
+    </a>
+    <div class="actions">
+      <span class="chip-premium" id="chipPro">★ Premium</span>
+      <button class="btn btn-ghost" id="bPro" onclick="abrir('mPro')">Premium</button>
+      <button class="btn btn-main" id="bEntrar" onclick="abrir('mAuth')">Entrar</button>
+      <button class="btn btn-main" id="bCuenta" style="display:none" onclick="abrirCuenta()">Mi cuenta</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>¿Para qué quieres<br><span>quedar hoy?</span></h1>
+    <p>Correr, salir de fiesta, cenar, hablar o conocer a alguien. Elige tu plan y encuentra gente de tu ciudad que quiere exactamente lo mismo.</p>
+    <div class="search">
+      <input id="qTxt" placeholder="Busca un plan: pádel, cine, cena…" oninput="pintar()">
+      <input id="qCity" placeholder="Tu ciudad" oninput="pintar()">
+      <button class="btn btn-main" onclick="pintar()">Buscar</button>
+    </div>
+    <div class="stats">
+      <div><b id="sPerf">0</b>personas apuntadas</div>
+      <div><b id="sPlanes">0</b>planes distintos</div>
+      <div><b id="sCiud">0</b>ciudades</div>
+    </div>
+  </section>
+
+  <nav class="tabs" id="tabs"></nav>
+  <div class="subs" id="subs"></div>
+
+  <div class="banner apoyo" id="bnApoyo">💚 <div>Aquí se queda para hablar y acompañarse, en grupo y con respeto. Si lo estás pasando muy mal, llama gratis al <b>024</b> (24 horas). En una emergencia, al <b>112</b>.</div></div>
+  <div class="banner locked" id="bnLock"><div>🔒 Esta sección es <b style="color:var(--gold)">Premium</b>. Desbloquea todas las secciones por 5 € al mes.</div><button class="btn btn-gold" onclick="abrir('mPro')">Desbloquear</button></div>
+
+  <section class="grid" id="grid"></section>
+
+  <section class="why" id="premium">
+    <h2>Gratis para empezar. <span style="color:var(--gold)">Premium</span> para quedar sin límites.</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>Gratis</h3>
+        <div class="price">0 €</div>
+        <ul>
+          <li>Perfil con foto</li>
+          <li>Sección Deportes completa</li>
+          <li>Grupos de apoyo, siempre gratis</li>
+          <li>Apúntate a 2 planes</li>
+        </ul>
+        <button class="btn btn-ghost full" onclick="abrir('mAuth')">Crear cuenta gratis</button>
+      </div>
+      <div class="plan pro">
+        <h3>★ Premium</h3>
+        <div class="price">5 € <small>/ mes</small></div>
+        <ul>
+          <li>Todas las secciones: Ocio, Planes locos y Citas</li>
+          <li>Planes ilimitados</li>
+          <li>Tu tarjeta destacada arriba del todo</li>
+          <li>Mira quién quiere quedar contigo</li>
+          <li>Planes exclusivos en grupo cada semana</li>
+          <li>Modo incógnito: solo te ve quien tú eliges</li>
+          <li>Sello de perfil verificado</li>
+        </ul>
+        <button class="btn btn-gold full" onclick="abrir('mPro')">Hazte Premium</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>© 2026 QuedarPara · Community16 LLC · <a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a></div>
+    <div><a onclick="abrir('mLegal')">Aviso legal</a><a onclick="abrir('mLegal')">Privacidad</a><a onclick="abrir('mLegal')">Normas</a></div>
+  </div>
+</footer>
+
+<!-- Entrar / registrarse -->
+<div class="modal" id="mAuth"><div class="box">
+  <button class="x" onclick="cerrar('mAuth')">✕</button>
+  <h2 id="aTit">Entra en QuedarPara</h2>
+  <p class="s" id="aSub">Tu gente con tu mismo plan te está esperando.</p>
+  <button class="gbtn" onclick="entrarGoogle()"><svg width="18" height="18" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Continuar con Google</button>
+  <div class="or">o con tu correo</div>
+  <label class="f"><span>Correo</span><input id="aMail" type="email" autocomplete="email"></label>
+  <label class="f"><span>Contraseña</span><input id="aPass" type="password" autocomplete="current-password"></label>
+  <label class="chk" id="aAge" style="display:none"><input type="checkbox" id="aAgeC"> Tengo 18 años o más y acepto las normas y la privacidad de QuedarPara.</label>
+  <button class="btn btn-main full" id="aBtn" onclick="entrarCorreo()">Entrar</button>
+  <div class="err" id="aErr"></div>
+  <div class="swap" id="aSwap">¿Nuevo aquí? <a onclick="modoRegistro(true)">Crea tu cuenta gratis</a></div>
+</div></div>
+
+<!-- Perfil -->
+<div class="modal" id="mPerfil"><div class="box">
+  <button class="x" onclick="cerrar('mPerfil')">✕</button>
+  <h2>Tu perfil</h2>
+  <p class="s">Así te verá la gente en las tarjetas.</p>
+  <div class="photo">
+    <div class="pv" id="pPv">📷</div>
+    <div><button class="btn btn-ghost" onclick="document.getElementById('pFile').click()">Subir foto</button>
+    <div style="color:var(--mut);font-size:12px;margin-top:6px">Foto de cara, sin desnudos.</div></div>
+    <input type="file" id="pFile" accept="image/*" hidden onchange="cargarFoto(this)">
+  </div>
+  <label class="f"><span>Nombre o nick</span><input id="pNick" maxlength="24"></label>
+  <label class="f"><span>Ciudad</span><input id="pCity" maxlength="40"></label>
+  <label class="f"><span>Edad</span><input id="pEdad" type="number" min="18" max="99"></label>
+  <label class="f"><span>Sobre ti (opcional)</span><textarea id="pBio" rows="2" maxlength="160"></textarea></label>
+  <div class="pick" id="pPick"></div>
+  <button class="btn btn-main full" onclick="guardarPerfil()">Guardar perfil</button>
+  <div class="err" id="pErr"></div>
+</div></div>
+
+<!-- Mi cuenta -->
+<div class="modal" id="mCuenta"><div class="box">
+  <button class="x" onclick="cerrar('mCuenta')">✕</button>
+  <h2 id="cTit">Mi cuenta</h2>
+  <p class="s" id="cSub"></p>
+  <div id="cDueno" style="display:none">
+    <div class="kpis">
+      <div class="kpi"><b id="kUsu">0</b><span>Usuarios registrados</span></div>
+      <div class="kpi"><b id="kPro">0</b><span>Premium activos</span></div>
+      <div class="kpi"><b id="kIng">0 €</b><span>Ingresos al mes</span></div>
+      <div class="kpi"><b id="kSol">0</b><span>Quedadas pedidas</span></div>
+    </div>
+    <h4 style="margin:16px 0 6px">Personas por sección</h4>
+    <div id="kSec"></div>
+    <h4 style="margin:18px 0 6px">Estado de los motores</h4>
+    <div id="kMot"></div>
+  </div>
+  <button class="btn btn-ghost full" onclick="cerrar('mCuenta');abrirPerfil()">Editar mi perfil</button>
+  <button class="btn btn-gold full" id="cPro" onclick="cerrar('mCuenta');abrir('mPro')">Hazte Premium</button>
+  <button class="btn btn-ghost full" onclick="salir()">Cerrar sesión</button>
+</div></div>
+
+<!-- Premium -->
+<div class="modal" id="mPro"><div class="box">
+  <button class="x" onclick="cerrar('mPro')">✕</button>
+  <h2>★ QuedarPara Premium</h2>
+  <p class="s">Todas las secciones y planes sin límite por 5 € al mes. Cancelas cuando quieras.</p>
+  <ul style="list-style:none;margin-bottom:18px">
+    <li style="padding:6px 0">🎉 Ocio, fiesta y Planes locos</li>
+    <li style="padding:6px 0">🔥 Citas y Especial (+18)</li>
+    <li style="padding:6px 0">⭐ Tu tarjeta destacada</li>
+    <li style="padding:6px 0">👀 Mira quién quiere quedar contigo</li>
+    <li style="padding:6px 0">🕶️ Modo incógnito</li>
+  </ul>
+  <button class="btn btn-gold full" onclick="pagar()">Activar Premium · 5 €/mes</button>
+  <div class="err" id="proMsg" style="color:var(--mut)"></div>
+</div></div>
+
+<!-- +18 -->
+<div class="modal" id="m18"><div class="box">
+  <h2>🔞 Solo mayores de 18</h2>
+  <p class="s">La sección Citas y Especial es solo para adultos. Respeto siempre: si alguien no quiere, es no. Puedes bloquear y denunciar cualquier perfil.</p>
+  <button class="btn btn-main full" onclick="ok18()">Tengo 18 años o más</button>
+  <button class="btn btn-ghost full" onclick="cerrar('m18');irA('todo')">Volver</button>
+</div></div>
+
+<!-- Legal -->
+<div class="modal" id="mLegal"><div class="box legal">
+  <button class="x" onclick="cerrar('mLegal')">✕</button>
+  <h2>Aviso legal, privacidad y normas</h2>
+  <h3>Titular</h3>
+  <p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, EE. UU. · community16jalda@gmail.com</p>
+  <h3>Qué datos guardamos</h3>
+  <p>Tu correo, tu perfil (foto, nick, ciudad, edad, texto) y los planes a los que te apuntas. Los usamos solo para que la web funcione y para que otras personas registradas vean tu tarjeta. No vendemos tus datos. Puedes borrar tu cuenta cuando quieras desde Mi cuenta o escribiéndonos.</p>
+  <h3>Normas de la comunidad</h3>
+  <p>Solo mayores de 18 años. Fotos reales y sin desnudos. Respeto siempre. Prohibido el acoso, el spam y cualquier cobro entre usuarios. Los perfiles denunciados se revisan y pueden eliminarse.</p>
+  <h3>Grupos de apoyo</h3>
+  <p>Son encuentros entre personas, no terapia profesional. Si necesitas ayuda urgente llama al 024 o al 112.</p>
+  <h3>Pagos</h3>
+  <p>Premium cuesta 5 € al mes, se cobra de forma segura con Stripe y se puede cancelar en cualquier momento.</p>
+</div></div>
+
+<div class="toast" id="toast"></div>
+
+<!-- Firebase (plan gratuito) -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+/* ===== AJUSTES ===== */
+var FIREBASE_CONFIG = null;          // se rellena al crear el proyecto gratuito de Firebase
+var ENLACE_PAGO = "";                // enlace de pago de Stripe (solo con permiso del dueño)
+var DUENO = "community16jalda@gmail.com";
+
+/* ===== SECCIONES ===== */
+var SECCIONES = [
+  {id:"deportes", ic:"🏃", nom:"Deportes", gratis:true, planes:[
+    ["correr","🏃","Correr"],["gimnasio","🏋️","Gimnasio"],["bici","🚴","Rutas en bici"],["padel","🎾","Pádel"],
+    ["senderismo","🥾","Senderismo"],["nadar","🏊","Nadar"],["futbol","⚽","Partido de fútbol"],["yoga","🧘","Yoga al aire libre"],["escalada","🧗","Escalada"]]},
+  {id:"ocio", ic:"🎉", nom:"Ocio y fiesta", gratis:false, planes:[
+    ["fiesta","🪩","Salir de fiesta"],["copas","🍸","Salir de copas"],["cenar","🍽️","Cenar"],["cafe","☕","Tomar un café"],
+    ["cine","🎬","Cine"],["teatro","🎭","Teatro"],["conciertos","🎤","Conciertos"],["karaoke","🎙️","Karaoke"],["gaming","🎮","Gaming"],["festivales","🎪","Festivales"]]},
+  {id:"locos", ic:"🤪", nom:"Planes locos", gratis:false, planes:[
+    ["desconocidos","🎲","Cena con desconocidos"],["sorpresa","🧳","Viaje sorpresa"],["amanecer","🌅","Ver amanecer en la playa"],
+    ["tapas","🍤","Ruta de tapas en grupo"],["paintball","🔫","Paintball"],["picnic","🌙","Picnic nocturno"],["futbolin","🏆","Torneo de futbolín"],
+    ["cocina","👩‍🍳","Duelo de cocina"],["bailar","💃","Clase de salsa en grupo"],["series","📺","Maratón de series"]]},
+  {id:"apoyo", ic:"🤝", nom:"Grupos de apoyo", gratis:true, planes:[
+    ["separacion","💔","Separaciones"],["depresion","🌧️","Días grises"],["perdida","🕊️","Pérdida de un ser querido"],
+    ["soledad","🫂","Soledad"],["enfermedad","🩺","Enfermedad"],["ansiedad","🌀","Ansiedad y estrés"],["padres","👨‍👧","Madres y padres solos"]]},
+  {id:"citas", ic:"🔥", nom:"Citas +18", gratis:false, adultos:true, planes:[
+    ["conocer","👋","Conocer gente"],["cita","🌹","Cita"],["casual","🔥","Sexo casual"],["amistad","🤞","Amistad y lo que surja"]]}
+];
+var PLAN = {};
+SECCIONES.forEach(function(s){ s.planes.forEach(function(p){ PLAN[p[0]] = {id:p[0], ic:p[1], nom:p[2], sec:s}; }); });
+
+/* Tarjetas de ejemplo: se muestran solo mientras una sección no tiene gente real */
+var EJEMPLOS = [
+  ["Lucía","Madrid",29,["correr","yoga"]],["Dani","Vigo",33,["padel","gimnasio"]],["Marta","Valencia",26,["bici","senderismo"]],
+  ["Álex","Barcelona",31,["fiesta","conciertos"]],["Sara","Sevilla",28,["cenar","teatro"]],["Hugo","Bilbao",35,["cine","gaming"]],
+  ["Nerea","Málaga",30,["desconocidos","tapas"]],["Leo","Zaragoza",27,["amanecer","picnic"]],
+  ["Elena","Ourense",41,["perdida","soledad"]],["Raúl","A Coruña",38,["separacion","ansiedad"]],
+  ["Carla","Madrid",32,["conocer","cita"]],["Iker","Barcelona",34,["casual","amistad"]]
+];
+var COLORES = ["#ff3d7f,#7b2ff7","#ff9a3d,#ff3d7f","#2fd48a,#0b7cff","#7b2ff7,#0b7cff","#ffc94d,#ff3d7f","#0b7cff,#2fd48a"];
+
+/* ===== ESTADO ===== */
+var fb = null, db = null, auth = null, usuario = null, miPerfil = null, perfiles = [], solicitudes = 0;
+var secActual = "todo", planActual = null, mayor18 = false, registro = false, fotoNueva = null;
+try { mayor18 = localStorage.getItem("qp18") === "1"; } catch(e) {}
+
+function $(id){ return document.getElementById(id); }
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]; }); }
+function abrir(id){ $(id).classList.add("on"); }
+function cerrar(id){ $(id).classList.remove("on"); }
+function aviso(t){ var e = $("toast"); e.textContent = t; e.classList.add("on"); clearTimeout(e._t); e._t = setTimeout(function(){ e.classList.remove("on"); }, 3200); }
+document.querySelectorAll(".modal").forEach(function(m){ m.addEventListener("click", function(ev){ if (ev.target === m && m.id !== "m18") m.classList.remove("on"); }); });
+
+function esDueno(){ return usuario && (usuario.email || "").toLowerCase() === DUENO; }
+function esPremium(){ return esDueno() || (miPerfil && miPerfil.premium === true); }
+function puedeVer(sec){ return sec.gratis || esPremium(); }
+
+/* ===== PESTAÑAS ===== */
+function pintarTabs(){
+  var h = '<button class="tab' + (secActual === "todo" ? " on" : "") + '" onclick="irA(\'todo\')">✨ Todo</button>';
+  SECCIONES.forEach(function(s){
+    h += '<button class="tab' + (secActual === s.id ? " on" : "") + '" onclick="irA(\'' + s.id + '\')">' + s.ic + " " + s.nom +
+      (puedeVer(s) ? "" : ' <span class="lk">🔒</span>') + "</button>";
+  });
+  $("tabs").innerHTML = h;
+  var subs = "";
+  var sec = SECCIONES.filter(function(s){ return s.id === secActual; })[0];
+  if (sec) {
+    subs = '<button class="sub' + (!planActual ? " on" : "") + '" onclick="elegirPlan(null)">Todos</button>';
+    sec.planes.forEach(function(p){ subs += '<button class="sub' + (planActual === p[0] ? " on" : "") + '" onclick="elegirPlan(\'' + p[0] + '\')">' + p[1] + " " + p[2] + "</button>"; });
+  }
+  $("subs").innerHTML = subs;
+  $("bnApoyo").style.display = secActual === "apoyo" ? "flex" : "none";
+  $("bnLock").style.display = sec && !puedeVer(sec) ? "flex" : "none";
+}
+function irA(id){
+  var sec = SECCIONES.filter(function(s){ return s.id === id; })[0];
+  if (sec && sec.adultos && !mayor18) { abrir("m18"); }
+  secActual = id; planActual = null; pintarTabs(); pintar();
+  try { history.replaceState(null, "", id === "todo" ? location.pathname : "#" + id); } catch(e) {}
+}
+function elegirPlan(p){ planActual = p; pintarTabs(); pintar(); }
+function ok18(){ mayor18 = true; try { localStorage.setItem("qp18","1"); } catch(e) {} cerrar("m18"); }
+
+/* ===== TARJETAS ===== */
+function tarjeta(p, ejemplo, i){
+  var planes = (p.planes || []).filter(function(x){ return PLAN[x]; });
+  if (secActual !== "todo") planes = planes.filter(function(x){ return PLAN[x].sec.id === secActual; });
+  if (planActual) planes = planes.filter(function(x){ return x === planActual; });
+  if (!planes.length) return "";
+  var sec = PLAN[planes[0]].sec;
+  var bloqueada = !puedeVer(sec);
+  var foto = p.foto ? 'style="background-image:url(' + p.foto + ')"' :
+    'style="background:linear-gradient(135deg,' + COLORES[i % COLORES.length] + ')"';
+  var tags = planes.slice(0, 3).map(function(x){ return '<span class="tagq">' + PLAN[x].ic + " " + esc(PLAN[x].nom) + "</span>"; }).join("");
+  return '<article class="card' + (bloqueada ? " blur" : "") + '">' +
+    (ejemplo ? '<span class="badge-ej">EJEMPLO</span>' : "") +
+    (p.premium ? '<span class="badge-pro">★ PRO</span>' : "") +
+    '<div class="ph" ' + foto + ">" + (p.foto ? "" : PLAN[planes[0]].ic) + "</div><div class=\"shade\"></div>" +
+    '<div class="info"><h3>' + esc(p.nick) + (p.edad ? ", " + esc(p.edad) : "") + "</h3>" +
+    '<div class="city">📍 ' + esc(p.ciudad || "") + "</div>" + tags +
+    '<div class="row"><button class="btn btn-main" onclick="quedar(\'' + esc(p.uid || "") + "','" + planes[0] + "'," + (ejemplo ? 1 : 0) + ')">Quedar</button>' +
+    (ejemplo ? "" : '<button class="btn mini" title="Bloquear o denunciar" onclick="denunciar(\'' + esc(p.uid) + '\')">⚑</button>') + "</div></div>" +
+    '<div class="lockov"><div style="font-size:34px">🔒</div><b>Sección Premium</b><button class="btn btn-gold" onclick="abrir(\'mPro\')">Desbloquear · 5 €/mes</button></div>' +
+    "</article>";
+}
+function pintar(){
+  var q = ($("qTxt").value || "").toLowerCase().trim();
+  var c = ($("qCity").value || "").toLowerCase().trim();
+  var bloqueados = [];
+  try { bloqueados = JSON.parse(localStorage.getItem("qpBlq") || "[]"); } catch(e) {}
+  var filtra = function(p){
+    if (bloqueados.indexOf(p.uid) >= 0) return false;
+    if (c && (p.ciudad || "").toLowerCase().indexOf(c) < 0) return false;
+    if (q) {
+      var txt = (p.planes || []).map(function(x){ return PLAN[x] ? PLAN[x].nom + " " + PLAN[x].sec.nom : ""; }).join(" ").toLowerCase() + " " + (p.nick || "").toLowerCase();
+      if (txt.indexOf(q) < 0) return false;
+    }
+    return true;
+  };
+  var reales = perfiles.filter(filtra);
+  // secciones que ya tienen gente real: ahí no se enseñan ejemplos
+  var conGente = {};
+  perfiles.forEach(function(p){ (p.planes || []).forEach(function(x){ if (PLAN[x]) conGente[PLAN[x].sec.id] = true; }); });
+  reales.sort(function(a, b){ return (b.premium ? 1 : 0) - (a.premium ? 1 : 0) || (b.creado || 0) - (a.creado || 0); });
+  var h = reales.map(function(p, i){ return tarjeta(p, false, i); }).join("");
+  var ej = EJEMPLOS.map(function(e){ return {nick:e[0], ciudad:e[1], edad:e[2], planes:e[3]}; }).filter(function(p){
+    var s = PLAN[p.planes[0]].sec.id; return !conGente[s] && filtra(p);
+  });
+  h += ej.map(function(p, i){ return tarjeta(p, true, i + 2); }).join("");
+  if (!h) h = '<div class="empty"><b>Todavía nadie con este plan aquí</b>Sé la primera persona en apuntarte y la gente te encontrará.<br><br><button class="btn btn-main" onclick="empezar()">Apuntarme a este plan</button></div>';
+  $("grid").innerHTML = h;
+  var ciudades = {}, planesN = {};
+  perfiles.forEach(function(p){ if (p.ciudad) ciudades[p.ciudad.toLowerCase()] = 1; (p.planes || []).forEach(function(x){ planesN[x] = 1; }); });
+  $("sPerf").textContent = perfiles.length;
+  $("sPlanes").textContent = Object.keys(PLAN).length;
+  $("sCiud").textContent = Object.keys(ciudades).length;
+}
+
+/* ===== ACCIONES ===== */
+function empezar(){ if (!usuario) { modoRegistro(true); abrir("mAuth"); } else abrirPerfil(); }
+function quedar(uid, plan, ejemplo){
+  if (!usuario) { modoRegistro(true); abrir("mAuth"); return; }
+  if (!puedeVer(PLAN[plan].sec)) { abrir("mPro"); return; }
+  if (ejemplo) { aviso("Esta tarjeta es de ejemplo. ¡Crea tu perfil y aparecerás tú aquí!"); return; }
+  if (!db) return;
+  db.collection("solicitudes").add({de: usuario.uid, para: uid, plan: plan, fecha: Date.now()})
+    .then(function(){ aviso("¡Hecho! Le hemos avisado de que quieres quedar."); })
+    .catch(function(){ aviso("No se ha podido enviar. Prueba en un momento."); });
+}
+function denunciar(uid){
+  var b = [];
+  try { b = JSON.parse(localStorage.getItem("qpBlq") || "[]"); } catch(e) {}
+  b.push(uid);
+  try { localStorage.setItem("qpBlq", JSON.stringify(b)); } catch(e) {}
+  if (db && usuario) db.collection("denuncias").add({de: usuario.uid, sobre: uid, fecha: Date.now()}).catch(function(){});
+  pintar(); aviso("Perfil bloqueado y enviado a revisión.");
+}
+function pagar(){
+  if (!usuario) { cerrar("mPro"); modoRegistro(true); abrir("mAuth"); return; }
+  if (!ENLACE_PAGO) { $("proMsg").textContent = "El pago se activa muy pronto. ¡Gracias por tu interés!"; return; }
+  location.href = ENLACE_PAGO + "?prefilled_email=" + encodeURIComponent(usuario.email || "") + "&client_reference_id=" + usuario.uid;
+}
+
+/* ===== REGISTRO ===== */
+function modoRegistro(r){
+  registro = r;
+  $("aTit").textContent = r ? "Crea tu cuenta gratis" : "Entra en QuedarPara";
+  $("aBtn").textContent = r ? "Crear cuenta" : "Entrar";
+  $("aAge").style.display = r ? "flex" : "none";
+  $("aSwap").innerHTML = r ? '¿Ya tienes cuenta? <a onclick="modoRegistro(false)">Entra</a>' : '¿Nuevo aquí? <a onclick="modoRegistro(true)">Crea tu cuenta gratis</a>';
+  $("aErr").textContent = "";
+}
+function sinFirebase(){ $("aErr").textContent = "Estamos abriendo las puertas: el registro se activa en unas horas."; return !auth; }
+function traducir(e){
+  var c = (e && e.code) || "";
+  if (c.indexOf("email-already") >= 0) return "Ese correo ya tiene cuenta. Pulsa «Entra».";
+  if (c.indexOf("weak-password") >= 0) return "La contraseña necesita al menos 6 caracteres.";
+  if (c.indexOf("invalid") >= 0 || c.indexOf("wrong") >= 0 || c.indexOf("not-found") >= 0) return "Correo o contraseña incorrectos.";
+  return "Algo ha fallado. Inténtalo de nuevo.";
+}
+function entrarCorreo(){
+  if (!auth) { sinFirebase(); return; }
+  var m = $("aMail").value.trim(), p = $("aPass").value;
+  if (registro && !$("aAgeC").checked) { $("aErr").textContent = "Marca la casilla de mayoría de edad para continuar."; return; }
+  var f = registro ? auth.createUserWithEmailAndPassword(m, p) : auth.signInWithEmailAndPassword(m, p);
+  f.then(function(){ cerrar("mAuth"); }).catch(function(e){ $("aErr").textContent = traducir(e); });
+}
+function entrarGoogle(){
+  if (!auth) { sinFirebase(); return; }
+  if (registro && !$("aAgeC").checked) { $("aErr").textContent = "Marca la casilla de mayoría de edad para continuar."; return; }
+  auth.signInWithPopup(new firebase.auth.GoogleAuthProvider()).then(function(){ cerrar("mAuth"); }).catch(function(e){ $("aErr").textContent = traducir(e); });
+}
+function salir(){ if (auth) auth.signOut(); cerrar("mCuenta"); }
+
+/* ===== PERFIL ===== */
+function pintarPick(sel){
+  var h = "";
+  SECCIONES.forEach(function(s){
+    h += "<h4>" + s.ic + " " + s.nom + (puedeVer(s) ? "" : " · Premium 🔒") + '</h4><div class="opts">';
+    s.planes.forEach(function(p){
+      var on = sel.indexOf(p[0]) >= 0;
+      h += '<button type="button" class="opt' + (on ? " on" : "") + (puedeVer(s) ? "" : " lock") + '" data-p="' + p[0] + '" onclick="togglePlan(this)">' + p[1] + " " + p[2] + "</button>";
+    });
+    h += "</div>";
+  });
+  $("pPick").innerHTML = h;
+}
+function togglePlan(b){
+  var p = PLAN[b.getAttribute("data-p")];
+  if (!puedeVer(p.sec)) { abrir("mPro"); return; }
+  if (!b.classList.contains("on") && !esPremium() && document.querySelectorAll("#pPick .opt.on").length >= 2) { abrir("mPro"); return; }
+  b.classList.toggle("on");
+}
+function abrirPerfil(){
+  if (!usuario) { abrir("mAuth"); return; }
+  var p = miPerfil || {};
+  fotoNueva = null;
+  $("pNick").value = p.nick || (usuario.displayName || "").split(" ")[0] || "";
+  $("pCity").value = p.ciudad || "";
+  $("pEdad").value = p.edad || "";
+  $("pBio").value = p.bio || "";
+  var f = p.foto || "";
+  $("pPv").style.backgroundImage = f ? "url(" + f + ")" : "";
+  $("pPv").textContent = f ? "" : "📷";
+  pintarPick(p.planes || (planActual ? [planActual] : []));
+  $("pErr").textContent = "";
+  abrir("mPerfil");
+}
+function cargarFoto(inp){
+  var file = inp.files && inp.files[0];
+  if (!file) return;
+  var r = new FileReader();
+  r.onload = function(){
+    var img = new Image();
+    img.onload = function(){
+      // se reduce en el propio móvil para guardarla gratis en la base de datos
+      var lado = 560, s = Math.min(1, lado / Math.max(img.width, img.height));
+      var cv = document.createElement("canvas");
+      cv.width = Math.round(img.width * s); cv.height = Math.round(img.height * s);
+      cv.getContext("2d").drawImage(img, 0, 0, cv.width, cv.height);
+      var q = 0.78, out = cv.toDataURL("image/jpeg", q);
+      while (out.length > 180000 && q > 0.4) { q -= 0.08; out = cv.toDataURL("image/jpeg", q); }
+      fotoNueva = out;
+      $("pPv").style.backgroundImage = "url(" + out + ")"; $("pPv").textContent = "";
+    };
+    img.src = r.result;
+  };
+  r.readAsDataURL(file);
+}
+function guardarPerfil(){
+  if (!db || !usuario) return;
+  var planes = Array.prototype.map.call(document.querySelectorAll("#pPick .opt.on"), function(b){ return b.getAttribute("data-p"); });
+  var edad = parseInt($("pEdad").value, 10);
+  var datos = {uid: usuario.uid, nick: $("pNick").value.trim(), ciudad: $("pCity").value.trim(), edad: edad || null,
+    bio: $("pBio").value.trim(), planes: planes, actualizado: Date.now()};
+  if (fotoNueva) datos.foto = fotoNueva;
+  if (!datos.nick || !datos.ciudad) { $("pErr").textContent = "Pon tu nombre y tu ciudad."; return; }
+  if (!edad || edad < 18) { $("pErr").textContent = "QuedarPara es solo para mayores de 18 años."; return; }
+  if (!planes.length) { $("pErr").textContent = "Elige al menos un plan."; return; }
+  if (!miPerfil) datos.creado = Date.now();
+  db.collection("perfiles").doc(usuario.uid).set(datos, {merge: true}).then(function(){
+    cerrar("mPerfil"); aviso("¡Perfil listo! Ya apareces en las tarjetas."); cargar();
+  }).catch(function(){ $("pErr").textContent = "No se ha podido guardar. Prueba de nuevo."; });
+}
+
+/* ===== MI CUENTA Y PANEL DEL DUEÑO ===== */
+function abrirCuenta(){
+  $("cTit").textContent = esDueno() ? "Panel del dueño" : "Mi cuenta";
+  $("cSub").textContent = (usuario.email || "") + (esDueno() ? " · acceso total" : esPremium() ? " · ★ Premium" : " · cuenta gratis");
+  $("cPro").style.display = esPremium() ? "none" : "block";
+  $("cDueno").style.display = esDueno() ? "block" : "none";
+  if (esDueno()) panelDueno();
+  abrir("mCuenta");
+}
+function panelDueno(){
+  var pro = perfiles.filter(function(p){ return p.premium; }).length;
+  $("kUsu").textContent = perfiles.length;
+  $("kPro").textContent = pro;
+  $("kIng").textContent = (pro * 5) + " €";
+  $("kSol").textContent = solicitudes;
+  var h = "";
+  SECCIONES.forEach(function(s){
+    var n = perfiles.filter(function(p){ return (p.planes || []).some(function(x){ return PLAN[x] && PLAN[x].sec.id === s.id; }); }).length;
+    h += '<div class="st"><span>' + s.ic + " " + s.nom + "</span><i>" + n + "</i></div>";
+  });
+  $("kSec").innerHTML = h;
+  var m = [["Web publicada", true], ["Registro y base de datos", !!db], ["Cobro Premium (Stripe)", !!ENLACE_PAGO], ["Dominio propio", location.hostname === "quedarpara.com"]];
+  $("kMot").innerHTML = m.map(function(x){ return '<div class="st"><span>' + x[0] + '</span><i class="' + (x[1] ? "green" : "amber") + '">' + (x[1] ? "● Activo" : "● Preparando") + "</i></div>"; }).join("");
+}
+
+/* ===== DATOS ===== */
+function cargar(){
+  if (!db) { pintar(); return; }
+  db.collection("perfiles").orderBy("actualizado", "desc").limit(300).get().then(function(snap){
+    perfiles = [];
+    snap.forEach(function(d){ var p = d.data(); p.uid = d.id; if (p.nick && (p.planes || []).length) perfiles.push(p); });
+    if (usuario) miPerfil = perfiles.filter(function(p){ return p.uid === usuario.uid; })[0] || miPerfil;
+    pintarTabs(); pintar();
+  }).catch(function(){ pintar(); });
+  if (esDueno()) db.collection("solicitudes").get().then(function(s){ solicitudes = s.size; }).catch(function(){});
+}
+function arrancar(){
+  if (FIREBASE_CONFIG) {
+    try {
+      fb = firebase.initializeApp(FIREBASE_CONFIG);
+      auth = firebase.auth(); db = firebase.firestore();
+      auth.onAuthStateChanged(function(u){
+        usuario = u;
+        $("bEntrar").style.display = u ? "none" : "inline-block";
+        $("bCuenta").style.display = u ? "inline-block" : "none";
+        if (!u) { miPerfil = null; $("chipPro").style.display = "none"; pintarTabs(); cargar(); return; }
+        db.collection("perfiles").doc(u.uid).get().then(function(d){
+          miPerfil = d.exists ? d.data() : null;
+          $("chipPro").style.display = esPremium() ? "inline-flex" : "none";
+          $("bPro").style.display = esPremium() ? "none" : "inline-block";
+          pintarTabs(); cargar();
+          if (!miPerfil && !esDueno()) abrirPerfil();
+        });
+      });
+    } catch(e) { pintar(); }
+  }
+  var h = (location.hash || "").replace("#", "");
+  if (h && SECCIONES.some(function(s){ return s.id === h; })) irA(h); else { pintarTabs(); pintar(); }
+}
+arrancar();
+</script>
+</body>
+</html>
