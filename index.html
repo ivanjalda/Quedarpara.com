@@ -350,7 +350,7 @@ var FIREBASE_CONFIG = {               // proyecto gratuito de Firebase (plan Spa
   messagingSenderId: "677794495766",
   appId: "1:677794495766:web:e8324185c1aaceffcc2437"
 };
-var ENLACE_PAGO = "";                // enlace de pago de Stripe (solo con permiso del dueño)
+var ENLACE_PAGO = "https://buy.stripe.com/aFa6oI1IM4eo8aygX41gY3L"; // Premium 5 €/mes (Stripe)
 var DUENO = "community16jalda@gmail.com";
 
 /* ===== SECCIONES ===== */
@@ -669,6 +669,7 @@ function arrancar(){
   if (h && SECCIONES.some(function(s){ return s.id === h; })) irA(h); else { pintarTabs(); pintar(); }
 }
 arrancar();
+if (location.search.indexOf("premium=ok") >= 0) { setTimeout(function(){ aviso("¡Gracias! Tu Premium se activa en unos minutos."); }, 800); }
 </script>
 </body>
 </html>
