@@ -1,0 +1,21 @@
+name: Premium automatico
+
+# Cada hora mira en Stripe quien ha pagado QuedarPara Premium y le abre las secciones.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 * * * *"
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Activar Premium de quien ha pagado
+        env:
+          STRIPE_KEY: ${{ secrets.STRIPE_KEY }}
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+        run: python3 -u scripts/premium.py
