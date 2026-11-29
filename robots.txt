@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ivanjalda.github.io/Quedarpara.com/sitemap.xml
