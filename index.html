@@ -10,7 +10,9 @@
 <meta property="og:description" content="Deporte, fiesta, planes locos, grupos de apoyo y citas. Gente de tu ciudad con tu mismo plan.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff3d7f'/%3E%3Cstop offset='1' stop-color='%23ff9a3d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ccircle cx='24' cy='28' r='9' fill='%23fff'/%3E%3Ccircle cx='40' cy='28' r='9' fill='%23fff' fill-opacity='.75'/%3E%3Cpath d='M14 50c2-8 8-11 10-11s8 3 10 11zM30 50c2-8 8-11 10-11s8 3 10 11z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="alternate icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff3d7f'/%3E%3Cstop offset='1' stop-color='%23ff9a3d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ccircle cx='24' cy='28' r='9' fill='%23fff'/%3E%3Ccircle cx='40' cy='28' r='9' fill='%23fff' fill-opacity='.75'/%3E%3Cpath d='M14 50c2-8 8-11 10-11s8 3 10 11zM30 50c2-8 8-11 10-11s8 3 10 11z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
@@ -29,7 +31,7 @@ body{min-height:100vh}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer;border:0}
 input,select,textarea{font-family:inherit}
-.wrap{width:100%;max-width:1400px;margin:0 auto;padding:0 16px}
+.wrap{width:100%;margin:0 auto;padding:0 clamp(16px,3vw,48px)}
 
 /* cabecera */
 header{position:sticky;top:0;z-index:40;background:rgba(11,11,18,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
@@ -233,7 +235,7 @@ footer a:hover{color:var(--txt)}
 <footer>
   <div class="wrap cols">
     <div>© 2026 QuedarPara · Community16 LLC · <a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a></div>
-    <div><a onclick="abrir('mLegal')">Aviso legal</a><a onclick="abrir('mLegal')">Privacidad</a><a onclick="abrir('mLegal')">Normas</a></div>
+    <div><a href="planes/">Todos los planes</a><a onclick="abrir('mLegal')">Aviso legal</a><a onclick="abrir('mLegal')">Privacidad</a><a onclick="abrir('mLegal')">Normas</a></div>
   </div>
 </footer>
 
@@ -288,6 +290,10 @@ footer a:hover{color:var(--txt)}
     <div id="kSec"></div>
     <h4 style="margin:18px 0 6px">Estado de los motores</h4>
     <div id="kMot"></div>
+    <h4 style="margin:18px 0 6px">🛠️ Mantenimiento automático</h4>
+    <div id="kMant" style="font-size:14px;color:var(--mut)">Cargando…</div>
+    <h4 style="margin:18px 0 6px">📈 Mejora diaria</h4>
+    <div id="kMej" style="font-size:14px;color:var(--mut)">Cargando…</div>
   </div>
   <button class="btn btn-ghost full" onclick="cerrar('mCuenta');abrirPerfil()">Editar mi perfil</button>
   <button class="btn btn-gold full" id="cPro" onclick="cerrar('mCuenta');abrir('mPro')">Hazte Premium</button>
@@ -630,8 +636,30 @@ function panelDueno(){
     h += '<div class="st"><span>' + s.ic + " " + s.nom + "</span><i>" + n + "</i></div>";
   });
   $("kSec").innerHTML = h;
-  var m = [["Web publicada", true], ["Registro y base de datos", !!db], ["Cobro Premium (Stripe)", !!ENLACE_PAGO], ["Dominio propio", location.hostname === "quedarpara.com"]];
+  var m = [["Web publicada", true], ["Registro y base de datos", !!db], ["Cobro Premium (Stripe)", !!ENLACE_PAGO], ["Dominio propio", location.hostname.indexOf("github.io") < 0]];
   $("kMot").innerHTML = m.map(function(x){ return '<div class="st"><span>' + x[0] + '</span><i class="' + (x[1] ? "green" : "amber") + '">' + (x[1] ? "● Activo" : "● Preparando") + "</i></div>"; }).join("");
+  if (!db) return;
+  function fecha(f){ try { return new Date(f).toLocaleString("es-ES", {day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit"}); } catch(e) { return f || ""; } }
+  db.collection("panel").doc("premium").get().then(function(d){
+    if (!d.exists) return; var p = d.data();
+    $("kPro").textContent = p.activos || 0; $("kIng").textContent = (p.ingresos_mes_eur || 0) + " €";
+  }).catch(function(){});
+  db.collection("panel").doc("mantenimiento").get().then(function(d){
+    if (!d.exists) { $("kMant").textContent = "Primera revisión en camino."; return; }
+    var r = d.data(), h = '<div class="st"><span>Última revisión ' + esc(fecha(r.fecha)) + '</span><i class="' + (r.estado === "todo bien" ? "green" : "amber") + '">● ' + esc(r.estado) + "</i></div>";
+    (r.revisiones || []).forEach(function(x){ h += '<div class="st"><span>' + esc(x.nombre) + '</span><i class="' + (x.ok ? "green" : "amber") + '">' + (x.ok ? "✓" : "⚠") + "</i></div>"; });
+    (r.arreglos || []).forEach(function(x){ h += '<div class="st"><span>🔧 ' + esc(x) + "</span></div>"; });
+    $("kMant").innerHTML = h;
+  }).catch(function(){ $("kMant").textContent = "Sin datos todavía."; });
+  db.collection("panel").doc("mejora").get().then(function(d){
+    if (!d.exists) { $("kMej").textContent = "Primera mejora en camino."; return; }
+    var r = d.data(), h = '<div class="st"><span>Último día</span><i>' + esc(r.fecha) + "</i></div>" +
+      '<div class="st"><span>Nuevos en 24 h</span><i>' + (r.nuevos_24h || 0) + "</i></div>" +
+      '<div class="st"><span>Páginas para Google</span><i>' + (r.paginas || 0) + "</i></div>" +
+      (r.plan_estrella ? '<div class="st"><span>Plan estrella</span><i>' + esc(r.plan_estrella) + "</i></div>" : "");
+    (r.recomendaciones || []).forEach(function(x){ h += '<div class="st"><span>💡 ' + esc(x) + "</span></div>"; });
+    $("kMej").innerHTML = h;
+  }).catch(function(){ $("kMej").textContent = "Sin datos todavía."; });
 }
 
 /* ===== DATOS ===== */
@@ -666,7 +694,8 @@ function arrancar(){
     } catch(e) { pintar(); }
   }
   var h = (location.hash || "").replace("#", "");
-  if (h && SECCIONES.some(function(s){ return s.id === h; })) irA(h); else { pintarTabs(); pintar(); }
+  if (h.indexOf("plan-") === 0 && PLAN[h.slice(5)]) { irA(PLAN[h.slice(5)].sec.id); elegirPlan(h.slice(5)); }
+  else if (h && SECCIONES.some(function(s){ return s.id === h; })) irA(h); else { pintarTabs(); pintar(); }
 }
 arrancar();
 if (location.search.indexOf("premium=ok") >= 0) { setTimeout(function(){ aviso("¡Gracias! Tu Premium se activa en unos minutos."); }, 800); }
