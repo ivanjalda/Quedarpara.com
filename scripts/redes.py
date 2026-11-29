@@ -17,7 +17,7 @@ from comun import PLANES, base_url
 
 AHORA = datetime.now(timezone.utc)
 HOY = AHORA.strftime("%Y-%m-%d")
-ROTA = [k for k, p in PLANES.items() if p["sec"] in ("deportes", "ocio", "locos")]
+ROTA = [k for k, p in PLANES.items() if p["sec"] not in ("apoyo", "citas", "familia")]
 GUARDAR_DIAS = 21
 
 FUENTES = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"]
@@ -140,7 +140,7 @@ def imagen(plan, total, lang, ruta):
     img.paste(boton, (80, by), m)
     d = ImageDraw.Draw(img)
     d.text((130, by + 28), texto_btn, font=f, fill=(255, 255, 255))
-    pie = "Deporte · Ocio · Planes locos · Grupos · Citas" if lang == "es" else "Sports · Going out · Crazy plans · Groups · Dating"
+    pie = ("%d planes · En grupo o uno a uno · Gratis" % len(PLANES)) if lang == "es" else ("%d plans · In a group or one to one · Free" % len(PLANES))
     d.text((80, H - 105), pie, font=fuente(34, False), fill=(154, 154, 179))
     img.convert("RGB").save(ruta, "PNG", optimize=True)
 

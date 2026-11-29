@@ -41,7 +41,8 @@ TX = {
            "ih1": "Todos los planes para <span>quedar</span>", "ilead": "%d planes en 5 secciones. Elige el tuyo y encuentra gente de tu ciudad.",
            "itit": "Todos los planes para quedar · QuedarPara",
            "idesc": "Quedar para correr, salir de fiesta, cenar, ir al cine, hablar o conocer gente: %d planes.",
-           "apts": "%d apuntados", "primero": "Sé el primero", "persona": "persona", "personas": "personas", "otro": "English"},
+           "apts": "%d apuntados", "primero": "Sé el primero", "persona": "persona", "personas": "personas", "otro": "English",
+           "qued": "quedadas próximas", "modos": "👥 En grupo o 🙋 uno a uno: tú eliges cómo quedar."},
     "en": {"entrar": "Join free", "todos": "All plans", "act": "Updated on", "ap1": "person joined",
            "apN": "people joined", "ciud": "cities with people", "sec": "section", "quiero": "I want to meet for",
            "otros": "More plans in", "ciudh": "Cities with people for", "gratis": "Free.", "pro": "Premium section.",
@@ -57,7 +58,8 @@ TX = {
            "ih1": "Every plan to <span>meet people</span>", "ilead": "%d plans in 5 sections. Pick yours and find people in your city.",
            "itit": "Every plan to meet people · QuedarPara",
            "idesc": "Meet people to go running, party, have dinner, go to the cinema, talk or date: %d plans.",
-           "apts": "%d joined", "primero": "Be the first", "persona": "person", "personas": "people", "otro": "Español"},
+           "apts": "%d joined", "primero": "Be the first", "persona": "person", "personas": "people", "otro": "Español",
+           "qued": "upcoming meetups", "modos": "👥 In a group or 🙋 one to one: you choose how to meet."},
 }
 
 
@@ -77,8 +79,21 @@ def leer_perfiles(db):
     return out
 
 
-def contar(perfiles):
-    por_plan = {k: {"total": 0, "ciudades": {}} for k in PLANES}
+def leer_quedadas(db):
+    if db is None:
+        return []
+    try:
+        return [d.to_dict() or {} for d in db.collection("quedadas").where("fecha", ">=", HOY).stream()]
+    except Exception as ex:
+        print("Aviso: quedadas no leídas:", ex)
+        return []
+
+
+def contar(perfiles, quedadas=()):
+    por_plan = {k: {"total": 0, "ciudades": {}, "quedadas": 0} for k in PLANES}
+    for q in quedadas:
+        if q.get("plan") in por_plan:
+            por_plan[q["plan"]]["quedadas"] += 1
     for p in perfiles:
         ciudad = (p.get("ciudad") or "").strip().title()
         for x in p.get("planes") or []:
@@ -168,9 +183,10 @@ def pagina_plan(p, datos, lang):
               '<p class="lead">%s</p>' % (t["lead"] % (e(nl), t["gratis"] if p["gratis"] else t["pro"])),
               '<div class="nums"><div class="num"><b>%d</b><span>%s</span></div>' % (total, t["apN"]),
               '<div class="num"><b>%d</b><span>%s</span></div>' % (len(datos["ciudades"]), t["ciud"]),
+              '<div class="num"><b>%d</b><span>%s</span></div>' % (datos.get("quedadas", 0), t["qued"]),
               '<div class="num"><b>%s %s</b><span>%s</span></div></div>' % (p["sec_ic"], e(sec_nom), t["sec"]),
-              '<p class="lead">%s</p><p style="margin-top:22px"><a class="btn" href="%s">%s %s</a></p></section>'
-              % (frase, entrar, t["quiero"], e(nl))]
+              '<p class="lead">%s</p><p class="lead" style="margin-top:8px">%s</p><p style="margin-top:22px"><a class="btn" href="%s">%s %s</a></p></section>'
+              % (frase, t["modos"], entrar, t["quiero"], e(nl))]
     if p["sec"] == "apoyo":
         cuerpo.append('<div class="aviso">%s</div>' % t["apoyo"])
     if p["sec"] == "citas":
@@ -210,6 +226,7 @@ def recomendaciones(perfiles, conteo, premium):
     r = []
     if not perfiles:
         r.append("Primer objetivo: conseguir los primeros 50 perfiles. Publicar en redes los planes de Deportes (son gratis).")
+        r.append("Crear tú mismo 3 quedadas con fecha en tu ciudad (correr, café, juegos de mesa): las quedadas reales atraen a la gente.")
         return r
     vacios = [PLANES[k]["nom"] for k, v in conteo.items() if v["total"] == 0]
     if vacios:
@@ -247,11 +264,13 @@ def main():
     except Exception as ex:
         print("Aviso: Firebase no disponible:", ex)
     perfiles = leer_perfiles(db)
-    conteo = contar(perfiles)
+    quedadas = leer_quedadas(db)
+    conteo = contar(perfiles, quedadas)
     premium = sum(1 for p in perfiles if p.get("premium"))
     hace1 = (AHORA - timedelta(days=1)).timestamp() * 1000
     nuevos = sum(1 for p in perfiles if (p.get("creado") or 0) >= hace1)
-    print("Perfiles: %d · Premium: %d · Nuevos 24 h: %d" % (len(perfiles), premium, nuevos))
+    print("Perfiles: %d · Premium: %d · Nuevos 24 h: %d · Quedadas próximas: %d · Planes en catálogo: %d" % (
+        len(perfiles), premium, nuevos, len(quedadas), len(PLANES)))
 
     archivos = []
     for lang in ("es", "en"):
@@ -297,7 +316,7 @@ def main():
 
     if db is not None:
         top = sorted(conteo.items(), key=lambda x: -x[1]["total"])[0]
-        resumen = {"fecha": HOY, "usuarios": len(perfiles), "premium": premium, "nuevos_24h": nuevos,
+        resumen = {"fecha": HOY, "usuarios": len(perfiles), "premium": premium, "nuevos_24h": nuevos, "quedadas": len(quedadas),
                    "plan_estrella": PLANES[top[0]]["nom"] if top[1]["total"] else "",
                    "paginas": len(PLANES) * 2 + 2, "bing": bing, "recomendaciones": reco, "revisado": AHORA.isoformat()}
         db.collection("panel").document("mejora").set(resumen)

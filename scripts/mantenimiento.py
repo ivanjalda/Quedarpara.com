@@ -79,7 +79,7 @@ def revisar_web():
             arreglos.append("Pedida a GitHub una nueva publicación de la web")
         except Exception as ex:
             arreglos.append("No se pudo pedir la nueva publicación: %s" % str(ex)[:80])
-    for ruta in ("planes/", "planes/en/", "sitemap.xml", "publicaciones/ultima.json"):
+    for ruta in ("catalogo.js", "planes/", "planes/en/", "sitemap.xml", "publicaciones/ultima.json"):
         try:
             st, _ = pedir(base + ruta)
             anotar("Página %s publicada" % ruta, st == 200)
