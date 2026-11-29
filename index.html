@@ -94,6 +94,42 @@ header{position:sticky;top:0;z-index:40;background:rgba(11,11,18,.82);backdrop-f
 .card.blur .lockov{display:flex}
 .empty{grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--mut);border:1px dashed var(--line);border-radius:var(--r)}
 .empty b{display:block;color:var(--txt);font-size:20px;margin-bottom:8px}
+.filtros{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:10px 0 0;font-size:14px;color:var(--mut)}
+.filtros select,.filtros input{background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:8px 12px;font-size:14px;font-family:inherit}
+.filtros input{width:64px}
+.filtros .fl{display:flex;align-items:center;gap:6px}
+.destacados{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 2px;font-size:14px}
+.destacados b{color:var(--gold)}
+.destacados button{padding:7px 13px;border-radius:999px;border:1px solid rgba(255,201,77,.4);background:rgba(255,201,77,.08);color:var(--txt);font-size:13px;font-weight:600}
+.box.ancha{max-width:980px}
+.ctabs{display:flex;gap:8px;overflow-x:auto;margin:6px 0 16px;scrollbar-width:none}
+.ctabs button{flex:0 0 auto;padding:9px 15px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font-weight:600;font-size:14px}
+.ctabs button.on{background:var(--grad);border-color:transparent}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:10px 0}
+.gal .ft{position:relative;aspect-ratio:3/4;border-radius:14px;background:var(--card) center/cover;border:1px solid var(--line);cursor:pointer}
+.gal .ft button{position:absolute;top:6px;right:6px;width:28px;height:28px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;font-size:13px}
+.gal .add{display:flex;align-items:center;justify-content:center;font-size:30px;color:var(--mut);border-style:dashed}
+.nota{background:rgba(255,201,77,.08);border:1px solid rgba(255,201,77,.3);border-radius:14px;padding:12px 14px;font-size:14px;margin:10px 0}
+.vertop{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.vertop .av{width:110px;height:110px;border-radius:22px;background:var(--card) center/cover;flex:0 0 110px;display:flex;align-items:center;justify-content:center;font-size:44px}
+.fila{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.chats .it{display:flex;justify-content:space-between;gap:10px;padding:12px;border:1px solid var(--line);border-radius:14px;margin-bottom:8px;cursor:pointer}
+.chats .it:hover{border-color:var(--a1)}
+.chats .it small{color:var(--mut)}
+.msgs{height:min(52vh,460px);overflow-y:auto;display:flex;flex-direction:column;gap:8px;padding:6px 2px;margin:8px 0}
+.msg{max-width:78%;padding:10px 14px;border-radius:18px;background:var(--card);border:1px solid var(--line);font-size:15px;line-height:1.4;word-wrap:break-word}
+.msg.yo{align-self:flex-end;background:var(--grad);border-color:transparent}
+.msg small{display:block;font-size:11px;opacity:.7;margin-top:3px}
+.escribir{display:flex;gap:8px}
+.escribir input{flex:1;background:var(--bg);border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:12px 16px;font-size:15px;font-family:inherit}
+.ayudaBtn{position:fixed;right:18px;bottom:18px;z-index:55;padding:14px 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;box-shadow:0 10px 30px rgba(255,61,127,.4)}
+.ayudaBox{position:fixed;right:18px;bottom:80px;z-index:56;width:min(380px,calc(100vw - 36px));max-height:70vh;display:none;flex-direction:column;background:var(--bg2);border:1px solid var(--line);border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.5);overflow:hidden}
+.ayudaBox.on{display:flex}
+.ayudaBox .cab{padding:14px 16px;background:var(--grad);font-weight:700;display:flex;justify-content:space-between}
+.ayudaBox .cuerpo{padding:12px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;flex:1}
+.ayudaBox .chips{display:flex;flex-wrap:wrap;gap:6px}
+.ayudaBox .chips button{padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--txt);font-size:13px}
+.ayudaBox .escribir{padding:10px;border-top:1px solid var(--line)}
 .modos{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding-top:8px}
 .modo{padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);font-weight:600;font-size:14px}
 .modo.on{background:#fff;color:#111;border-color:#fff}
@@ -211,7 +247,9 @@ footer a:hover{color:var(--txt)}
     </div>
   </section>
 
+  <div class="destacados" id="destacados"></div>
   <div class="modos" id="modos"></div>
+  <div class="filtros" id="filtros"></div>
   <nav class="tabs" id="tabs"></nav>
   <div class="subs" id="subs"></div>
 
@@ -275,6 +313,26 @@ footer a:hover{color:var(--txt)}
   <div class="swap" id="aSwap">¿Nuevo aquí? <a onclick="modoRegistro(true)">Crea tu cuenta gratis</a></div>
 </div></div>
 
+<!-- Ver perfil -->
+<div class="modal" id="mVer"><div class="box ancha"><button class="x" onclick="cerrar('mVer')">✕</button><div id="verZona"></div></div></div>
+
+<!-- Chat privado -->
+<div class="modal" id="mChat"><div class="box ancha">
+  <button class="x" onclick="cerrarChat()">✕</button>
+  <h2 id="chatTit">💬</h2>
+  <p class="s" data-i18n="chatpriv">Chat privado: solo lo veis vosotros dos.</p>
+  <div class="msgs" id="chatMsgs"></div>
+  <div class="escribir"><input id="chatTxt" maxlength="1000" data-i18n-ph="ph_msg" placeholder="Escribe un mensaje…" onkeydown="if(event.key==='Enter')enviarMsg()"><button class="btn btn-main" onclick="enviarMsg()">➤</button></div>
+</div></div>
+
+<!-- Atención al cliente automática -->
+<button class="ayudaBtn" onclick="abrirAyuda()" id="ayudaBtn">💬 <span data-i18n="ayuda">Ayuda</span></button>
+<div class="ayudaBox" id="ayudaBox">
+  <div class="cab"><span data-i18n="ayudatit">Atención al cliente · 24 h</span><button onclick="$('ayudaBox').classList.remove('on')" style="background:none;color:#fff;font-size:18px">✕</button></div>
+  <div class="cuerpo" id="ayudaCuerpo"></div>
+  <div class="escribir"><input id="ayudaTxt" maxlength="300" data-i18n-ph="ph_ayuda" placeholder="Escribe tu pregunta…" onkeydown="if(event.key==='Enter')preguntar()"><button class="btn btn-main" onclick="preguntar()">➤</button></div>
+</div>
+
 <!-- Nueva quedada -->
 <div class="modal" id="mQuedada"><div class="box">
   <button class="x" onclick="cerrar('mQuedada')">✕</button>
@@ -287,6 +345,9 @@ footer a:hover{color:var(--txt)}
   <label class="f"><span data-i18n="q_lugar">Sitio de encuentro</span><input id="qLugar" maxlength="80"></label>
   <div style="display:flex;gap:10px"><label class="f" style="flex:1"><span data-i18n="q_plazas">Plazas</span><input id="qPlazas" type="number" min="2" max="100" value="6"></label>
   <label class="f" style="flex:1"><span data-i18n="q_tipo">Tipo</span><select id="qTipo"><option value="grupo" data-i18n="m_grupo">En grupo</option><option value="uno" data-i18n="m_uno">Uno a uno</option></select></label></div>
+  <label class="f"><span data-i18n="q_quien">¿Quién puede apuntarse?</span><select id="qQuien">
+    <option value="todos" data-i18n="vq_todos">Todo el mundo</option><option value="solo" data-i18n="vq_solo">Personas que vienen solas</option>
+    <option value="amigo" data-i18n="vq_amigo">Personas que vienen con un amigo o amiga</option><option value="pareja" data-i18n="vq_pareja">Parejas</option></select></label>
   <label class="f"><span data-i18n="q_desc">Detalles (opcional)</span><textarea id="qDesc" rows="2" maxlength="200"></textarea></label>
   <button class="btn btn-main full" onclick="guardarQuedada()" data-i18n="q_publicar">Publicar quedada</button>
   <div class="err" id="qErr"></div>
@@ -311,16 +372,25 @@ footer a:hover{color:var(--txt)}
     <option value="ambos" data-i18n="m_ambos">En grupo o uno a uno</option>
     <option value="grupo" data-i18n="m_sologrupo">Solo en grupo</option>
     <option value="uno" data-i18n="m_solouno">Solo uno a uno</option></select></label>
+  <label class="f"><span data-i18n="pvengo">¿Vienes solo o acompañado?</span><select id="pVengo">
+    <option value="solo" data-i18n="v_solo">Vengo solo/a</option>
+    <option value="amigo" data-i18n="v_amigo">Vengo con un amigo o amiga</option>
+    <option value="pareja" data-i18n="v_pareja">Venimos en pareja</option>
+    <option value="abierto" data-i18n="v_abierto">Según el plan</option></select></label>
+  <div class="f"><span data-i18n="pgeo">Ubicación para ver gente cerca (aproximada, nunca exacta)</span>
+    <button type="button" class="btn btn-ghost" onclick="usarUbicacion(true)" id="pGeoBtn">📍 Usar mi ubicación</button></div>
   <div class="pick" id="pPick"></div>
   <button class="btn btn-main full" onclick="guardarPerfil()" data-i18n="guardar">Guardar perfil</button>
   <div class="err" id="pErr"></div>
 </div></div>
 
 <!-- Mi cuenta -->
-<div class="modal" id="mCuenta"><div class="box">
+<div class="modal" id="mCuenta"><div class="box ancha">
   <button class="x" onclick="cerrar('mCuenta')">✕</button>
   <h2 id="cTit">Mi cuenta</h2>
   <p class="s" id="cSub"></p>
+  <div class="ctabs" id="cTabs"></div>
+  <div id="cZona"></div>
   <div id="cDueno" style="display:none">
     <div class="kpis">
       <div class="kpi"><b id="kUsu">0</b><span>Usuarios registrados</span></div>
@@ -380,7 +450,7 @@ footer a:hover{color:var(--txt)}
   <h3>Qué datos guardamos</h3>
   <p>Tu correo, tu perfil (foto, nick, ciudad, edad, texto) y los planes a los que te apuntas. Los usamos solo para que la web funcione y para que otras personas registradas vean tu tarjeta. No vendemos tus datos. Puedes borrar tu cuenta cuando quieras desde Mi cuenta o escribiéndonos.</p>
   <h3>Normas de la comunidad</h3>
-  <p>Solo mayores de 18 años. Fotos reales y sin desnudos. Respeto siempre. Prohibido el acoso, el spam y cualquier cobro entre usuarios. Los perfiles denunciados se revisan y pueden eliminarse.</p>
+  <p>Solo mayores de 18 años. Fotos reales y sin desnudos explícitos (tampoco en el álbum privado), y nunca fotos de otras personas sin su permiso. Respeto siempre. Prohibido el acoso, el spam y cualquier cobro entre usuarios. Los perfiles denunciados se revisan y pueden eliminarse.</p>
   <h3>Grupos de apoyo</h3>
   <p>Son encuentros entre personas, no terapia profesional. Si necesitas ayuda urgente llama al 024 o al 112.</p>
   <h3>Pagos</h3>
@@ -434,6 +504,22 @@ var COLORES = ["#ff3d7f,#7b2ff7","#ff9a3d,#ff3d7f","#2fd48a,#0b7cff","#7b2ff7,#0
 var I18N = {
  es: {},
  en: {
+  a_km:"%d km away", menos_km:"Within %d km", cualquier_dist:"Any distance", vq_cualquiera:"Who comes: everyone",
+  v_solo:"Coming alone", v_amigo:"With a friend", v_pareja:"As a couple", v_abierto:"Depends on the plan",
+  vq_todos:"Everyone", vq_solo:"For people coming alone", vq_amigo:"For people coming with a friend", vq_pareja:"For couples",
+  geo_usar:"Use my location", geo_ok:"Location saved (approximate)", geo_no:"Could not get your location. Check the browser permission.",
+  hoy_destacan:"Trending today", mensaje:"Message", ct_perfil:"My profile", ct_fotos:"My photos", ct_album:"Private album", ct_chats:"Messages", ct_misq:"My meetups",
+  planes_ap:"plans joined", cargando:"Loading…", fotos_txt:"Up to 6 photos that registered people will see on your profile.",
+  album_txt:"Up to 6 photos that only the people you approve can see (18+ with Premium).",
+  album_normas:"🔞 Suggestive photos are fine. Explicit nudity, sexual acts and photos of other people without their consent are not allowed: this protects everyone and keeps the site open.",
+  album_acceso:"People who asked to see your album", sin_peticiones:"Nobody has asked for access yet.", dar_acceso:"Give access", quitar:"Remove access",
+  acceso_dado:"Access granted.", acceso_quitado:"Access removed.", max6:"6 photos maximum.", foto_ok:"Photo uploaded.", sin_fotos:"No photos yet.",
+  album_cerrado:"Private album. Its owner decides who can see it.", pedir_acceso:"Ask for access", peticion_ok:"Request sent. You will get access when they approve it.",
+  chat_vacio:"Say hi and suggest a plan 👋", sin_chats:"No conversations yet. Tap 💬 on a card to message someone.",
+  misq_vacio:"You have not joined any meetup yet.", ayuda_hola:"Hi! 👋 I am the QuedarPara assistant. Ask me anything or tap one of these questions:",
+  ayuda_nose:"I don't have that answer yet. Email us at <b>community16jalda@gmail.com</b> and we will reply as soon as possible. I have noted your question to improve.",
+  pvengo:"Are you coming alone or with someone?", pgeo:"Location to see people nearby (approximate, never exact)", chatpriv:"Private chat: only the two of you can see it.",
+  ph_msg:"Write a message…", ayuda:"Help", ayudatit:"Customer support · 24 h", ph_ayuda:"Type your question…", q_quien:"Who can join?",
   m_todos:"All", m_grupo:"In a group", m_uno:"One to one", v_personas:"People", v_quedadas:"Meetups with a date",
   q_crear:"Create meetup", q_voy:"You're going", q_llena:"Full", q_apuntarme:"I'm in", q_organiza:"hosted by", q_plazasocup:"spots taken",
   q_entra:"<b>Join free to see every meetup in your city</b>Below are some examples.",
@@ -464,7 +550,7 @@ var I18N = {
   activar:"Activate Premium · €5/month", m18t:"🔞 Adults only (18+)",
   m18p:"The Dating and Special section is for adults only. Respect always: if someone says no, it means no. You can block and report any profile.",
   m18si:"I am 18 or older", volver:"Back",
-  legal:"<h2>Legal notice, privacy and rules</h2><h3>Owner</h3><p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com</p><h3>What data we keep</h3><p>Your email, your profile (photo, nickname, city, age, text) and the plans you join. We use them only to run the site and so that other registered people can see your card. We never sell your data. You can delete your account anytime from My account or by writing to us.</p><h3>Community rules</h3><p>Adults only (18+). Real photos, no nudity. Respect always. Harassment, spam and any payment between users are forbidden. Reported profiles are reviewed and may be removed.</p><h3>Support groups</h3><p>These are meetings between people, not professional therapy. If you need urgent help call your local emergency number (112 in Europe).</p><h3>Payments</h3><p>Premium costs €5 a month, is charged securely with Stripe and can be cancelled at any time.</p>",
+  legal:"<h2>Legal notice, privacy and rules</h2><h3>Owner</h3><p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com</p><h3>What data we keep</h3><p>Your email, your profile (photo, nickname, city, age, text) and the plans you join. We use them only to run the site and so that other registered people can see your card. We never sell your data. You can delete your account anytime from My account or by writing to us.</p><h3>Community rules</h3><p>Adults only (18+). Real photos, no explicit nudity (also in the private album), and never photos of other people without their consent. Respect always. Harassment, spam and any payment between users are forbidden. Reported profiles are reviewed and may be removed.</p><h3>Support groups</h3><p>These are meetings between people, not professional therapy. If you need urgent help call your local emergency number (112 in Europe).</p><h3>Payments</h3><p>Premium costs €5 a month, is charged securely with Stripe and can be cancelled at any time.</p>",
   todo:"All", todos:"All", ejemplo:"EXAMPLE", quedar:"Meet", bloquear:"Block or report", seccionpro:"Premium section", desbloq5:"Unlock · €5/month",
   vacio:"<b>Nobody with this plan here yet</b>Be the first to join and people will find you.<br><br><button class=\"btn btn-main\" onclick=\"empezar()\">Join this plan</button>",
   t_ejemplo:"This is an example card. Create your profile and you will appear here!", t_hecho:"Done! We have let them know you want to meet.",
@@ -481,7 +567,21 @@ var I18N = {
 };
 var NOM_EN = {};
 CATALOGO.forEach(function(c){ NOM_EN[c.id] = c.en; c.planes.forEach(function(p){ NOM_EN[p[0]] = p[3]; }); });
-var ES_TXT = {m_todos:"Todos", m_grupo:"En grupo", m_uno:"Uno a uno", v_personas:"Personas", v_quedadas:"Quedadas con fecha",
+var ES_TXT = {edad:"Edad", a_km:"a %d km", menos_km:"A menos de %d km", cualquier_dist:"Cualquier distancia", vq_cualquiera:"Quién viene: todos",
+ v_solo:"Vengo solo/a", v_amigo:"Con un amigo o amiga", v_pareja:"En pareja", v_abierto:"Según el plan",
+ vq_todos:"Todo el mundo", vq_solo:"Para quien viene solo/a", vq_amigo:"Para quien viene con amigo/a", vq_pareja:"Para parejas",
+ geo_usar:"Usar mi ubicación", geo_ok:"Ubicación guardada (aproximada)", geo_no:"No se pudo obtener la ubicación. Revisa el permiso del navegador.",
+ hoy_destacan:"Hoy destacan", mensaje:"Mensaje", ct_perfil:"Mi perfil", ct_fotos:"Mis fotos", ct_album:"Álbum privado", ct_chats:"Mensajes", ct_misq:"Mis quedadas",
+ planes_ap:"planes apuntados", cargando:"Cargando…", fotos_txt:"Hasta 6 fotos que verá la gente registrada en tu perfil.",
+ album_txt:"Hasta 6 fotos que solo ven las personas a las que tú das acceso (mayores de 18 con Premium).",
+ album_normas:"🔞 Fotos sugerentes sí. No se permiten desnudos explícitos, actos sexuales ni fotos de otras personas sin su permiso: así protegemos a todos y la web sigue abierta.",
+ album_acceso:"Personas que han pedido ver tu álbum", sin_peticiones:"Todavía nadie ha pedido acceso.", dar_acceso:"Dar acceso", quitar:"Quitar acceso",
+ acceso_dado:"Acceso concedido.", acceso_quitado:"Acceso retirado.", max6:"Máximo 6 fotos.", foto_ok:"Foto subida.", sin_fotos:"Sin fotos todavía.",
+ album_cerrado:"Álbum privado. Su dueño o dueña decide quién lo ve.", pedir_acceso:"Pedir acceso", peticion_ok:"Petición enviada. Te avisará cuando te dé acceso.",
+ chat_vacio:"Saluda y propón un plan 👋", sin_chats:"Todavía no tienes conversaciones. Pulsa 💬 en una tarjeta para escribir a alguien.",
+ misq_vacio:"Aún no te has apuntado a ninguna quedada.", ayuda_hola:"¡Hola! 👋 Soy el asistente de QuedarPara. Pregúntame lo que quieras o toca una de estas dudas:",
+ ayuda_nose:"No tengo esa respuesta todavía. Escríbenos a <b>community16jalda@gmail.com</b> y te respondemos lo antes posible. He apuntado tu pregunta para mejorar.",
+ m_todos:"Todos", m_grupo:"En grupo", m_uno:"Uno a uno", v_personas:"Personas", v_quedadas:"Quedadas con fecha",
  q_crear:"Crear quedada", q_voy:"Vas a ir", q_llena:"Completa", q_apuntarme:"Me apunto", q_organiza:"organiza", q_plazasocup:"plazas ocupadas",
  q_entra:"<b>Entra gratis para ver todas las quedadas de tu ciudad</b>Abajo tienes algunos ejemplos.",
  q_vacio:'<b>Aún no hay quedadas con este plan</b>Crea la primera y la gente de tu ciudad se apuntará.<br><br><button class="btn btn-main" onclick="nuevaQuedada()">＋ Crear quedada</button>',
@@ -533,6 +633,8 @@ function cambiarIdioma(){
 /* ===== ESTADO ===== */
 var fb = null, db = null, auth = null, usuario = null, miPerfil = null, perfiles = [], solicitudes = 0;
 var modoActual = "todos", vista = "personas", quedadas = [];
+var filtroDist = 0, edadMin = 18, edadMax = 99, vengoFiltro = "todos", miGeo = null, chatAbierto = null, chatEscucha = null, cTab = "perfil";
+try { miGeo = JSON.parse(localStorage.getItem("qpGeo") || "null"); } catch(e) {}
 var secActual = "todo", planActual = null, mayor18 = false, registro = false, fotoNueva = null;
 try { mayor18 = localStorage.getItem("qp18") === "1"; } catch(e) {}
 
@@ -560,6 +662,7 @@ function pintarTabs(){
     '<span class="sep"></span><button class="vista' + (vista === "personas" ? " on" : "") + '" onclick="elegirVista(\'personas\')">🧑 ' + T("v_personas") + '</button>' +
     '<button class="vista' + (vista === "quedadas" ? " on" : "") + '" onclick="elegirVista(\'quedadas\')">📅 ' + T("v_quedadas") + '</button>' +
     (vista === "quedadas" ? '<button class="btn btn-main" onclick="nuevaQuedada()">＋ ' + T("q_crear") + '</button>' : "");
+  pintarFiltros();
   var subs = "";
   var sec = SECCIONES.filter(function(s){ return s.id === secActual; })[0];
   if (sec) {
@@ -596,12 +699,13 @@ function tarjeta(p, ejemplo, i){
   return '<article class="card' + (bloqueada ? " blur" : "") + '">' +
     (ejemplo ? '<span class="badge-ej">' + T("ejemplo") + '</span>' : "") +
     (p.premium ? '<span class="badge-pro">★ PRO</span>' : "") +
-    '<div class="ph" ' + foto + ">" + (p.foto ? "" : PLAN[planes[0]].ic) + "</div><div class=\"shade\"></div>" +
+    '<div class="ph" ' + foto + (ejemplo ? "" : ' onclick="verPerfil(\'' + esc(p.uid) + '\')" style="cursor:pointer"') + ">" + (p.foto ? "" : PLAN[planes[0]].ic) + "</div><div class=\"shade\"></div>" +
     '<div class="info"><h3>' + esc(p.nick) + (p.edad ? ", " + esc(p.edad) : "") + "</h3>" +
-    '<div class="city">📍 ' + esc(p.ciudad || "") + "</div>" +
+    '<div class="city">📍 ' + esc(p.ciudad || "") + (distancia(p) !== null ? " · " + T("a_km").replace("%d", distancia(p)) : "") + "</div>" +
+    (p.vengo && VENGO_IC[p.vengo] ? '<span class="badge-modo">' + VENGO_IC[p.vengo] + " " + T("v_" + p.vengo) + "</span> " : "") +
     (p.modo === "grupo" ? '<span class="badge-modo">👥 ' + T("m_grupo") + "</span> " : p.modo === "uno" ? '<span class="badge-modo">🙋 ' + T("m_uno") + "</span> " : "") + tags +
     '<div class="row"><button class="btn btn-main" onclick="quedar(\'' + esc(p.uid || "") + "','" + planes[0] + "'," + (ejemplo ? 1 : 0) + ')">' + T("quedar") + '</button>' +
-    (ejemplo ? "" : '<button class="btn mini" title="' + T("bloquear") + '" onclick="denunciar(\'' + esc(p.uid) + '\')">⚑</button>') + "</div></div>" +
+    (ejemplo ? "" : '<button class="btn mini" title="' + T("mensaje") + '" onclick="abrirChat(\'' + esc(p.uid) + '\')">💬</button><button class="btn mini" title="' + T("bloquear") + '" onclick="denunciar(\'' + esc(p.uid) + '\')">⚑</button>') + "</div></div>" +
     '<div class="lockov"><div style="font-size:34px">🔒</div><b>' + T("seccionpro") + '</b><button class="btn btn-gold" onclick="abrir(\'mPro\')">' + T("desbloq5") + '</button></div>' +
     "</article>";
 }
@@ -614,6 +718,9 @@ function pintar(){
   var filtra = function(p){
     if (bloqueados.indexOf(p.uid) >= 0) return false;
     if (!modoVale(p.modo)) return false;
+    if (p.edad && (p.edad < edadMin || p.edad > edadMax)) return false;
+    if (vengoFiltro !== "todos" && p.vengo && p.vengo !== "abierto" && p.vengo !== vengoFiltro) return false;
+    if (filtroDist) { var dk = distancia(p); if (dk === null || dk > filtroDist) return false; }
     if (c && (p.ciudad || "").toLowerCase().indexOf(c) < 0) return false;
     if (q) {
       var txt = (p.planes || []).map(function(x){ return PLAN[x] ? PLAN[x].nom + " " + PLAN[x].sec.nom + " " + (NOM_EN[x] || "") + " " + (NOM_EN[PLAN[x].sec.id] || "") : ""; }).join(" ").toLowerCase() + " " + (p.nick || "").toLowerCase();
@@ -621,6 +728,7 @@ function pintar(){
     }
     return true;
   };
+  registrarBusqueda(q);
   var reales = perfiles.filter(filtra);
   // secciones que ya tienen gente real: ahí no se enseñan ejemplos
   var conGente = {};
@@ -678,6 +786,7 @@ function tarjetaQuedada(q){
     '<div class="qd">📅 ' + esc(fechaBonita(q.fecha, q.hora)) + '</div>' +
     '<div class="qd">📍 ' + esc(q.ciudad) + (q.lugar ? " · " + esc(q.lugar) : "") + '</div>' +
     '<div class="qd">' + (q.tipo === "uno" ? "🙋 " + T("m_uno") : "👥 " + T("m_grupo")) + " · " + T("q_organiza") + " " + esc(q.nick || q.creador_nick || "") + '</div>' +
+    (q.quien && q.quien !== "todos" ? '<div class="qd">' + VENGO_IC[q.quien] + " " + T("vq_" + q.quien) + '</div>' : "") +
     (q.desc ? '<div class="qd" style="color:var(--mut)">' + esc(q.desc) + '</div>' : "") +
     '<div class="qd"><b>' + ocupadas + "/" + q.plazas + "</b> " + T("q_plazasocup") + '</div><div class="barra"><i style="width:' + Math.min(100, Math.round(ocupadas * 100 / q.plazas)) + '%"></i></div>' +
     boton +
@@ -696,6 +805,7 @@ function pintarQuedadas(){
     if (secActual !== "todo" && p.sec.id !== secActual) return false;
     if (planActual && q.plan !== planActual) return false;
     if (modoActual !== "todos" && q.tipo !== modoActual) return false;
+    if (vengoFiltro !== "todos" && q.quien && q.quien !== "todos" && q.quien !== vengoFiltro) return false;
     if (c && (q.ciudad || "").toLowerCase().indexOf(c) < 0) return false;
     if (txt && (p.nom + " " + nomPlan(q.plan) + " " + (q.lugar || "") + " " + (q.desc || "")).toLowerCase().indexOf(txt) < 0) return false;
     return true;
@@ -725,7 +835,7 @@ function guardarQuedada(){
   var plan = $("qPlan").value, p = PLAN[plan];
   var d = {plan: plan, seccion: p.sec.id, premium: !p.sec.gratis, ciudad: $("qCiudad").value.trim(), fecha: $("qFecha").value,
     hora: $("qHora").value, lugar: $("qLugar").value.trim(), plazas: parseInt($("qPlazas").value, 10) || 0, tipo: $("qTipo").value,
-    desc: $("qDesc").value.trim(), creador: usuario.uid, creador_nick: (miPerfil && miPerfil.nick) || (usuario.displayName || "").split(" ")[0] || "",
+    desc: $("qDesc").value.trim(), quien: $("qQuien").value, creador: usuario.uid, creador_nick: (miPerfil && miPerfil.nick) || (usuario.displayName || "").split(" ")[0] || "",
     apuntados: [usuario.uid], creado: Date.now()};
   if (!d.ciudad || !d.fecha || !d.hora || !d.lugar) { $("qErr").textContent = T("q_faltan"); return; }
   if (d.fecha < hoyISO(0)) { $("qErr").textContent = T("q_pasada"); return; }
@@ -829,6 +939,8 @@ function abrirPerfil(){
   $("pEdad").value = p.edad || "";
   $("pBio").value = p.bio || "";
   $("pModo").value = p.modo || "ambos";
+  $("pVengo").value = p.vengo || "solo";
+  $("pGeoBtn").textContent = (p.geo || miGeo) ? "📍 " + T("geo_ok") : "📍 " + T("geo_usar");
   var f = p.foto || "";
   $("pPv").style.backgroundImage = f ? "url(" + f + ")" : "";
   $("pPv").textContent = f ? "" : "📷";
@@ -862,8 +974,9 @@ function guardarPerfil(){
   var planes = Array.prototype.map.call(document.querySelectorAll("#pPick .opt.on"), function(b){ return b.getAttribute("data-p"); });
   var edad = parseInt($("pEdad").value, 10);
   var datos = {uid: usuario.uid, nick: $("pNick").value.trim(), ciudad: $("pCity").value.trim(), edad: edad || null,
-    bio: $("pBio").value.trim(), planes: planes, modo: $("pModo").value, actualizado: Date.now()};
+    bio: $("pBio").value.trim(), planes: planes, modo: $("pModo").value, vengo: $("pVengo").value, actualizado: Date.now()};
   if (fotoNueva) datos.foto = fotoNueva;
+  if (miGeo) datos.geo = miGeo;
   if (!datos.nick || !datos.ciudad) { $("pErr").textContent = T("e_nombre"); return; }
   if (!edad || edad < 18) { $("pErr").textContent = T("e_18"); return; }
   if (!planes.length) { $("pErr").textContent = T("e_plan"); return; }
@@ -878,7 +991,8 @@ function abrirCuenta(){
   $("cTit").textContent = esDueno() ? T("c_dueno") : T("c_mi");
   $("cSub").textContent = (usuario.email || "") + (esDueno() ? T("c_total") : esPremium() ? T("c_pro") : T("c_free"));
   $("cPro").style.display = esPremium() ? "none" : "block";
-  $("cDueno").style.display = esDueno() ? "block" : "none";
+  cTab = esDueno() ? "dueno" : "perfil";
+  pintarCuenta();
   if (esDueno()) panelDueno();
   abrir("mCuenta");
 }
@@ -936,6 +1050,290 @@ function copiarPub(l){
   try { navigator.clipboard.writeText(t).then(function(){ aviso("Texto copiado"); }); } catch(e) { aviso("No se pudo copiar"); }
 }
 
+
+/* ===== CERCA DE TI, EDAD Y QUIÉN VIENE ===== */
+var VENGO_IC = {solo:"🙋", amigo:"👯", pareja:"💑", abierto:"✨"};
+function distancia(p){
+  if (!miGeo || !p || !p.geo) return null;
+  var R = 6371, toR = Math.PI / 180, dLa = (p.geo.lat - miGeo.lat) * toR, dLo = (p.geo.lon - miGeo.lon) * toR;
+  var a = Math.sin(dLa / 2) * Math.sin(dLa / 2) + Math.cos(miGeo.lat * toR) * Math.cos(p.geo.lat * toR) * Math.sin(dLo / 2) * Math.sin(dLo / 2);
+  return Math.max(1, Math.round(R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a))));
+}
+function usarUbicacion(desdePerfil){
+  if (!navigator.geolocation) { aviso(T("geo_no")); return; }
+  navigator.geolocation.getCurrentPosition(function(pos){
+    // se guarda aproximada (unos cientos de metros), nunca la posición exacta
+    miGeo = {lat: Math.round(pos.coords.latitude * 100) / 100, lon: Math.round(pos.coords.longitude * 100) / 100};
+    try { localStorage.setItem("qpGeo", JSON.stringify(miGeo)); } catch(e) {}
+    if (desdePerfil) $("pGeoBtn").textContent = "📍 " + T("geo_ok");
+    if (db && usuario && miPerfil) db.collection("perfiles").doc(usuario.uid).set({geo: miGeo}, {merge: true}).catch(function(){});
+    if (!filtroDist && !desdePerfil) filtroDist = 25;
+    pintarTabs(); pintar();
+  }, function(){ aviso(T("geo_no")); }, {timeout: 10000, maximumAge: 600000});
+}
+function pintarFiltros(){
+  var d = [0, 5, 10, 25, 50, 100];
+  var h = '<span class="fl">📍 <select onchange="cambiarDist(this.value)">' + d.map(function(x){
+      return '<option value="' + x + '"' + (filtroDist === x ? " selected" : "") + ">" + (x ? T("menos_km").replace("%d", x) : T("cualquier_dist")) + "</option>"; }).join("") + "</select></span>" +
+    '<span class="fl">🎂 ' + T("edad") + ' <input type="number" min="18" max="99" value="' + edadMin + '" onchange="edadMin=Math.max(18,parseInt(this.value,10)||18);pintar()"> – ' +
+    '<input type="number" min="18" max="99" value="' + edadMax + '" onchange="edadMax=Math.min(99,parseInt(this.value,10)||99);pintar()"></span>' +
+    '<span class="fl">👥 <select onchange="vengoFiltro=this.value;pintar()">' + ["todos", "solo", "amigo", "pareja"].map(function(x){
+      return '<option value="' + x + '"' + (vengoFiltro === x ? " selected" : "") + ">" + (x === "todos" ? T("vq_cualquiera") : VENGO_IC[x] + " " + T("v_" + x)) + "</option>"; }).join("") + "</select></span>";
+  $("filtros").innerHTML = h;
+}
+function cambiarDist(v){
+  filtroDist = parseInt(v, 10) || 0;
+  if (filtroDist && !miGeo) { usarUbicacion(false); return; }
+  pintar();
+}
+
+/* ===== DESTACADOS DEL DÍA (los prepara el motor de mejora) ===== */
+function cargarDestacados(){
+  fetch("destacados.json?t=" + new Date().toISOString().slice(0, 13)).then(function(r){ return r.json(); }).then(function(d){
+    var l = (d.planes || []).filter(function(x){ return PLAN[x]; }).slice(0, 8);
+    if (!l.length) return;
+    $("destacados").innerHTML = "<b>🔥 " + T("hoy_destacan") + "</b>" + l.map(function(x){
+      return '<button onclick="irA(\'' + PLAN[x].sec.id + '\');elegirPlan(\'' + x + '\')">' + PLAN[x].ic + " " + esc(nomPlan(x)) + "</button>"; }).join("");
+  }).catch(function(){});
+}
+var _ultBusq = "", _tBusq = null;
+function registrarBusqueda(q){
+  if (!db || !usuario || !q || q.length < 3 || q === _ultBusq) return;
+  clearTimeout(_tBusq);
+  _tBusq = setTimeout(function(){ _ultBusq = q; db.collection("busquedas").add({q: q.slice(0, 60), fecha: Date.now()}).catch(function(){}); }, 2500);
+}
+
+/* ===== FOTOS ===== */
+function comprimir(file, lado, maximo){
+  return new Promise(function(ok, mal){
+    var r = new FileReader();
+    r.onload = function(){
+      var img = new Image();
+      img.onload = function(){
+        var s = Math.min(1, lado / Math.max(img.width, img.height));
+        var cv = document.createElement("canvas");
+        cv.width = Math.round(img.width * s); cv.height = Math.round(img.height * s);
+        cv.getContext("2d").drawImage(img, 0, 0, cv.width, cv.height);
+        var q = 0.8, out = cv.toDataURL("image/jpeg", q);
+        while (out.length > maximo && q > 0.35) { q -= 0.07; out = cv.toDataURL("image/jpeg", q); }
+        ok(out);
+      };
+      img.onerror = mal; img.src = r.result;
+    };
+    r.onerror = mal; r.readAsDataURL(file);
+  });
+}
+var misFotos = [], miAlbum = {fotos: [], permitidos: []};
+function cargarMisFotos(){
+  if (!db || !usuario) return Promise.resolve();
+  return Promise.all([
+    db.collection("fotos").doc(usuario.uid).get().then(function(d){ misFotos = d.exists ? (d.data().lista || []) : []; }).catch(function(){ misFotos = []; }),
+    db.collection("privadas").doc(usuario.uid).get().then(function(d){ miAlbum = d.exists ? d.data() : {fotos: [], permitidos: []}; miAlbum.fotos = miAlbum.fotos || []; miAlbum.permitidos = miAlbum.permitidos || []; }).catch(function(){ miAlbum = {fotos: [], permitidos: []}; })
+  ]);
+}
+function subirFoto(privada, inp){
+  var f = inp.files && inp.files[0]; if (!f) return;
+  var lista = privada ? miAlbum.fotos : misFotos;
+  if (lista.length >= 6) { aviso(T("max6")); return; }
+  comprimir(f, 720, 90000).then(function(img){
+    lista.push(img);
+    var p = privada ? db.collection("privadas").doc(usuario.uid).set({fotos: miAlbum.fotos, permitidos: miAlbum.permitidos}) :
+      db.collection("fotos").doc(usuario.uid).set({lista: misFotos});
+    return p.then(function(){ aviso(T("foto_ok")); pintarCuenta(); });
+  }).catch(function(){ aviso(T("e_guardar")); });
+}
+function borrarFoto(privada, i){
+  var lista = privada ? miAlbum.fotos : misFotos;
+  lista.splice(i, 1);
+  var p = privada ? db.collection("privadas").doc(usuario.uid).set({fotos: miAlbum.fotos, permitidos: miAlbum.permitidos}) :
+    db.collection("fotos").doc(usuario.uid).set({lista: misFotos});
+  p.then(function(){ pintarCuenta(); }).catch(function(){ aviso(T("e_guardar")); });
+}
+function verFoto(src){ var w = window.open(""); if (w) w.document.write('<body style="margin:0;background:#000;display:flex;align-items:center;justify-content:center;min-height:100vh"><img src="' + src + '" style="max-width:100%;max-height:100vh">'); }
+function galeria(lista, privada, mia){
+  var h = '<div class="gal">' + lista.map(function(src, i){
+    return '<div class="ft" style="background-image:url(' + src + ')" onclick="verFoto(this.style.backgroundImage.slice(5,-2))">' +
+      (mia ? '<button onclick="event.stopPropagation();borrarFoto(' + (privada ? "true" : "false") + "," + i + ')">✕</button>' : "") + "</div>"; }).join("");
+  if (mia && lista.length < 6) h += '<label class="ft add">＋<input type="file" accept="image/*" hidden onchange="subirFoto(' + (privada ? "true" : "false") + ',this)"></label>';
+  return h + "</div>";
+}
+
+/* ===== MI CUENTA CON PESTAÑAS ===== */
+function pintarCuenta(){
+  var tabs = [["perfil", "👤 " + T("ct_perfil")], ["fotos", "📷 " + T("ct_fotos")], ["album", "🔞 " + T("ct_album")], ["chats", "💬 " + T("ct_chats")], ["misq", "📅 " + T("ct_misq")]];
+  if (esDueno()) tabs.unshift(["dueno", "👑 " + T("c_dueno")]);
+  $("cTabs").innerHTML = tabs.map(function(t){ return '<button class="' + (cTab === t[0] ? "on" : "") + '" onclick="cTab=\'' + t[0] + '\';pintarCuenta()">' + t[1] + "</button>"; }).join("");
+  $("cDueno").style.display = cTab === "dueno" ? "block" : "none";
+  var z = $("cZona"); z.innerHTML = "";
+  if (cTab === "perfil") {
+    var p = miPerfil || {};
+    z.innerHTML = '<div class="vertop"><div class="av" style="background-image:url(' + (p.foto || "") + ')">' + (p.foto ? "" : "🙂") + '</div><div><h3>' + esc(p.nick || "") + (p.edad ? ", " + p.edad : "") + '</h3><div class="qd">📍 ' + esc(p.ciudad || "") + '</div>' +
+      (p.vengo ? '<div class="qd">' + VENGO_IC[p.vengo] + " " + T("v_" + p.vengo) + "</div>" : "") + '<div class="qd">' + (p.planes || []).length + " " + T("planes_ap") + "</div></div></div>" +
+      '<div class="fila"><button class="btn btn-main" onclick="cerrar(\'mCuenta\');abrirPerfil()">' + T("editar") + '</button><button class="btn btn-ghost" onclick="usarUbicacion(false)">📍 ' + (miGeo ? T("geo_ok") : T("geo_usar")) + "</button></div>";
+  } else if (cTab === "fotos" || cTab === "album") {
+    z.innerHTML = '<p class="s">' + T("cargando") + "</p>";
+    cargarMisFotos().then(function(){
+      if (cTab === "fotos") z.innerHTML = '<p class="s">' + T("fotos_txt") + "</p>" + galeria(misFotos, false, true);
+      if (cTab === "album") {
+        z.innerHTML = '<p class="s">' + T("album_txt") + '</p><div class="nota">' + T("album_normas") + "</div>" + galeria(miAlbum.fotos, true, true) +
+          "<h4 style='margin:16px 0 6px'>" + T("album_acceso") + '</h4><div id="peticiones" class="chats"><p class="s">' + T("cargando") + "</p></div>";
+        pintarPeticiones();
+      }
+    });
+  } else if (cTab === "chats") {
+    z.innerHTML = '<div class="chats" id="listaChats"><p class="s">' + T("cargando") + "</p></div>";
+    listaChats();
+  } else if (cTab === "misq") {
+    z.innerHTML = '<div class="grid" id="misQ"><p class="s">' + T("cargando") + "</p></div>";
+    db.collection("quedadas").where("apuntados", "array-contains", usuario.uid).get().then(function(x){
+      var l = []; x.forEach(function(d){ var q = d.data(); q.id = d.id; if (q.fecha >= hoyISO(0)) l.push(q); });
+      quedadas = quedadas.concat(l.filter(function(q){ return !quedadas.some(function(y){ return y.id === q.id; }); }));
+      l.sort(function(a, b){ return (a.fecha + a.hora).localeCompare(b.fecha + b.hora); });
+      $("misQ").innerHTML = l.length ? l.map(tarjetaQuedada).join("") : '<div class="empty">' + T("misq_vacio") + "</div>";
+    }).catch(function(){ $("misQ").innerHTML = '<div class="empty">' + T("misq_vacio") + "</div>"; });
+  }
+}
+function pintarPeticiones(){
+  db.collection("solicitudes").where("para", "==", usuario.uid).get().then(function(x){
+    var h = "";
+    x.forEach(function(d){
+      var s = d.data(); if (s.tipo !== "album") return;
+      var p = perfiles.filter(function(y){ return y.uid === s.de; })[0] || {nick: "…"};
+      var tiene = miAlbum.permitidos.indexOf(s.de) >= 0;
+      h += '<div class="it"><span>' + esc(p.nick) + (p.edad ? ", " + p.edad : "") + " · " + esc(p.ciudad || "") + "</span>" +
+        (tiene ? '<button class="btn btn-ghost" onclick="darAcceso(\'' + s.de + '\',false)">' + T("quitar") + "</button>" :
+                 '<button class="btn btn-main" onclick="darAcceso(\'' + s.de + '\',true)">' + T("dar_acceso") + "</button>") + "</div>";
+    });
+    $("peticiones").innerHTML = h || '<p class="s">' + T("sin_peticiones") + "</p>";
+  }).catch(function(){ $("peticiones").innerHTML = '<p class="s">' + T("sin_peticiones") + "</p>"; });
+}
+function darAcceso(uid, si){
+  var l = miAlbum.permitidos.filter(function(x){ return x !== uid; });
+  if (si) l.push(uid);
+  miAlbum.permitidos = l;
+  db.collection("privadas").doc(usuario.uid).set({fotos: miAlbum.fotos, permitidos: l}).then(function(){ aviso(si ? T("acceso_dado") : T("acceso_quitado")); pintarPeticiones(); })
+    .catch(function(){ aviso(T("e_guardar")); });
+}
+
+/* ===== VER EL PERFIL DE OTRA PERSONA ===== */
+function verPerfil(uid){
+  if (!usuario) { modoRegistro(true); abrir("mAuth"); return; }
+  var p = perfiles.filter(function(x){ return x.uid === uid; })[0]; if (!p) return;
+  var esCitas = (p.planes || []).some(function(x){ return PLAN[x] && PLAN[x].sec.adultos; });
+  var dk = distancia(p);
+  $("verZona").innerHTML = '<div class="vertop"><div class="av" style="background-image:url(' + (p.foto || "") + ')">' + (p.foto ? "" : "🙂") + "</div><div>" +
+    "<h2>" + esc(p.nick) + (p.edad ? ", " + p.edad : "") + '</h2><div class="qd">📍 ' + esc(p.ciudad || "") + (dk !== null ? " · " + T("a_km").replace("%d", dk) : "") + "</div>" +
+    (p.vengo ? '<div class="qd">' + VENGO_IC[p.vengo] + " " + T("v_" + p.vengo) + "</div>" : "") +
+    (p.modo === "grupo" ? '<div class="qd">👥 ' + T("m_grupo") + "</div>" : p.modo === "uno" ? '<div class="qd">🙋 ' + T("m_uno") + "</div>" : "") + "</div></div>" +
+    (p.bio ? '<p style="margin:8px 0">' + esc(p.bio) + "</p>" : "") +
+    '<div class="fila">' + (p.planes || []).filter(function(x){ return PLAN[x] && puedeVer(PLAN[x].sec); }).map(function(x){ return '<span class="tagq">' + PLAN[x].ic + " " + esc(nomPlan(x)) + "</span>"; }).join("") + "</div>" +
+    '<div class="fila"><button class="btn btn-main" onclick="cerrar(\'mVer\');abrirChat(\'' + uid + '\')">💬 ' + T("mensaje") + '</button><button class="btn btn-ghost" onclick="cerrar(\'mVer\');denunciar(\'' + uid + '\')">⚑ ' + T("bloquear") + "</button></div>" +
+    "<h4 style='margin:14px 0 4px'>📷 " + T("ct_fotos") + '</h4><div id="verFotos"><p class="s">' + T("cargando") + "</p></div>" +
+    (esCitas ? "<h4 style='margin:14px 0 4px'>🔞 " + T("ct_album") + '</h4><div id="verAlbum"><p class="s">' + T("cargando") + "</p></div>" : "");
+  abrir("mVer");
+  db.collection("fotos").doc(uid).get().then(function(d){
+    var l = d.exists ? (d.data().lista || []) : [];
+    $("verFotos").innerHTML = l.length ? galeria(l, false, false) : '<p class="s">' + T("sin_fotos") + "</p>";
+  }).catch(function(){ $("verFotos").innerHTML = '<p class="s">' + T("sin_fotos") + "</p>"; });
+  if (esCitas) db.collection("privadas").doc(uid).get().then(function(d){
+    var l = d.exists ? (d.data().fotos || []) : [];
+    $("verAlbum").innerHTML = l.length ? galeria(l, true, false) : '<p class="s">' + T("sin_fotos") + "</p>";
+  }).catch(function(){
+    $("verAlbum").innerHTML = '<div class="nota">🔒 ' + T("album_cerrado") + '</div><button class="btn btn-gold" onclick="pedirAlbum(\'' + uid + '\')">' + T("pedir_acceso") + "</button>";
+  });
+}
+function pedirAlbum(uid){
+  if (!esPremium()) { abrir("mPro"); return; }
+  if (!mayor18) { abrir("m18"); return; }
+  db.collection("solicitudes").add({de: usuario.uid, para: uid, tipo: "album", fecha: Date.now()})
+    .then(function(){ aviso(T("peticion_ok")); }).catch(function(){ aviso(T("t_noenvio")); });
+}
+
+/* ===== CHATS PRIVADOS ===== */
+function idChat(a, b){ return [a, b].sort().join("_"); }
+function nickDe(uid){ var p = perfiles.filter(function(x){ return x.uid === uid; })[0]; return p ? p.nick : "…"; }
+function abrirChat(otro){
+  if (!usuario) { modoRegistro(true); abrir("mAuth"); return; }
+  if (!miPerfil) { abrirPerfil(); return; }
+  if (otro === usuario.uid) return;
+  var id = idChat(usuario.uid, otro), part = [usuario.uid, otro].sort();
+  var nicks = {}; nicks[usuario.uid] = miPerfil.nick; nicks[otro] = nickDe(otro);
+  var ref = db.collection("chats").doc(id);
+  ref.get().then(function(d){
+    if (!d.exists) return ref.set({participantes: part, nicks: nicks, actualizado: Date.now(), ultimo: ""});
+  }).then(function(){
+    chatAbierto = {id: id, otro: otro};
+    $("chatTit").textContent = "💬 " + nickDe(otro);
+    $("chatMsgs").innerHTML = "";
+    abrir("mChat");
+    if (chatEscucha) chatEscucha();
+    chatEscucha = ref.collection("mensajes").orderBy("fecha").limitToLast(200).onSnapshot(function(snap){
+      var h = "";
+      snap.forEach(function(m){ var x = m.data();
+        h += '<div class="msg' + (x.de === usuario.uid ? " yo" : "") + '">' + esc(x.texto) + "<small>" + new Date(x.fecha).toLocaleString(LANG === "en" ? "en-GB" : "es-ES", {day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit"}) + "</small></div>"; });
+      $("chatMsgs").innerHTML = h || '<p class="s">' + T("chat_vacio") + "</p>";
+      $("chatMsgs").scrollTop = 1e9;
+    });
+  }).catch(function(){ aviso(T("t_noenvio")); });
+}
+function enviarMsg(){
+  var t = $("chatTxt").value.trim(); if (!t || !chatAbierto) return;
+  $("chatTxt").value = "";
+  var ref = db.collection("chats").doc(chatAbierto.id);
+  ref.collection("mensajes").add({de: usuario.uid, texto: t.slice(0, 1000), fecha: Date.now()}).then(function(){
+    return ref.update({actualizado: Date.now(), ultimo: t.slice(0, 80)});
+  }).catch(function(){ aviso(T("t_noenvio")); });
+}
+function cerrarChat(){ if (chatEscucha) { chatEscucha(); chatEscucha = null; } chatAbierto = null; cerrar("mChat"); }
+function listaChats(){
+  db.collection("chats").where("participantes", "array-contains", usuario.uid).get().then(function(x){
+    var l = []; x.forEach(function(d){ var c = d.data(); c.id = d.id; l.push(c); });
+    l.sort(function(a, b){ return (b.actualizado || 0) - (a.actualizado || 0); });
+    $("listaChats").innerHTML = l.length ? l.map(function(c){
+      var otro = c.participantes[0] === usuario.uid ? c.participantes[1] : c.participantes[0];
+      var n = (c.nicks && c.nicks[otro]) || nickDe(otro);
+      return '<div class="it" onclick="cerrar(\'mCuenta\');abrirChat(\'' + otro + '\')"><span><b>' + esc(n) + "</b><br><small>" + esc(c.ultimo || "") + "</small></span><small>" +
+        new Date(c.actualizado || 0).toLocaleDateString(LANG === "en" ? "en-GB" : "es-ES") + "</small></div>"; }).join("") : '<p class="s">' + T("sin_chats") + "</p>";
+  }).catch(function(){ $("listaChats").innerHTML = '<p class="s">' + T("sin_chats") + "</p>"; });
+}
+
+/* ===== ATENCIÓN AL CLIENTE AUTOMÁTICA ===== */
+var FAQ = [
+ {k:["precio","cuesta","premium","pagar","pago","suscrip","price","cost","pay","subscription"], es:"Crear tu cuenta es gratis y te da Deportes y Grupos de apoyo. <b>Premium cuesta 5 € al mes</b> y abre las 13 secciones, quedadas con fecha en todas, tarjeta destacada y el álbum privado. Se paga con tarjeta de forma segura con Stripe.", en:"Creating your account is free and gives you Sports and Support groups. <b>Premium is €5 a month</b> and unlocks all 13 sections, meetups in every section, a featured card and the private album. You pay securely by card with Stripe."},
+ {k:["cancel","baja","darme de baja","devol","reembolso","refund","unsubscribe"], es:"Puedes cancelar Premium cuando quieras, sin permanencia: escríbenos a <b>community16jalda@gmail.com</b> con el correo de tu cuenta y lo cancelamos ese mismo día. Mantienes Premium hasta el final del mes pagado.", en:"You can cancel Premium anytime, no commitment: email <b>community16jalda@gmail.com</b> from your account email and we cancel it the same day. You keep Premium until the end of the paid month."},
+ {k:["registr","cuenta","entrar","login","contraseña","password","acceder","sign"], es:"Pulsa <b>Entrar</b> arriba a la derecha y elige <b>Continuar con Google</b> o tu correo y una contraseña. Después completa tu perfil con foto, ciudad y los planes que te gustan.", en:"Tap <b>Log in</b> at the top right and choose <b>Continue with Google</b> or your email and a password. Then complete your profile with a photo, city and the plans you like."},
+ {k:["borrar","eliminar cuenta","delete","datos","privacidad","privacy"], es:"Tus datos son tuyos. Para borrar tu cuenta y todo lo que contiene, escríbenos a <b>community16jalda@gmail.com</b> desde el correo de tu cuenta. Nunca vendemos datos.", en:"Your data is yours. To delete your account and everything in it, email <b>community16jalda@gmail.com</b> from your account email. We never sell data."},
+ {k:["foto","album","álbum","desnud","nude","photo","picture","privad"], es:"En <b>Mi cuenta → Mis fotos</b> subes hasta 6 fotos que ve la gente registrada. En <b>Álbum privado</b> subes hasta 6 fotos más que solo ve quien tú apruebes (personas +18 con Premium). En ningún álbum se permiten desnudos explícitos ni fotos de otras personas sin su permiso.", en:"In <b>My account → My photos</b> you upload up to 6 photos that registered people can see. In the <b>Private album</b> you upload up to 6 more that only people you approve can see (18+ with Premium). Explicit nudity and photos of other people without their consent are not allowed in any album."},
+ {k:["chat","mensaje","hablar","escribir","message","talk"], es:"Pulsa el botón <b>💬</b> en la tarjeta o en el perfil de una persona para abrir un <b>chat privado</b>: solo lo veis vosotros dos. Tus conversaciones están en <b>Mi cuenta → Mensajes</b>.", en:"Tap the <b>💬</b> button on someone's card or profile to open a <b>private chat</b>: only the two of you can see it. Your conversations are in <b>My account → Messages</b>."},
+ {k:["quedada","crear","apunt","fecha","evento","meetup","event","join"], es:"Ve a <b>📅 Quedadas con fecha</b>, pulsa <b>＋ Crear quedada</b> y pon plan, día, hora, sitio y plazas. La gente de tu ciudad se apunta con un botón hasta llenarla. Tus quedadas están en <b>Mi cuenta → Mis quedadas</b>.", en:"Go to <b>📅 Meetups with a date</b>, tap <b>＋ Create meetup</b> and set the plan, day, time, place and spots. People in your city join with one tap until it fills up. Your meetups are in <b>My account → My meetups</b>."},
+ {k:["distancia","cerca","ubicaci","km","near","distance","location"], es:"Arriba eliges la <b>distancia</b> (5, 10, 25, 50 o 100 km) y la <b>edad</b>. La primera vez el navegador te pide permiso para la ubicación. Guardamos solo una ubicación <b>aproximada</b>, nunca la exacta.", en:"At the top you choose the <b>distance</b> (5, 10, 25, 50 or 100 km) and the <b>age</b>. The first time your browser asks for location permission. We only keep an <b>approximate</b> location, never the exact one."},
+ {k:["pareja","trio","trío","swinger","intercambio","amigo","acompañ","couple","threesome","friend"], es:"En tu perfil eliges si <b>vienes solo/a, con un amigo o amiga, o en pareja</b>. Arriba puedes filtrar por eso. En <b>Citas +18</b> están los tríos, el intercambio de parejas, el sexo en grupo y las fiestas liberales. Todo entre adultos y con respeto.", en:"In your profile you choose whether you come <b>alone, with a friend, or as a couple</b>. You can filter by that at the top. <b>Dating 18+</b> has threesomes, swinging, group sex and swinger parties. Adults only, always with respect."},
+ {k:["seguridad","denunci","bloque","acoso","molest","report","block","harass","safe"], es:"Pulsa <b>⚑</b> en cualquier tarjeta o perfil para <b>bloquear y denunciar</b>. Dejas de verle al momento y revisamos la denuncia. Consejo: queda siempre la primera vez en un sitio público.", en:"Tap <b>⚑</b> on any card or profile to <b>block and report</b>. You stop seeing them right away and we review the report. Tip: always meet in a public place the first time."},
+ {k:["apoyo","depres","triste","ansiedad","suicid","ayuda urgente","crisis","support group","sad"], es:"Los <b>Grupos de apoyo</b> son siempre gratis. Si lo estás pasando muy mal, llama ahora al <b>024</b> (gratis, 24 horas, en España). En una emergencia, al <b>112</b>. No estás solo/a.", en:"<b>Support groups</b> are always free. If you are struggling, please call your local helpline now (in Spain, <b>024</b>, free, 24 h). In an emergency, call <b>112</b>. You are not alone."},
+ {k:["edad","menor","18","age","minor"], es:"QuedarPara es <b>solo para mayores de 18 años</b>. La sección Citas +18 pide confirmarlo antes de entrar.", en:"QuedarPara is <b>for adults only (18+)</b>. The Dating 18+ section asks you to confirm it before entering."},
+ {k:["contact","hablar con alguien","humano","persona","email","correo","human"], es:"Escríbenos a <b>community16jalda@gmail.com</b> y te respondemos lo antes posible.", en:"Email us at <b>community16jalda@gmail.com</b> and we will reply as soon as possible."}
+];
+function abrirAyuda(){
+  var b = $("ayudaBox"); b.classList.toggle("on");
+  if (!$("ayudaCuerpo").innerHTML) {
+    var chips = LANG === "en" ? ["How much is Premium?", "How do I create a meetup?", "Private chats", "Photos and album", "Couples and threesomes", "Safety"] :
+      ["¿Cuánto cuesta Premium?", "¿Cómo creo una quedada?", "Chats privados", "Fotos y álbum", "Parejas y tríos", "Seguridad"];
+    $("ayudaCuerpo").innerHTML = '<div class="msg">' + T("ayuda_hola") + '</div><div class="chips">' + chips.map(function(c){ return '<button onclick="preguntar(this.textContent)">' + c + "</button>"; }).join("") + "</div>";
+  }
+}
+function preguntar(texto){
+  var q = (texto || $("ayudaTxt").value || "").trim(); if (!q) return;
+  $("ayudaTxt").value = "";
+  var n = q.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  var mejor = null, puntos = 0;
+  FAQ.forEach(function(f){ var p = 0; f.k.forEach(function(k){ if (n.indexOf(k.normalize("NFD").replace(/[\u0300-\u036f]/g, "")) >= 0) p++; }); if (p > puntos) { puntos = p; mejor = f; } });
+  var c = $("ayudaCuerpo");
+  c.innerHTML += '<div class="msg yo">' + esc(q) + "</div>";
+  c.innerHTML += '<div class="msg">' + (mejor ? mejor[LANG === "en" ? "en" : "es"] : T("ayuda_nose")) + "</div>";
+  c.scrollTop = 1e9;
+  if (!mejor && db) db.collection("preguntas").add({texto: q.slice(0, 300), fecha: Date.now(), idioma: LANG, uid: usuario ? usuario.uid : null}).catch(function(){});
+}
+
 /* ===== DATOS ===== */
 function cargar(){
   if (!db) { pintar(); return; }
@@ -948,7 +1346,7 @@ function cargar(){
   if (esDueno()) db.collection("solicitudes").get().then(function(s){ solicitudes = s.size; }).catch(function(){});
 }
 function arrancar(){
-  aplicarIdioma(); modoRegistro(false);
+  aplicarIdioma(); modoRegistro(false); cargarDestacados();
   if (FIREBASE_CONFIG) {
     try {
       fb = firebase.initializeApp(FIREBASE_CONFIG);
@@ -960,6 +1358,7 @@ function arrancar(){
         if (!u) { miPerfil = null; $("chipPro").style.display = "none"; pintarTabs(); cargar(); return; }
         db.collection("perfiles").doc(u.uid).get().then(function(d){
           miPerfil = d.exists ? d.data() : null;
+          if (miPerfil && miPerfil.geo && !miGeo) miGeo = miPerfil.geo;
           $("chipPro").style.display = esPremium() ? "inline-flex" : "none";
           $("bPro").style.display = esPremium() ? "none" : "inline-block";
           pintarTabs(); cargar();

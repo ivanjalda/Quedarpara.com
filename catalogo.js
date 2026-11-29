@@ -71,6 +71,8 @@ var CATALOGO = [
   ["conocer","👋","Conocer gente","Meet people"], ["cita","🌹","Cita","Date"], ["casual","🔥","Sexo casual","Casual sex"],
   ["amistad","🤞","Amistad y lo que surja","Friendship and more"], ["citasgrupo","🥂","Citas en grupo","Group dates"],
   ["speeddating","⏱️","Speed dating","Speed dating"], ["lgtbi","🏳️‍🌈","Quedadas LGTBI+","LGBTQ+ meetups"],
-  ["mas40","💫","Mayores de 40","Over 40s"], ["mas50","🌟","Mayores de 50","Over 50s"]]}
+  ["mas40","💫","Mayores de 40","Over 40s"], ["mas50","🌟","Mayores de 50","Over 50s"],
+  ["trios","💋","Tríos","Threesomes"], ["swinger","💞","Intercambio de parejas","Swinging"],
+  ["sexogrupo","🔥","Sexo en grupo","Group sex"], ["liberal","🥂","Fiestas liberales","Swinger parties"]]}
 ];
 if (typeof module !== "undefined") { module.exports = CATALOGO; }
