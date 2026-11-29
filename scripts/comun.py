@@ -29,7 +29,18 @@ SECCIONES = [
         ("conocer", "👋", "Conocer gente"), ("cita", "🌹", "Cita"), ("casual", "🔥", "Sexo casual"),
         ("amistad", "🤞", "Amistad y lo que surja")]),
 ]
-PLANES = {p[0]: {"id": p[0], "ic": p[1], "nom": p[2], "sec": s[0], "sec_nom": s[2], "sec_ic": s[1], "gratis": s[3]}
+NOM_EN = {"deportes": "Sports", "ocio": "Going out", "locos": "Crazy plans", "apoyo": "Support groups", "citas": "Dating 18+",
+          "correr": "Running", "gimnasio": "Gym", "bici": "Bike rides", "padel": "Padel", "senderismo": "Hiking", "nadar": "Swimming",
+          "futbol": "Football match", "yoga": "Outdoor yoga", "escalada": "Climbing", "fiesta": "Partying", "copas": "Drinks",
+          "cenar": "Dinner", "cafe": "Coffee", "cine": "Cinema", "teatro": "Theatre", "conciertos": "Concerts", "karaoke": "Karaoke",
+          "gaming": "Gaming", "festivales": "Festivals", "desconocidos": "Dinner with strangers", "sorpresa": "Surprise trip",
+          "amanecer": "Sunrise at the beach", "tapas": "Group tapas crawl", "paintball": "Paintball", "picnic": "Night picnic",
+          "futbolin": "Table football tournament", "cocina": "Cooking battle", "bailar": "Group salsa class", "series": "TV series marathon",
+          "separacion": "Breakups", "depresion": "Grey days", "perdida": "Losing a loved one", "soledad": "Loneliness",
+          "enfermedad": "Illness", "ansiedad": "Anxiety and stress", "padres": "Single parents", "conocer": "Meeting people",
+          "cita": "A date", "casual": "Casual sex", "amistad": "Friendship and more"}
+PLANES = {p[0]: {"id": p[0], "ic": p[1], "nom": p[2], "sec": s[0], "sec_nom": s[2], "sec_ic": s[1], "gratis": s[3],
+                 "en": NOM_EN[p[0]], "sec_en": NOM_EN[s[0]]}
           for s in SECCIONES for p in s[4]}
 
 
@@ -84,7 +95,7 @@ def subir(mensaje, archivos):
     """Guarda en el repositorio los archivos cambiados (si hay cambios)."""
     git("config", "user.name", "Motor QuedarPara")
     git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
-    git("add", *archivos)
+    git("add", "-A", "--", *archivos)
     ok, _ = git("diff", "--cached", "--quiet")
     if ok:
         return False

@@ -3,16 +3,19 @@
 
 Cada dia, sin que nadie toque nada:
 1. Cuenta la gente real apuntada a cada plan y en cada ciudad (Firebase).
-2. Crea o actualiza una pagina propia para cada plan (planes/correr.html, planes/cine.html...),
-   con sus numeros reales del dia, para que Google y Bing nos encuentren por cada busqueda
-   ("quedar para correr", "gente para ir al cine"...).
-3. Rehace el mapa de la web (sitemap.xml) y robots.txt para los buscadores.
-4. Guarda el crecimiento del dia (usuarios, Premium, nuevos, plan estrella) y una lista de
-   mejoras recomendadas, que el dueno ve en su panel de "Mi cuenta".
+2. Crea o actualiza una pagina propia para cada plan, en espanol (planes/correr.html)
+   y en ingles (planes/en/correr.html), con sus numeros reales del dia, para que
+   Google y Bing nos encuentren por cada busqueda en los dos idiomas.
+3. Rehace el mapa de la web (sitemap.xml) y robots.txt, y avisa a Bing (IndexNow).
+4. Prepara la publicacion del dia para redes sociales (scripts/redes.py).
+5. Guarda el crecimiento del dia y una lista de mejoras recomendadas, que el dueno
+   ve en su panel de "Mi cuenta".
 Nada se inventa: si un plan aun no tiene gente, la pagina invita a ser el primero.
 """
 import html
+import json
 import os
+import urllib.request
 from datetime import datetime, timedelta, timezone
 
 from comun import PLANES, SECCIONES, base_url, firebase, subir
@@ -20,6 +23,42 @@ from comun import PLANES, SECCIONES, base_url, firebase, subir
 AHORA = datetime.now(timezone.utc)
 HOY = AHORA.strftime("%Y-%m-%d")
 BASE = base_url()
+INDEXNOW = "8f3c2a71d94e4b6fa05e2c7b19d6e3a4"  # llave publica para avisar a Bing (archivo <llave>.txt)
+
+TX = {
+    "es": {"entrar": "Entrar gratis", "todos": "Todos los planes", "act": "Actualizado el", "ap1": "persona apuntada",
+           "apN": "personas apuntadas", "ciud": "ciudades con gente", "sec": "sección", "quiero": "Quiero quedar para",
+           "otros": "Otros planes de", "ciudh": "Ciudades con gente para", "gratis": "Gratis.", "pro": "Sección Premium.",
+           "lead": "Encuentra gente de tu ciudad para %s. Elige el plan, crea tu perfil con foto y queda hoy mismo. %s",
+           "hay": "Ahora mismo hay <b>%d %s</b> en QuedarPara con ganas de quedar para %s.",
+           "nuevo": "Este plan acaba de abrir. Apúntate el primero y te encontrará la gente de tu ciudad que quiere lo mismo.",
+           "apoyo": "💚 Encuentros en grupo para hablar y acompañarse, siempre gratis. Si lo estás pasando muy mal, llama al <b>024</b> (gratis, 24 horas). En una emergencia, al <b>112</b>.",
+           "citas": "🔞 Solo mayores de 18 años. Respeto siempre: si alguien no quiere, es no. Puedes bloquear y denunciar cualquier perfil.",
+           "premium": "★ <b>Premium · 5 €/mes</b>: todas las secciones, planes ilimitados, tarjeta destacada y ver quién quiere quedar contigo. Cancelas cuando quieras.",
+           "titulo": "Quedar para %s | Gente para %s en tu ciudad · QuedarPara",
+           "desc": "Encuentra gente para %s en tu ciudad. %s Crea tu perfil gratis en QuedarPara.",
+           "descN": "%d personas apuntadas.", "desc0": "Sé el primero en apuntarte.", "h1": "Quedar para <span>%s</span>",
+           "ih1": "Todos los planes para <span>quedar</span>", "ilead": "%d planes en 5 secciones. Elige el tuyo y encuentra gente de tu ciudad.",
+           "itit": "Todos los planes para quedar · QuedarPara",
+           "idesc": "Quedar para correr, salir de fiesta, cenar, ir al cine, hablar o conocer gente: %d planes.",
+           "apts": "%d apuntados", "primero": "Sé el primero", "persona": "persona", "personas": "personas", "otro": "English"},
+    "en": {"entrar": "Join free", "todos": "All plans", "act": "Updated on", "ap1": "person joined",
+           "apN": "people joined", "ciud": "cities with people", "sec": "section", "quiero": "I want to meet for",
+           "otros": "More plans in", "ciudh": "Cities with people for", "gratis": "Free.", "pro": "Premium section.",
+           "lead": "Find people in your city for %s. Pick the plan, create your profile with a photo and meet today. %s",
+           "hay": "Right now there are <b>%d %s</b> on QuedarPara who want to meet for %s.",
+           "nuevo": "This plan has just opened. Be the first to join and people in your city who want the same will find you.",
+           "apoyo": "💚 Group meetings to talk and support each other, always free. If you are struggling, call your local helpline (in Spain, <b>024</b>). In an emergency, call <b>112</b>.",
+           "citas": "🔞 Adults only (18+). Respect always: if someone says no, it means no. You can block and report any profile.",
+           "premium": "★ <b>Premium · €5/month</b>: every section, unlimited plans, featured card and see who wants to meet you. Cancel anytime.",
+           "titulo": "Meet people for %s | Find people for %s in your city · QuedarPara",
+           "desc": "Find people for %s in your city. %s Create your free profile on QuedarPara.",
+           "descN": "%d people joined.", "desc0": "Be the first to join.", "h1": "Meet people for <span>%s</span>",
+           "ih1": "Every plan to <span>meet people</span>", "ilead": "%d plans in 5 sections. Pick yours and find people in your city.",
+           "itit": "Every plan to meet people · QuedarPara",
+           "idesc": "Meet people to go running, party, have dinner, go to the cinema, talk or date: %d plans.",
+           "apts": "%d joined", "primero": "Be the first", "persona": "person", "personas": "people", "otro": "Español"},
+}
 
 
 def e(s):
@@ -58,10 +97,12 @@ body{background:var(--bg);color:var(--txt);font-family:Outfit,system-ui,sans-ser
 a{color:inherit;text-decoration:none}
 .wrap{width:100%;padding:0 clamp(16px,3vw,48px)}
 header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,11,18,.9);backdrop-filter:blur(12px);z-index:5}
-.top{display:flex;justify-content:space-between;align-items:center;height:64px}
-.logo{font-weight:800;font-size:22px}.logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.top{display:flex;justify-content:space-between;align-items:center;height:64px;gap:10px}
+.logo{font-weight:800;font-size:22px;display:flex;align-items:center;gap:10px}.logo img{width:34px;height:34px}
+.logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.acc{display:flex;gap:8px;align-items:center}
 .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;background:var(--grad);color:#fff}
-.btn.g{background:transparent;border:1px solid var(--line)}
+.btn.g{background:transparent;border:1px solid var(--line);padding:10px 16px}
 .hero{padding:56px 0 30px}
 .hero .ic{font-size:64px}
 h1{font-size:clamp(32px,5vw,58px);line-height:1.05;letter-spacing:-1px;margin:10px 0}
@@ -81,79 +122,87 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding:28px 0;color:var
 """
 
 
-def pagina(titulo, descripcion, ruta, cuerpo, raiz="../"):
-    url = BASE + ruta
+def rutas(pid, lang):
+    """Ruta publica de una pagina de plan (pid=None para el indice)."""
+    pre = "planes/" if lang == "es" else "planes/en/"
+    return pre + ("%s.html" % pid if pid else "")
+
+
+def pagina(lang, titulo, descripcion, pid, cuerpo):
+    t = TX[lang]
+    ruta, otra = rutas(pid, lang), rutas(pid, "en" if lang == "es" else "es")
+    raiz = "../" if lang == "es" else "../../"
+    app = raiz + "index.html" + ("" if lang == "es" else "?lang=en")
+    hacia_otra = ("en/" if lang == "es" else "../") + ("%s.html" % pid if pid else "")
     return """<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s">
+<link rel="alternate" hreflang="es" href="%s"><link rel="alternate" hreflang="en" href="%s"><link rel="alternate" hreflang="x-default" href="%s">
 <meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">
-<meta name="theme-color" content="#0b0b12">
-<link rel="icon" href="%sfavicon.svg">
+<meta name="theme-color" content="#0b0b12"><link rel="icon" type="image/svg+xml" href="%sfavicon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>%s</style></head><body>
-<header><div class="wrap top"><a class="logo" href="%s">Quedar<b>Para</b></a><a class="btn" href="%s">Entrar gratis</a></div></header>
+<header><div class="wrap top"><a class="logo" href="%s"><img src="%sfavicon.svg" alt="">Quedar<b>Para</b></a>
+<div class="acc"><a class="btn g" href="%s" hreflang="%s">%s</a><a class="btn" href="%s">%s</a></div></div></header>
 <main class="wrap">%s</main>
-<footer><div class="wrap">© %d QuedarPara · Community16 LLC · <a href="%splanes/">Todos los planes</a> · Actualizado el %s</div></footer>
+<footer><div class="wrap">© %d QuedarPara · Community16 LLC · <a href="%s">%s</a> · %s %s</div></footer>
 </body></html>
-""" % (e(titulo), e(descripcion), e(url), e(titulo), e(descripcion), e(url), raiz, ESTILO, raiz, raiz,
-       cuerpo, AHORA.year, raiz, AHORA.strftime("%d/%m/%Y"))
+""" % (lang, e(titulo), e(descripcion), e(BASE + ruta), e(BASE + rutas(pid, "es")), e(BASE + rutas(pid, "en")),
+       e(BASE + rutas(pid, "es")), e(titulo), e(descripcion), e(BASE + ruta), raiz, ESTILO, app, raiz,
+       hacia_otra, "en" if lang == "es" else "es", t["otro"], app, t["entrar"], cuerpo, AHORA.year,
+       "./" if pid is None else ("./" if True else ""), t["todos"], t["act"], AHORA.strftime("%d/%m/%Y"))
 
 
-def pagina_plan(p, datos):
+def pagina_plan(p, datos, lang):
+    t = TX[lang]
+    nom = p["nom"] if lang == "es" else p["en"]
+    nl = nom.lower() if lang == "es" else nom.lower()
+    sec_nom = p["sec_nom"] if lang == "es" else p["sec_en"]
     total = datos["total"]
     ciudades = sorted(datos["ciudades"].items(), key=lambda x: -x[1])[:12]
     hermanos = [q for q in PLANES.values() if q["sec"] == p["sec"] and q["id"] != p["id"]]
-    entrar = "../index.html#plan-" + p["id"]
-    if total:
-        frase = "Ahora mismo hay <b>%d %s</b> en QuedarPara con ganas de quedar para %s." % (
-            total, "persona apuntada" if total == 1 else "personas apuntadas", e(p["nom"].lower()))
-    else:
-        frase = "Este plan acaba de abrir. Apúntate el primero y te encontrará la gente de tu ciudad que quiere lo mismo."
-    cuerpo = ['<section class="hero"><div class="ic">%s</div><h1>Quedar para <span>%s</span></h1>' % (p["ic"], e(p["nom"].lower())),
-              '<p class="lead">Encuentra gente de tu ciudad para %s. Elige el plan, crea tu perfil con foto y queda hoy mismo. %s</p>'
-              % (e(p["nom"].lower()), "Gratis." if p["gratis"] else "Sección Premium."),
-              '<div class="nums"><div class="num"><b>%d</b><span>personas apuntadas</span></div>' % total,
-              '<div class="num"><b>%d</b><span>ciudades con gente</span></div>' % len(datos["ciudades"]),
-              '<div class="num"><b>%s %s</b><span>sección</span></div></div>' % (p["sec_ic"], e(p["sec_nom"])),
-              '<p class="lead">%s</p><p style="margin-top:22px"><a class="btn" href="%s">Quiero quedar para %s</a></p></section>'
-              % (frase, entrar, e(p["nom"].lower()))]
+    raiz = "../" if lang == "es" else "../../"
+    entrar = raiz + "index.html" + ("" if lang == "es" else "?lang=en") + "#plan-" + p["id"]
+    frase = (t["hay"] % (total, t["ap1"] if total == 1 else t["apN"], e(nl))) if total else t["nuevo"]
+    cuerpo = ['<section class="hero"><div class="ic">%s</div><h1>%s</h1>' % (p["ic"], t["h1"] % e(nl)),
+              '<p class="lead">%s</p>' % (t["lead"] % (e(nl), t["gratis"] if p["gratis"] else t["pro"])),
+              '<div class="nums"><div class="num"><b>%d</b><span>%s</span></div>' % (total, t["apN"]),
+              '<div class="num"><b>%d</b><span>%s</span></div>' % (len(datos["ciudades"]), t["ciud"]),
+              '<div class="num"><b>%s %s</b><span>%s</span></div></div>' % (p["sec_ic"], e(sec_nom), t["sec"]),
+              '<p class="lead">%s</p><p style="margin-top:22px"><a class="btn" href="%s">%s %s</a></p></section>'
+              % (frase, entrar, t["quiero"], e(nl))]
     if p["sec"] == "apoyo":
-        cuerpo.append('<div class="aviso">💚 Encuentros en grupo para hablar y acompañarse, siempre gratis. '
-                      'Si lo estás pasando muy mal, llama al <b>024</b> (gratis, 24 horas). En una emergencia, al <b>112</b>.</div>')
+        cuerpo.append('<div class="aviso">%s</div>' % t["apoyo"])
     if p["sec"] == "citas":
-        cuerpo.append('<div class="pro">🔞 Solo mayores de 18 años. Respeto siempre: si alguien no quiere, es no. '
-                      'Puedes bloquear y denunciar cualquier perfil.</div>')
+        cuerpo.append('<div class="pro">%s</div>' % t["citas"])
     if not p["gratis"]:
-        cuerpo.append('<div class="pro">★ <b>Premium · 5 €/mes</b>: todas las secciones, planes ilimitados, tarjeta destacada '
-                      'y ver quién quiere quedar contigo. Cancelas cuando quieras.</div>')
+        cuerpo.append('<div class="pro">%s</div>' % t["premium"])
     if ciudades:
-        cuerpo.append("<h2>Ciudades con gente para %s</h2><div class=\"grid\">" % e(p["nom"].lower()))
+        cuerpo.append('<h2>%s %s</h2><div class="grid">' % (t["ciudh"], e(nl)))
         for c, n in ciudades:
-            cuerpo.append('<a class="card" href="%s">📍 %s<small>%d %s</small></a>' % (entrar, e(c), n, "persona" if n == 1 else "personas"))
+            cuerpo.append('<a class="card" href="%s">📍 %s<small>%d %s</small></a>' % (entrar, e(c), n, t["persona"] if n == 1 else t["personas"]))
         cuerpo.append("</div>")
-    cuerpo.append("<h2>Otros planes de %s %s</h2><div class=\"grid\">" % (p["sec_ic"], e(p["sec_nom"])))
+    cuerpo.append('<h2>%s %s %s</h2><div class="grid">' % (t["otros"], p["sec_ic"], e(sec_nom)))
     for q in hermanos:
-        cuerpo.append('<a class="card" href="%s.html">%s %s</a>' % (q["id"], q["ic"], e(q["nom"])))
+        cuerpo.append('<a class="card" href="%s.html">%s %s</a>' % (q["id"], q["ic"], e(q["nom"] if lang == "es" else q["en"])))
     cuerpo.append("</div>")
-    titulo = "Quedar para %s | Gente para %s en tu ciudad · QuedarPara" % (p["nom"].lower(), p["nom"].lower())
-    desc = "Encuentra gente para %s en tu ciudad. %s Crea tu perfil gratis en QuedarPara." % (
-        p["nom"].lower(), ("%d personas apuntadas." % total) if total else "Sé el primero en apuntarte.")
-    return pagina(titulo, desc, "planes/%s.html" % p["id"], "".join(cuerpo))
+    titulo = t["titulo"] % (nl, nl)
+    desc = t["desc"] % (nl, (t["descN"] % total) if total else t["desc0"])
+    return pagina(lang, titulo, desc, p["id"], "".join(cuerpo))
 
 
-def pagina_indice(conteo):
-    cuerpo = ['<section class="hero"><h1>Todos los planes para <span>quedar</span></h1>',
-              '<p class="lead">%d planes en 5 secciones. Elige el tuyo y encuentra gente de tu ciudad.</p></section>' % len(PLANES)]
+def pagina_indice(conteo, lang):
+    t = TX[lang]
+    cuerpo = ['<section class="hero"><h1>%s</h1>' % t["ih1"], '<p class="lead">%s</p></section>' % (t["ilead"] % len(PLANES))]
     for sid, ic, nom, gratis, planes in SECCIONES:
-        cuerpo.append("<h2>%s %s%s</h2><div class=\"grid\">" % (ic, e(nom), "" if gratis else " · Premium"))
+        snom = nom if lang == "es" else PLANES[planes[0][0]]["sec_en"]
+        cuerpo.append('<h2>%s %s%s</h2><div class="grid">' % (ic, e(snom), "" if gratis else " · Premium"))
         for pid, pic, pnom in planes:
             n = conteo[pid]["total"]
             cuerpo.append('<a class="card" href="%s.html">%s %s<small>%s</small></a>' % (
-                pid, pic, e(pnom), ("%d apuntados" % n) if n else "Sé el primero"))
+                pid, pic, e(pnom if lang == "es" else PLANES[pid]["en"]), (t["apts"] % n) if n else t["primero"]))
         cuerpo.append("</div>")
-    return pagina("Todos los planes para quedar · QuedarPara",
-                  "Quedar para correr, salir de fiesta, cenar, ir al cine, hablar o conocer gente: %d planes." % len(PLANES),
-                  "planes/", "".join(cuerpo))
+    return pagina(lang, t["itit"], t["idesc"] % len(PLANES), None, "".join(cuerpo))
 
 
 def recomendaciones(perfiles, conteo, premium):
@@ -176,6 +225,21 @@ def recomendaciones(perfiles, conteo, premium):
     return r
 
 
+def avisar_bing(urls):
+    """IndexNow: avisa a Bing (y a otros buscadores) de las paginas nuevas o cambiadas. Gratis, sin cuenta."""
+    host = BASE.split("/")[2]
+    datos = json.dumps({"host": host, "key": INDEXNOW, "keyLocation": BASE + INDEXNOW + ".txt", "urlList": urls}).encode()
+    try:
+        req = urllib.request.Request("https://api.indexnow.org/indexnow", data=datos,
+                                     headers={"Content-Type": "application/json; charset=utf-8"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            print("Aviso a Bing (IndexNow): respuesta %d" % r.status)
+            return r.status
+    except Exception as ex:
+        print("Aviso a Bing: se reintenta mañana (%s)" % str(ex)[:100])
+        return 0
+
+
 def main():
     db = None
     try:
@@ -189,18 +253,21 @@ def main():
     nuevos = sum(1 for p in perfiles if (p.get("creado") or 0) >= hace1)
     print("Perfiles: %d · Premium: %d · Nuevos 24 h: %d" % (len(perfiles), premium, nuevos))
 
-    os.makedirs("planes", exist_ok=True)
     archivos = []
-    for p in PLANES.values():
-        ruta = "planes/%s.html" % p["id"]
-        with open(ruta, "w", encoding="utf-8") as f:
-            f.write(pagina_plan(p, conteo[p["id"]]))
-        archivos.append(ruta)
-    with open("planes/index.html", "w", encoding="utf-8") as f:
-        f.write(pagina_indice(conteo))
-    archivos.append("planes/index.html")
+    for lang in ("es", "en"):
+        carpeta = "planes" if lang == "es" else "planes/en"
+        os.makedirs(carpeta, exist_ok=True)
+        for p in PLANES.values():
+            ruta = rutas(p["id"], lang)
+            with open(ruta, "w", encoding="utf-8") as f:
+                f.write(pagina_plan(p, conteo[p["id"]], lang))
+            archivos.append(ruta)
+        with open(carpeta + "/index.html", "w", encoding="utf-8") as f:
+            f.write(pagina_indice(conteo, lang))
+        archivos.append(carpeta + "/index.html")
 
-    urls = [BASE, BASE + "planes/"] + [BASE + "planes/%s.html" % k for k in PLANES]
+    urls = [BASE, BASE + "index.html?lang=en"] + [BASE + rutas(None, l) for l in ("es", "en")] + \
+           [BASE + rutas(k, l) for l in ("es", "en") for k in PLANES]
     with open("sitemap.xml", "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for u in urls:
@@ -208,24 +275,33 @@ def main():
         f.write("</urlset>\n")
     with open("robots.txt", "w", encoding="utf-8") as f:
         f.write("User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % BASE)
-    archivos += ["sitemap.xml", "robots.txt"]
-    print("Páginas de planes: %d · sitemap con %d direcciones" % (len(PLANES), len(urls)))
+    with open(INDEXNOW + ".txt", "w", encoding="utf-8") as f:
+        f.write(INDEXNOW)
+    archivos += ["sitemap.xml", "robots.txt", INDEXNOW + ".txt"]
+    print("Páginas de planes: %d (español e inglés) · sitemap con %d direcciones" % (len(PLANES) * 2 + 2, len(urls)))
+
+    # publicacion del dia para redes sociales
+    try:
+        import redes
+        archivos += redes.generar(conteo)
+    except Exception as ex:
+        print("Aviso: publicación de redes no generada:", ex)
 
     reco = recomendaciones(perfiles, conteo, premium)
+    for x in reco:
+        print("Mejora recomendada:", x)
+
+    publicado = subir("Mejora diaria %s: páginas ES/EN, mapa web y publicación del día" % HOY, archivos)
+    print("Cambios publicados en la web." if publicado else "Sin cambios que publicar.")
+    bing = avisar_bing(urls) if publicado else 0
+
     if db is not None:
         top = sorted(conteo.items(), key=lambda x: -x[1]["total"])[0]
         resumen = {"fecha": HOY, "usuarios": len(perfiles), "premium": premium, "nuevos_24h": nuevos,
                    "plan_estrella": PLANES[top[0]]["nom"] if top[1]["total"] else "",
-                   "paginas": len(PLANES) + 1, "recomendaciones": reco, "revisado": AHORA.isoformat()}
+                   "paginas": len(PLANES) * 2 + 2, "bing": bing, "recomendaciones": reco, "revisado": AHORA.isoformat()}
         db.collection("panel").document("mejora").set(resumen)
         db.collection("historia").document(HOY).set(resumen)
-    for x in reco:
-        print("Mejora recomendada:", x)
-
-    if subir("Mejora diaria %s: páginas de planes y mapa de la web" % HOY, archivos):
-        print("Cambios publicados en la web.")
-    else:
-        print("Sin cambios que publicar.")
 
 
 if __name__ == "__main__":
