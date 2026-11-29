@@ -170,54 +170,55 @@ footer a:hover{color:var(--txt)}
     <div class="actions">
       <span class="chip-premium" id="chipPro">★ Premium</span>
       <button class="btn btn-ghost" id="bPro" onclick="abrir('mPro')">Premium</button>
-      <button class="btn btn-main" id="bEntrar" onclick="abrir('mAuth')">Entrar</button>
-      <button class="btn btn-main" id="bCuenta" style="display:none" onclick="abrirCuenta()">Mi cuenta</button>
+      <button class="btn btn-ghost" id="bLang" onclick="cambiarIdioma()" title="Español / English">EN</button>
+      <button class="btn btn-main" id="bEntrar" onclick="abrir('mAuth')" data-i18n="entrar">Entrar</button>
+      <button class="btn btn-main" id="bCuenta" style="display:none" onclick="abrirCuenta()" data-i18n="micuenta">Mi cuenta</button>
     </div>
   </div>
 </header>
 
 <main class="wrap">
   <section class="hero">
-    <h1>¿Para qué quieres<br><span>quedar hoy?</span></h1>
-    <p>Correr, salir de fiesta, cenar, hablar o conocer a alguien. Elige tu plan y encuentra gente de tu ciudad que quiere exactamente lo mismo.</p>
+    <h1 data-i18n-html="h1">¿Para qué quieres<br><span>quedar hoy?</span></h1>
+    <p data-i18n="hero">Correr, salir de fiesta, cenar, hablar o conocer a alguien. Elige tu plan y encuentra gente de tu ciudad que quiere exactamente lo mismo.</p>
     <div class="search">
-      <input id="qTxt" placeholder="Busca un plan: pádel, cine, cena…" oninput="pintar()">
-      <input id="qCity" placeholder="Tu ciudad" oninput="pintar()">
-      <button class="btn btn-main" onclick="pintar()">Buscar</button>
+      <input id="qTxt" data-i18n-ph="ph1" placeholder="Busca un plan: pádel, cine, cena…" oninput="pintar()">
+      <input id="qCity" data-i18n-ph="ph2" placeholder="Tu ciudad" oninput="pintar()">
+      <button class="btn btn-main" onclick="pintar()" data-i18n="buscar">Buscar</button>
     </div>
     <div class="stats">
-      <div><b id="sPerf">0</b>personas apuntadas</div>
-      <div><b id="sPlanes">0</b>planes distintos</div>
-      <div><b id="sCiud">0</b>ciudades</div>
+      <div><b id="sPerf">0</b><span data-i18n="st1">personas apuntadas</span></div>
+      <div><b id="sPlanes">0</b><span data-i18n="st2">planes distintos</span></div>
+      <div><b id="sCiud">0</b><span data-i18n="st3">ciudades</span></div>
     </div>
   </section>
 
   <nav class="tabs" id="tabs"></nav>
   <div class="subs" id="subs"></div>
 
-  <div class="banner apoyo" id="bnApoyo">💚 <div>Aquí se queda para hablar y acompañarse, en grupo y con respeto. Si lo estás pasando muy mal, llama gratis al <b>024</b> (24 horas). En una emergencia, al <b>112</b>.</div></div>
-  <div class="banner locked" id="bnLock"><div>🔒 Esta sección es <b style="color:var(--gold)">Premium</b>. Desbloquea todas las secciones por 5 € al mes.</div><button class="btn btn-gold" onclick="abrir('mPro')">Desbloquear</button></div>
+  <div class="banner apoyo" id="bnApoyo">💚 <div data-i18n-html="apoyo">Aquí se queda para hablar y acompañarse, en grupo y con respeto. Si lo estás pasando muy mal, llama gratis al <b>024</b> (24 horas). En una emergencia, al <b>112</b>.</div></div>
+  <div class="banner locked" id="bnLock"><div data-i18n-html="lock">🔒 Esta sección es <b style="color:var(--gold)">Premium</b>. Desbloquea todas las secciones por 5 € al mes.</div><button class="btn btn-gold" onclick="abrir('mPro')" data-i18n="desbloq">Desbloquear</button></div>
 
   <section class="grid" id="grid"></section>
 
   <section class="why" id="premium">
-    <h2>Gratis para empezar. <span style="color:var(--gold)">Premium</span> para quedar sin límites.</h2>
+    <h2 data-i18n-html="planesh2">Gratis para empezar. <span style="color:var(--gold)">Premium</span> para quedar sin límites.</h2>
     <div class="plans">
       <div class="plan">
-        <h3>Gratis</h3>
+        <h3 data-i18n="gratis">Gratis</h3>
         <div class="price">0 €</div>
-        <ul>
+        <ul data-i18n-html="lgratis">
           <li>Perfil con foto</li>
           <li>Sección Deportes completa</li>
           <li>Grupos de apoyo, siempre gratis</li>
           <li>Apúntate a 2 planes</li>
         </ul>
-        <button class="btn btn-ghost full" onclick="abrir('mAuth')">Crear cuenta gratis</button>
+        <button class="btn btn-ghost full" onclick="abrir('mAuth')" data-i18n="crearcuenta">Crear cuenta gratis</button>
       </div>
       <div class="plan pro">
         <h3>★ Premium</h3>
-        <div class="price">5 € <small>/ mes</small></div>
-        <ul>
+        <div class="price" data-i18n-html="precio">5 € <small>/ mes</small></div>
+        <ul data-i18n-html="lpremium">
           <li>Todas las secciones: Ocio, Planes locos y Citas</li>
           <li>Planes ilimitados</li>
           <li>Tu tarjeta destacada arriba del todo</li>
@@ -226,7 +227,7 @@ footer a:hover{color:var(--txt)}
           <li>Modo incógnito: solo te ve quien tú eliges</li>
           <li>Sello de perfil verificado</li>
         </ul>
-        <button class="btn btn-gold full" onclick="abrir('mPro')">Hazte Premium</button>
+        <button class="btn btn-gold full" onclick="abrir('mPro')" data-i18n="hazte">Hazte Premium</button>
       </div>
     </div>
   </section>
@@ -235,7 +236,7 @@ footer a:hover{color:var(--txt)}
 <footer>
   <div class="wrap cols">
     <div>© 2026 QuedarPara · Community16 LLC · <a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a></div>
-    <div><a href="planes/">Todos los planes</a><a onclick="abrir('mLegal')">Aviso legal</a><a onclick="abrir('mLegal')">Privacidad</a><a onclick="abrir('mLegal')">Normas</a></div>
+    <div><a href="planes/" data-i18n="todosplanes">Todos los planes</a><a onclick="abrir('mLegal')" data-i18n="avisolegal">Aviso legal</a><a onclick="abrir('mLegal')" data-i18n="privacidad">Privacidad</a><a onclick="abrir('mLegal')" data-i18n="normas">Normas</a></div>
   </div>
 </footer>
 
@@ -243,12 +244,12 @@ footer a:hover{color:var(--txt)}
 <div class="modal" id="mAuth"><div class="box">
   <button class="x" onclick="cerrar('mAuth')">✕</button>
   <h2 id="aTit">Entra en QuedarPara</h2>
-  <p class="s" id="aSub">Tu gente con tu mismo plan te está esperando.</p>
-  <button class="gbtn" onclick="entrarGoogle()"><svg width="18" height="18" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>Continuar con Google</button>
-  <div class="or">o con tu correo</div>
-  <label class="f"><span>Correo</span><input id="aMail" type="email" autocomplete="email"></label>
-  <label class="f"><span>Contraseña</span><input id="aPass" type="password" autocomplete="current-password"></label>
-  <label class="chk" id="aAge" style="display:none"><input type="checkbox" id="aAgeC"> Tengo 18 años o más y acepto las normas y la privacidad de QuedarPara.</label>
+  <p class="s" id="aSub" data-i18n="asub">Tu gente con tu mismo plan te está esperando.</p>
+  <button class="gbtn" onclick="entrarGoogle()"><svg width="18" height="18" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span data-i18n="google">Continuar con Google</span></button>
+  <div class="or" data-i18n="ocorreo">o con tu correo</div>
+  <label class="f"><span data-i18n="correo">Correo</span><input id="aMail" type="email" autocomplete="email"></label>
+  <label class="f"><span data-i18n="clave">Contraseña</span><input id="aPass" type="password" autocomplete="current-password"></label>
+  <label class="chk" id="aAge" style="display:none"><input type="checkbox" id="aAgeC"> <span data-i18n="edadchk">Tengo 18 años o más y acepto las normas y la privacidad de QuedarPara.</span></label>
   <button class="btn btn-main full" id="aBtn" onclick="entrarCorreo()">Entrar</button>
   <div class="err" id="aErr"></div>
   <div class="swap" id="aSwap">¿Nuevo aquí? <a onclick="modoRegistro(true)">Crea tu cuenta gratis</a></div>
@@ -257,20 +258,20 @@ footer a:hover{color:var(--txt)}
 <!-- Perfil -->
 <div class="modal" id="mPerfil"><div class="box">
   <button class="x" onclick="cerrar('mPerfil')">✕</button>
-  <h2>Tu perfil</h2>
-  <p class="s">Así te verá la gente en las tarjetas.</p>
+  <h2 data-i18n="tuperfil">Tu perfil</h2>
+  <p class="s" data-i18n="asiteveran">Así te verá la gente en las tarjetas.</p>
   <div class="photo">
     <div class="pv" id="pPv">📷</div>
-    <div><button class="btn btn-ghost" onclick="document.getElementById('pFile').click()">Subir foto</button>
-    <div style="color:var(--mut);font-size:12px;margin-top:6px">Foto de cara, sin desnudos.</div></div>
+    <div><button class="btn btn-ghost" onclick="document.getElementById('pFile').click()" data-i18n="subirfoto">Subir foto</button>
+    <div style="color:var(--mut);font-size:12px;margin-top:6px" data-i18n="fotonorma">Foto de cara, sin desnudos.</div></div>
     <input type="file" id="pFile" accept="image/*" hidden onchange="cargarFoto(this)">
   </div>
-  <label class="f"><span>Nombre o nick</span><input id="pNick" maxlength="24"></label>
-  <label class="f"><span>Ciudad</span><input id="pCity" maxlength="40"></label>
-  <label class="f"><span>Edad</span><input id="pEdad" type="number" min="18" max="99"></label>
-  <label class="f"><span>Sobre ti (opcional)</span><textarea id="pBio" rows="2" maxlength="160"></textarea></label>
+  <label class="f"><span data-i18n="nick">Nombre o nick</span><input id="pNick" maxlength="24"></label>
+  <label class="f"><span data-i18n="ciudad">Ciudad</span><input id="pCity" maxlength="40"></label>
+  <label class="f"><span data-i18n="edad">Edad</span><input id="pEdad" type="number" min="18" max="99"></label>
+  <label class="f"><span data-i18n="bio">Sobre ti (opcional)</span><textarea id="pBio" rows="2" maxlength="160"></textarea></label>
   <div class="pick" id="pPick"></div>
-  <button class="btn btn-main full" onclick="guardarPerfil()">Guardar perfil</button>
+  <button class="btn btn-main full" onclick="guardarPerfil()" data-i18n="guardar">Guardar perfil</button>
   <div class="err" id="pErr"></div>
 </div></div>
 
@@ -294,39 +295,42 @@ footer a:hover{color:var(--txt)}
     <div id="kMant" style="font-size:14px;color:var(--mut)">Cargando…</div>
     <h4 style="margin:18px 0 6px">📈 Mejora diaria</h4>
     <div id="kMej" style="font-size:14px;color:var(--mut)">Cargando…</div>
+    <h4 style="margin:18px 0 6px">📣 Publicación de hoy para redes</h4>
+    <div id="kPub" style="font-size:14px;color:var(--mut)">Cargando…</div>
   </div>
-  <button class="btn btn-ghost full" onclick="cerrar('mCuenta');abrirPerfil()">Editar mi perfil</button>
-  <button class="btn btn-gold full" id="cPro" onclick="cerrar('mCuenta');abrir('mPro')">Hazte Premium</button>
-  <button class="btn btn-ghost full" onclick="salir()">Cerrar sesión</button>
+  <button class="btn btn-ghost full" onclick="cerrar('mCuenta');abrirPerfil()" data-i18n="editar">Editar mi perfil</button>
+  <button class="btn btn-gold full" id="cPro" onclick="cerrar('mCuenta');abrir('mPro')" data-i18n="hazte">Hazte Premium</button>
+  <button class="btn btn-ghost full" onclick="salir()" data-i18n="salir">Cerrar sesión</button>
 </div></div>
 
 <!-- Premium -->
 <div class="modal" id="mPro"><div class="box">
   <button class="x" onclick="cerrar('mPro')">✕</button>
   <h2>★ QuedarPara Premium</h2>
-  <p class="s">Todas las secciones y planes sin límite por 5 € al mes. Cancelas cuando quieras.</p>
-  <ul style="list-style:none;margin-bottom:18px">
+  <p class="s" data-i18n="prosub">Todas las secciones y planes sin límite por 5 € al mes. Cancelas cuando quieras.</p>
+  <ul style="list-style:none;margin-bottom:18px" data-i18n-html="lpromodal">
     <li style="padding:6px 0">🎉 Ocio, fiesta y Planes locos</li>
     <li style="padding:6px 0">🔥 Citas y Especial (+18)</li>
     <li style="padding:6px 0">⭐ Tu tarjeta destacada</li>
     <li style="padding:6px 0">👀 Mira quién quiere quedar contigo</li>
     <li style="padding:6px 0">🕶️ Modo incógnito</li>
   </ul>
-  <button class="btn btn-gold full" onclick="pagar()">Activar Premium · 5 €/mes</button>
+  <button class="btn btn-gold full" onclick="pagar()" data-i18n="activar">Activar Premium · 5 €/mes</button>
   <div class="err" id="proMsg" style="color:var(--mut)"></div>
 </div></div>
 
 <!-- +18 -->
 <div class="modal" id="m18"><div class="box">
-  <h2>🔞 Solo mayores de 18</h2>
-  <p class="s">La sección Citas y Especial es solo para adultos. Respeto siempre: si alguien no quiere, es no. Puedes bloquear y denunciar cualquier perfil.</p>
-  <button class="btn btn-main full" onclick="ok18()">Tengo 18 años o más</button>
-  <button class="btn btn-ghost full" onclick="cerrar('m18');irA('todo')">Volver</button>
+  <h2 data-i18n="m18t">🔞 Solo mayores de 18</h2>
+  <p class="s" data-i18n="m18p">La sección Citas y Especial es solo para adultos. Respeto siempre: si alguien no quiere, es no. Puedes bloquear y denunciar cualquier perfil.</p>
+  <button class="btn btn-main full" onclick="ok18()" data-i18n="m18si">Tengo 18 años o más</button>
+  <button class="btn btn-ghost full" onclick="cerrar('m18');irA('todo')" data-i18n="volver">Volver</button>
 </div></div>
 
 <!-- Legal -->
 <div class="modal" id="mLegal"><div class="box legal">
   <button class="x" onclick="cerrar('mLegal')">✕</button>
+  <div data-i18n-html="legal">
   <h2>Aviso legal, privacidad y normas</h2>
   <h3>Titular</h3>
   <p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, EE. UU. · community16jalda@gmail.com</p>
@@ -338,6 +342,7 @@ footer a:hover{color:var(--txt)}
   <p>Son encuentros entre personas, no terapia profesional. Si necesitas ayuda urgente llama al 024 o al 112.</p>
   <h3>Pagos</h3>
   <p>Premium cuesta 5 € al mes, se cobra de forma segura con Stripe y se puede cancelar en cualquier momento.</p>
+  </div>
 </div></div>
 
 <div class="toast" id="toast"></div>
@@ -390,6 +395,96 @@ var EJEMPLOS = [
 ];
 var COLORES = ["#ff3d7f,#7b2ff7","#ff9a3d,#ff3d7f","#2fd48a,#0b7cff","#7b2ff7,#0b7cff","#ffc94d,#ff3d7f","#0b7cff,#2fd48a"];
 
+
+/* ===== IDIOMA (ES / EN) ===== */
+var I18N = {
+ es: {},
+ en: {
+  entrar:"Log in", micuenta:"My account", h1:"What do you want<br><span>to do today?</span>",
+  hero:"Go running, party, have dinner, talk or meet someone. Pick your plan and find people in your city who want exactly the same.",
+  ph1:"Search a plan: padel, cinema, dinner…", ph2:"Your city", buscar:"Search", st1:"people joined", st2:"different plans", st3:"cities",
+  apoyo:"Here people meet to talk and support each other, in groups and with respect. If you are struggling, in Spain call <b>024</b> free (24 h). In an emergency, call <b>112</b>.",
+  lock:"🔒 This section is <b style=\"color:var(--gold)\">Premium</b>. Unlock every section for €5 a month.", desbloq:"Unlock",
+  planesh2:"Free to start. <span style=\"color:var(--gold)\">Premium</span> to meet without limits.", gratis:"Free",
+  lgratis:"<li>Profile with photo</li><li>Full Sports section</li><li>Support groups, always free</li><li>Join 2 plans</li>",
+  crearcuenta:"Create free account", precio:"€5 <small>/ month</small>",
+  lpremium:"<li>Every section: Going out, Crazy plans and Dating</li><li>Unlimited plans</li><li>Your card featured at the top</li><li>See who wants to meet you</li><li>Exclusive group plans every week</li><li>Incognito mode: only the people you choose see you</li><li>Verified profile badge</li>",
+  hazte:"Go Premium", todosplanes:"All plans", avisolegal:"Legal notice", privacidad:"Privacy", normas:"Rules",
+  asub:"Your people with your same plan are waiting for you.", google:"Continue with Google", ocorreo:"or with your email",
+  correo:"Email", clave:"Password", edadchk:"I am 18 or older and accept the QuedarPara rules and privacy policy.",
+  tuperfil:"Your profile", asiteveran:"This is how people will see you on the cards.", subirfoto:"Upload photo",
+  fotonorma:"Face photo, no nudity.", nick:"Name or nickname", ciudad:"City", edad:"Age", bio:"About you (optional)", guardar:"Save profile",
+  editar:"Edit my profile", salir:"Log out", prosub:"Every section and unlimited plans for €5 a month. Cancel anytime.",
+  lpromodal:"<li style=\"padding:6px 0\">🎉 Going out, party and Crazy plans</li><li style=\"padding:6px 0\">🔥 Dating and Special (18+)</li><li style=\"padding:6px 0\">⭐ Your featured card</li><li style=\"padding:6px 0\">👀 See who wants to meet you</li><li style=\"padding:6px 0\">🕶️ Incognito mode</li>",
+  activar:"Activate Premium · €5/month", m18t:"🔞 Adults only (18+)",
+  m18p:"The Dating and Special section is for adults only. Respect always: if someone says no, it means no. You can block and report any profile.",
+  m18si:"I am 18 or older", volver:"Back",
+  legal:"<h2>Legal notice, privacy and rules</h2><h3>Owner</h3><p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com</p><h3>What data we keep</h3><p>Your email, your profile (photo, nickname, city, age, text) and the plans you join. We use them only to run the site and so that other registered people can see your card. We never sell your data. You can delete your account anytime from My account or by writing to us.</p><h3>Community rules</h3><p>Adults only (18+). Real photos, no nudity. Respect always. Harassment, spam and any payment between users are forbidden. Reported profiles are reviewed and may be removed.</p><h3>Support groups</h3><p>These are meetings between people, not professional therapy. If you need urgent help call your local emergency number (112 in Europe).</p><h3>Payments</h3><p>Premium costs €5 a month, is charged securely with Stripe and can be cancelled at any time.</p>",
+  todo:"All", todos:"All", ejemplo:"EXAMPLE", quedar:"Meet", bloquear:"Block or report", seccionpro:"Premium section", desbloq5:"Unlock · €5/month",
+  vacio:"<b>Nobody with this plan here yet</b>Be the first to join and people will find you.<br><br><button class=\"btn btn-main\" onclick=\"empezar()\">Join this plan</button>",
+  t_ejemplo:"This is an example card. Create your profile and you will appear here!", t_hecho:"Done! We have let them know you want to meet.",
+  t_noenvio:"Could not send it. Try again in a moment.", t_bloq:"Profile blocked and sent for review.", t_pronto:"Payments open very soon. Thanks for your interest!",
+  t_gracias:"Thank you! Your Premium will be active in a few minutes.", t_perfil:"Profile ready! You now appear on the cards.",
+  r_tit:"Create your free account", r_btn:"Create account", r_swap:"Already have an account? <a onclick=\"modoRegistro(false)\">Log in</a>",
+  l_tit:"Log in to QuedarPara", l_btn:"Log in", l_swap:"New here? <a onclick=\"modoRegistro(true)\">Create your free account</a>",
+  e_abrir:"We are opening the doors: sign-up will be active in a few hours.", e_existe:"That email already has an account. Tap «Log in».",
+  e_debil:"The password needs at least 6 characters.", e_mal:"Wrong email or password.", e_otro:"Something went wrong. Please try again.",
+  e_edad:"Tick the age box to continue.", e_nombre:"Add your name and your city.", e_18:"QuedarPara is for adults only (18+).",
+  e_plan:"Choose at least one plan.", e_guardar:"Could not save. Please try again.", premiumlock:" · Premium 🔒",
+  c_mi:"My account", c_dueno:"Owner panel", c_total:" · full access", c_pro:" · ★ Premium", c_free:" · free account"
+ }
+};
+var NOM_EN = {deportes:"Sports", ocio:"Going out", locos:"Crazy plans", apoyo:"Support groups", citas:"Dating 18+",
+ correr:"Running", gimnasio:"Gym", bici:"Bike rides", padel:"Padel", senderismo:"Hiking", nadar:"Swimming", futbol:"Football match",
+ yoga:"Outdoor yoga", escalada:"Climbing", fiesta:"Partying", copas:"Drinks", cenar:"Dinner", cafe:"Coffee", cine:"Cinema",
+ teatro:"Theatre", conciertos:"Concerts", karaoke:"Karaoke", gaming:"Gaming", festivales:"Festivals", desconocidos:"Dinner with strangers",
+ sorpresa:"Surprise trip", amanecer:"Sunrise at the beach", tapas:"Group tapas crawl", paintball:"Paintball", picnic:"Night picnic",
+ futbolin:"Table football tournament", cocina:"Cooking battle", bailar:"Group salsa class", series:"TV series marathon",
+ separacion:"Breakups", depresion:"Grey days", perdida:"Losing a loved one", soledad:"Loneliness", enfermedad:"Illness",
+ ansiedad:"Anxiety and stress", padres:"Single parents", conocer:"Meet people", cita:"Date", casual:"Casual sex", amistad:"Friendship and more"};
+var ES_TXT = {todo:"Todo", todos:"Todos", ejemplo:"EJEMPLO", quedar:"Quedar", bloquear:"Bloquear o denunciar", seccionpro:"Sección Premium",
+ desbloq5:"Desbloquear · 5 €/mes", vacio:'<b>Todavía nadie con este plan aquí</b>Sé la primera persona en apuntarte y la gente te encontrará.<br><br><button class="btn btn-main" onclick="empezar()">Apuntarme a este plan</button>',
+ t_ejemplo:"Esta tarjeta es de ejemplo. ¡Crea tu perfil y aparecerás tú aquí!", t_hecho:"¡Hecho! Le hemos avisado de que quieres quedar.",
+ t_noenvio:"No se ha podido enviar. Prueba en un momento.", t_bloq:"Perfil bloqueado y enviado a revisión.", t_pronto:"El pago se activa muy pronto. ¡Gracias por tu interés!",
+ t_gracias:"¡Gracias! Tu Premium se activa en unos minutos.", t_perfil:"¡Perfil listo! Ya apareces en las tarjetas.",
+ r_tit:"Crea tu cuenta gratis", r_btn:"Crear cuenta", r_swap:'¿Ya tienes cuenta? <a onclick="modoRegistro(false)">Entra</a>',
+ l_tit:"Entra en QuedarPara", l_btn:"Entrar", l_swap:'¿Nuevo aquí? <a onclick="modoRegistro(true)">Crea tu cuenta gratis</a>',
+ e_abrir:"Estamos abriendo las puertas: el registro se activa en unas horas.", e_existe:"Ese correo ya tiene cuenta. Pulsa «Entra».",
+ e_debil:"La contraseña necesita al menos 6 caracteres.", e_mal:"Correo o contraseña incorrectos.", e_otro:"Algo ha fallado. Inténtalo de nuevo.",
+ e_edad:"Marca la casilla de mayoría de edad para continuar.", e_nombre:"Pon tu nombre y tu ciudad.", e_18:"QuedarPara es solo para mayores de 18 años.",
+ e_plan:"Elige al menos un plan.", e_guardar:"No se ha podido guardar. Prueba de nuevo.", premiumlock:" · Premium 🔒",
+ c_mi:"Mi cuenta", c_dueno:"Panel del dueño", c_total:" · acceso total", c_pro:" · ★ Premium", c_free:" · cuenta gratis"};
+var LANG = "es";
+try {
+  var _q = (location.search.match(/[?&]lang=(es|en)/) || [])[1];
+  LANG = _q || localStorage.getItem("qpLang") || ((navigator.language || "es").toLowerCase().indexOf("es") === 0 ? "es" : "en");
+} catch(e) { LANG = (navigator.language || "es").toLowerCase().indexOf("es") === 0 ? "es" : "en"; }
+function T(k){ return LANG === "en" ? (I18N.en[k] || ES_TXT[k] || k) : (ES_TXT[k] || k); }
+function nomPlan(id){ return LANG === "en" && NOM_EN[id] ? NOM_EN[id] : PLAN[id].nom; }
+function nomSec(s){ return LANG === "en" && NOM_EN[s.id] ? NOM_EN[s.id] : s.nom; }
+function aplicarIdioma(){
+  document.documentElement.lang = LANG;
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    if (!el._es) el._es = el.textContent;
+    el.textContent = LANG === "en" && I18N.en[el.getAttribute("data-i18n")] ? I18N.en[el.getAttribute("data-i18n")] : el._es;
+  });
+  document.querySelectorAll("[data-i18n-html]").forEach(function(el){
+    if (!el._es) el._es = el.innerHTML;
+    el.innerHTML = LANG === "en" && I18N.en[el.getAttribute("data-i18n-html")] ? I18N.en[el.getAttribute("data-i18n-html")] : el._es;
+  });
+  document.querySelectorAll("[data-i18n-ph]").forEach(function(el){
+    if (!el._es) el._es = el.placeholder;
+    el.placeholder = LANG === "en" && I18N.en[el.getAttribute("data-i18n-ph")] ? I18N.en[el.getAttribute("data-i18n-ph")] : el._es;
+  });
+  document.title = LANG === "en" ? "QuedarPara · Find people to meet today" : "QuedarPara · Encuentra gente para quedar hoy";
+  $("bLang").textContent = LANG === "en" ? "ES" : "EN";
+}
+function cambiarIdioma(){
+  LANG = LANG === "en" ? "es" : "en";
+  try { localStorage.setItem("qpLang", LANG); } catch(e) {}
+  aplicarIdioma(); modoRegistro(registro); pintarTabs(); pintar();
+}
+
 /* ===== ESTADO ===== */
 var fb = null, db = null, auth = null, usuario = null, miPerfil = null, perfiles = [], solicitudes = 0;
 var secActual = "todo", planActual = null, mayor18 = false, registro = false, fotoNueva = null;
@@ -408,17 +503,17 @@ function puedeVer(sec){ return sec.gratis || esPremium(); }
 
 /* ===== PESTAÑAS ===== */
 function pintarTabs(){
-  var h = '<button class="tab' + (secActual === "todo" ? " on" : "") + '" onclick="irA(\'todo\')">✨ Todo</button>';
+  var h = '<button class="tab' + (secActual === "todo" ? " on" : "") + '" onclick="irA(\'todo\')">✨ ' + T("todo") + '</button>';
   SECCIONES.forEach(function(s){
-    h += '<button class="tab' + (secActual === s.id ? " on" : "") + '" onclick="irA(\'' + s.id + '\')">' + s.ic + " " + s.nom +
+    h += '<button class="tab' + (secActual === s.id ? " on" : "") + '" onclick="irA(\'' + s.id + '\')">' + s.ic + " " + nomSec(s) +
       (puedeVer(s) ? "" : ' <span class="lk">🔒</span>') + "</button>";
   });
   $("tabs").innerHTML = h;
   var subs = "";
   var sec = SECCIONES.filter(function(s){ return s.id === secActual; })[0];
   if (sec) {
-    subs = '<button class="sub' + (!planActual ? " on" : "") + '" onclick="elegirPlan(null)">Todos</button>';
-    sec.planes.forEach(function(p){ subs += '<button class="sub' + (planActual === p[0] ? " on" : "") + '" onclick="elegirPlan(\'' + p[0] + '\')">' + p[1] + " " + p[2] + "</button>"; });
+    subs = '<button class="sub' + (!planActual ? " on" : "") + '" onclick="elegirPlan(null)">' + T("todos") + '</button>';
+    sec.planes.forEach(function(p){ subs += '<button class="sub' + (planActual === p[0] ? " on" : "") + '" onclick="elegirPlan(\'' + p[0] + '\')">' + p[1] + " " + nomPlan(p[0]) + "</button>"; });
   }
   $("subs").innerHTML = subs;
   $("bnApoyo").style.display = secActual === "apoyo" ? "flex" : "none";
@@ -443,16 +538,16 @@ function tarjeta(p, ejemplo, i){
   var bloqueada = !puedeVer(sec);
   var foto = p.foto ? 'style="background-image:url(' + p.foto + ')"' :
     'style="background:linear-gradient(135deg,' + COLORES[i % COLORES.length] + ')"';
-  var tags = planes.slice(0, 3).map(function(x){ return '<span class="tagq">' + PLAN[x].ic + " " + esc(PLAN[x].nom) + "</span>"; }).join("");
+  var tags = planes.slice(0, 3).map(function(x){ return '<span class="tagq">' + PLAN[x].ic + " " + esc(nomPlan(x)) + "</span>"; }).join("");
   return '<article class="card' + (bloqueada ? " blur" : "") + '">' +
-    (ejemplo ? '<span class="badge-ej">EJEMPLO</span>' : "") +
+    (ejemplo ? '<span class="badge-ej">' + T("ejemplo") + '</span>' : "") +
     (p.premium ? '<span class="badge-pro">★ PRO</span>' : "") +
     '<div class="ph" ' + foto + ">" + (p.foto ? "" : PLAN[planes[0]].ic) + "</div><div class=\"shade\"></div>" +
     '<div class="info"><h3>' + esc(p.nick) + (p.edad ? ", " + esc(p.edad) : "") + "</h3>" +
     '<div class="city">📍 ' + esc(p.ciudad || "") + "</div>" + tags +
-    '<div class="row"><button class="btn btn-main" onclick="quedar(\'' + esc(p.uid || "") + "','" + planes[0] + "'," + (ejemplo ? 1 : 0) + ')">Quedar</button>' +
-    (ejemplo ? "" : '<button class="btn mini" title="Bloquear o denunciar" onclick="denunciar(\'' + esc(p.uid) + '\')">⚑</button>') + "</div></div>" +
-    '<div class="lockov"><div style="font-size:34px">🔒</div><b>Sección Premium</b><button class="btn btn-gold" onclick="abrir(\'mPro\')">Desbloquear · 5 €/mes</button></div>' +
+    '<div class="row"><button class="btn btn-main" onclick="quedar(\'' + esc(p.uid || "") + "','" + planes[0] + "'," + (ejemplo ? 1 : 0) + ')">' + T("quedar") + '</button>' +
+    (ejemplo ? "" : '<button class="btn mini" title="' + T("bloquear") + '" onclick="denunciar(\'' + esc(p.uid) + '\')">⚑</button>') + "</div></div>" +
+    '<div class="lockov"><div style="font-size:34px">🔒</div><b>' + T("seccionpro") + '</b><button class="btn btn-gold" onclick="abrir(\'mPro\')">' + T("desbloq5") + '</button></div>' +
     "</article>";
 }
 function pintar(){
@@ -464,7 +559,7 @@ function pintar(){
     if (bloqueados.indexOf(p.uid) >= 0) return false;
     if (c && (p.ciudad || "").toLowerCase().indexOf(c) < 0) return false;
     if (q) {
-      var txt = (p.planes || []).map(function(x){ return PLAN[x] ? PLAN[x].nom + " " + PLAN[x].sec.nom : ""; }).join(" ").toLowerCase() + " " + (p.nick || "").toLowerCase();
+      var txt = (p.planes || []).map(function(x){ return PLAN[x] ? PLAN[x].nom + " " + PLAN[x].sec.nom + " " + (NOM_EN[x] || "") + " " + (NOM_EN[PLAN[x].sec.id] || "") : ""; }).join(" ").toLowerCase() + " " + (p.nick || "").toLowerCase();
       if (txt.indexOf(q) < 0) return false;
     }
     return true;
@@ -479,7 +574,7 @@ function pintar(){
     var s = PLAN[p.planes[0]].sec.id; return !conGente[s] && filtra(p);
   });
   h += ej.map(function(p, i){ return tarjeta(p, true, i + 2); }).join("");
-  if (!h) h = '<div class="empty"><b>Todavía nadie con este plan aquí</b>Sé la primera persona en apuntarte y la gente te encontrará.<br><br><button class="btn btn-main" onclick="empezar()">Apuntarme a este plan</button></div>';
+  if (!h) h = '<div class="empty">' + T("vacio") + '</div>';
   $("grid").innerHTML = h;
   var ciudades = {}, planesN = {};
   perfiles.forEach(function(p){ if (p.ciudad) ciudades[p.ciudad.toLowerCase()] = 1; (p.planes || []).forEach(function(x){ planesN[x] = 1; }); });
@@ -493,11 +588,11 @@ function empezar(){ if (!usuario) { modoRegistro(true); abrir("mAuth"); } else a
 function quedar(uid, plan, ejemplo){
   if (!usuario) { modoRegistro(true); abrir("mAuth"); return; }
   if (!puedeVer(PLAN[plan].sec)) { abrir("mPro"); return; }
-  if (ejemplo) { aviso("Esta tarjeta es de ejemplo. ¡Crea tu perfil y aparecerás tú aquí!"); return; }
+  if (ejemplo) { aviso(T("t_ejemplo")); return; }
   if (!db) return;
   db.collection("solicitudes").add({de: usuario.uid, para: uid, plan: plan, fecha: Date.now()})
-    .then(function(){ aviso("¡Hecho! Le hemos avisado de que quieres quedar."); })
-    .catch(function(){ aviso("No se ha podido enviar. Prueba en un momento."); });
+    .then(function(){ aviso(T("t_hecho")); })
+    .catch(function(){ aviso(T("t_noenvio")); });
 }
 function denunciar(uid){
   var b = [];
@@ -505,41 +600,41 @@ function denunciar(uid){
   b.push(uid);
   try { localStorage.setItem("qpBlq", JSON.stringify(b)); } catch(e) {}
   if (db && usuario) db.collection("denuncias").add({de: usuario.uid, sobre: uid, fecha: Date.now()}).catch(function(){});
-  pintar(); aviso("Perfil bloqueado y enviado a revisión.");
+  pintar(); aviso(T("t_bloq"));
 }
 function pagar(){
   if (!usuario) { cerrar("mPro"); modoRegistro(true); abrir("mAuth"); return; }
-  if (!ENLACE_PAGO) { $("proMsg").textContent = "El pago se activa muy pronto. ¡Gracias por tu interés!"; return; }
+  if (!ENLACE_PAGO) { $("proMsg").textContent = T("t_pronto"); return; }
   location.href = ENLACE_PAGO + "?prefilled_email=" + encodeURIComponent(usuario.email || "") + "&client_reference_id=" + usuario.uid;
 }
 
 /* ===== REGISTRO ===== */
 function modoRegistro(r){
   registro = r;
-  $("aTit").textContent = r ? "Crea tu cuenta gratis" : "Entra en QuedarPara";
-  $("aBtn").textContent = r ? "Crear cuenta" : "Entrar";
+  $("aTit").textContent = r ? T("r_tit") : T("l_tit");
+  $("aBtn").textContent = r ? T("r_btn") : T("l_btn");
   $("aAge").style.display = r ? "flex" : "none";
-  $("aSwap").innerHTML = r ? '¿Ya tienes cuenta? <a onclick="modoRegistro(false)">Entra</a>' : '¿Nuevo aquí? <a onclick="modoRegistro(true)">Crea tu cuenta gratis</a>';
+  $("aSwap").innerHTML = r ? T("r_swap") : T("l_swap");
   $("aErr").textContent = "";
 }
-function sinFirebase(){ $("aErr").textContent = "Estamos abriendo las puertas: el registro se activa en unas horas."; return !auth; }
+function sinFirebase(){ $("aErr").textContent = T("e_abrir"); return !auth; }
 function traducir(e){
   var c = (e && e.code) || "";
-  if (c.indexOf("email-already") >= 0) return "Ese correo ya tiene cuenta. Pulsa «Entra».";
-  if (c.indexOf("weak-password") >= 0) return "La contraseña necesita al menos 6 caracteres.";
-  if (c.indexOf("invalid") >= 0 || c.indexOf("wrong") >= 0 || c.indexOf("not-found") >= 0) return "Correo o contraseña incorrectos.";
-  return "Algo ha fallado. Inténtalo de nuevo.";
+  if (c.indexOf("email-already") >= 0) return T("e_existe");
+  if (c.indexOf("weak-password") >= 0) return T("e_debil");
+  if (c.indexOf("invalid") >= 0 || c.indexOf("wrong") >= 0 || c.indexOf("not-found") >= 0) return T("e_mal");
+  return T("e_otro");
 }
 function entrarCorreo(){
   if (!auth) { sinFirebase(); return; }
   var m = $("aMail").value.trim(), p = $("aPass").value;
-  if (registro && !$("aAgeC").checked) { $("aErr").textContent = "Marca la casilla de mayoría de edad para continuar."; return; }
+  if (registro && !$("aAgeC").checked) { $("aErr").textContent = T("e_edad"); return; }
   var f = registro ? auth.createUserWithEmailAndPassword(m, p) : auth.signInWithEmailAndPassword(m, p);
   f.then(function(){ cerrar("mAuth"); }).catch(function(e){ $("aErr").textContent = traducir(e); });
 }
 function entrarGoogle(){
   if (!auth) { sinFirebase(); return; }
-  if (registro && !$("aAgeC").checked) { $("aErr").textContent = "Marca la casilla de mayoría de edad para continuar."; return; }
+  if (registro && !$("aAgeC").checked) { $("aErr").textContent = T("e_edad"); return; }
   auth.signInWithPopup(new firebase.auth.GoogleAuthProvider()).then(function(){ cerrar("mAuth"); }).catch(function(e){ $("aErr").textContent = traducir(e); });
 }
 function salir(){ if (auth) auth.signOut(); cerrar("mCuenta"); }
@@ -548,10 +643,10 @@ function salir(){ if (auth) auth.signOut(); cerrar("mCuenta"); }
 function pintarPick(sel){
   var h = "";
   SECCIONES.forEach(function(s){
-    h += "<h4>" + s.ic + " " + s.nom + (puedeVer(s) ? "" : " · Premium 🔒") + '</h4><div class="opts">';
+    h += "<h4>" + s.ic + " " + nomSec(s) + (puedeVer(s) ? "" : T("premiumlock")) + '</h4><div class="opts">';
     s.planes.forEach(function(p){
       var on = sel.indexOf(p[0]) >= 0;
-      h += '<button type="button" class="opt' + (on ? " on" : "") + (puedeVer(s) ? "" : " lock") + '" data-p="' + p[0] + '" onclick="togglePlan(this)">' + p[1] + " " + p[2] + "</button>";
+      h += '<button type="button" class="opt' + (on ? " on" : "") + (puedeVer(s) ? "" : " lock") + '" data-p="' + p[0] + '" onclick="togglePlan(this)">' + p[1] + " " + nomPlan(p[0]) + "</button>";
     });
     h += "</div>";
   });
@@ -606,19 +701,19 @@ function guardarPerfil(){
   var datos = {uid: usuario.uid, nick: $("pNick").value.trim(), ciudad: $("pCity").value.trim(), edad: edad || null,
     bio: $("pBio").value.trim(), planes: planes, actualizado: Date.now()};
   if (fotoNueva) datos.foto = fotoNueva;
-  if (!datos.nick || !datos.ciudad) { $("pErr").textContent = "Pon tu nombre y tu ciudad."; return; }
-  if (!edad || edad < 18) { $("pErr").textContent = "QuedarPara es solo para mayores de 18 años."; return; }
-  if (!planes.length) { $("pErr").textContent = "Elige al menos un plan."; return; }
+  if (!datos.nick || !datos.ciudad) { $("pErr").textContent = T("e_nombre"); return; }
+  if (!edad || edad < 18) { $("pErr").textContent = T("e_18"); return; }
+  if (!planes.length) { $("pErr").textContent = T("e_plan"); return; }
   if (!miPerfil) datos.creado = Date.now();
   db.collection("perfiles").doc(usuario.uid).set(datos, {merge: true}).then(function(){
-    cerrar("mPerfil"); aviso("¡Perfil listo! Ya apareces en las tarjetas."); cargar();
-  }).catch(function(){ $("pErr").textContent = "No se ha podido guardar. Prueba de nuevo."; });
+    cerrar("mPerfil"); aviso(T("t_perfil")); cargar();
+  }).catch(function(){ $("pErr").textContent = T("e_guardar"); });
 }
 
 /* ===== MI CUENTA Y PANEL DEL DUEÑO ===== */
 function abrirCuenta(){
-  $("cTit").textContent = esDueno() ? "Panel del dueño" : "Mi cuenta";
-  $("cSub").textContent = (usuario.email || "") + (esDueno() ? " · acceso total" : esPremium() ? " · ★ Premium" : " · cuenta gratis");
+  $("cTit").textContent = esDueno() ? T("c_dueno") : T("c_mi");
+  $("cSub").textContent = (usuario.email || "") + (esDueno() ? T("c_total") : esPremium() ? T("c_pro") : T("c_free"));
   $("cPro").style.display = esPremium() ? "none" : "block";
   $("cDueno").style.display = esDueno() ? "block" : "none";
   if (esDueno()) panelDueno();
@@ -638,6 +733,14 @@ function panelDueno(){
   $("kSec").innerHTML = h;
   var m = [["Web publicada", true], ["Registro y base de datos", !!db], ["Cobro Premium (Stripe)", !!ENLACE_PAGO], ["Dominio propio", location.hostname.indexOf("github.io") < 0]];
   $("kMot").innerHTML = m.map(function(x){ return '<div class="st"><span>' + x[0] + '</span><i class="' + (x[1] ? "green" : "amber") + '">' + (x[1] ? "● Activo" : "● Preparando") + "</i></div>"; }).join("");
+  fetch("publicaciones/ultima.json?t=" + Date.now()).then(function(r){ return r.json(); }).then(function(p){
+    window._pub = p;
+    $("kPub").innerHTML = '<div class="st"><span>' + esc(p.fecha) + " · " + esc(p.plan_nombre) + "</span></div>" +
+      '<div style="display:flex;gap:10px;margin:10px 0">' +
+      '<a href="' + esc(p.imagen_es) + '" download target="_blank"><img src="' + esc(p.imagen_es) + '" alt="ES" style="width:120px;border-radius:12px;border:1px solid var(--line)"></a>' +
+      '<a href="' + esc(p.imagen_en) + '" download target="_blank"><img src="' + esc(p.imagen_en) + '" alt="EN" style="width:120px;border-radius:12px;border:1px solid var(--line)"></a></div>' +
+      '<button class="btn btn-ghost" onclick="copiarPub(\'es\')">Copiar texto ES</button> <button class="btn btn-ghost" onclick="copiarPub(\'en\')">Copiar texto EN</button>';
+  }).catch(function(){ $("kPub").textContent = "La primera publicación se crea mañana temprano."; });
   if (!db) return;
   function fecha(f){ try { return new Date(f).toLocaleString("es-ES", {day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit"}); } catch(e) { return f || ""; } }
   db.collection("panel").doc("premium").get().then(function(d){
@@ -662,6 +765,12 @@ function panelDueno(){
   }).catch(function(){ $("kMej").textContent = "Sin datos todavía."; });
 }
 
+function copiarPub(l){
+  var t = window._pub && window._pub[l];
+  if (!t) return;
+  try { navigator.clipboard.writeText(t).then(function(){ aviso("Texto copiado"); }); } catch(e) { aviso("No se pudo copiar"); }
+}
+
 /* ===== DATOS ===== */
 function cargar(){
   if (!db) { pintar(); return; }
@@ -674,6 +783,7 @@ function cargar(){
   if (esDueno()) db.collection("solicitudes").get().then(function(s){ solicitudes = s.size; }).catch(function(){});
 }
 function arrancar(){
+  aplicarIdioma(); modoRegistro(false);
   if (FIREBASE_CONFIG) {
     try {
       fb = firebase.initializeApp(FIREBASE_CONFIG);
@@ -698,7 +808,7 @@ function arrancar(){
   else if (h && SECCIONES.some(function(s){ return s.id === h; })) irA(h); else { pintarTabs(); pintar(); }
 }
 arrancar();
-if (location.search.indexOf("premium=ok") >= 0) { setTimeout(function(){ aviso("¡Gracias! Tu Premium se activa en unos minutos."); }, 800); }
+if (location.search.indexOf("premium=ok") >= 0) { setTimeout(function(){ aviso(T("t_gracias")); }, 800); }
 </script>
 </body>
 </html>
