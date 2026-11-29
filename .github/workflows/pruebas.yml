@@ -1,0 +1,31 @@
+name: Motores de diseno y psicologia
+
+# Cada dia: pruebas A/B de frases (psicologia) y de colores y boton (diseno) con visitantes reales.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 4 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pruebas-realtribu
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Motor de diseno
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+        run: PYTHONPATH=scripts python3 -u scripts/diseno.py
+      - name: Motor de psicologia
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+        run: PYTHONPATH=scripts python3 -u scripts/psicologia.py

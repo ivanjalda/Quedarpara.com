@@ -1,0 +1,28 @@
+name: Motor de gestion
+
+# Cada manana (07:47 en Espana): parte diario del negocio al dueno por Telegram.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "47 6 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gestion-realtribu
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Parte diario
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: PYTHONPATH=scripts python3 -u scripts/gestion.py

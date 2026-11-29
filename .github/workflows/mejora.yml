@@ -20,7 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Preparar
-        run: pip install -q firebase-admin pillow
+        run: |
+          pip install -q firebase-admin pillow
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Mejorar la web
         env:
           FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}

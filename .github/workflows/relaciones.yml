@@ -1,0 +1,28 @@
+name: Motor de relaciones
+
+# Cada tarde (18:13 en Espana): gente nueva compatible, recordatorios de quedadas y empujones.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "13 17 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: relaciones-realtribu
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Conectar a la gente
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: PYTHONPATH=scripts python3 -u scripts/relaciones.py
