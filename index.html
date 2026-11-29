@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>RealTribu · Gente real para quedar hoy</title>
 <link rel="canonical" href="https://realtribu.com/">
-<meta name="description" content="Quedar para correr, para salir de fiesta, para cenar, para hablar o para conocer gente. Elige tu plan, apúntate y encuentra gente de tu ciudad que quiere lo mismo. En España y Estados Unidos.">
+<meta name="description" content="Quedar para correr, para salir de fiesta, para cenar, para hablar o para conocer gente. Elige tu plan, apúntate y encuentra gente de tu ciudad que quiere lo mismo. En España, Estados Unidos, Latinoamérica y más de 50 países.">
 <link rel="alternate" hreflang="es" href="https://realtribu.com/?lang=es">
 <link rel="alternate" hreflang="en" href="https://realtribu.com/?lang=en">
 <meta name="theme-color" content="#0b0b12">
@@ -222,6 +222,7 @@ footer a:hover{color:var(--txt)}
 .legal h3{margin:16px 0 6px;color:var(--txt)}
 .legal p{line-height:1.6;margin-bottom:8px}
 @media(max-width:560px){.search{flex-wrap:wrap;border-radius:20px}.search input+input{border-left:0;border-top:1px solid var(--line);max-width:none}.search .btn{width:100%}.top .btn{padding:9px 14px;font-size:14px}}
+.selpais{appearance:none;-webkit-appearance:none;cursor:pointer;max-width:190px;font:inherit;font-weight:600}.selpais option{background:#12121c;color:#f3f3f8}
 .lema{display:inline-block;margin-bottom:14px;padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-weight:600;font-size:14px;letter-spacing:.3px;color:var(--gold)}
 </style>
 </head>
@@ -236,7 +237,7 @@ footer a:hover{color:var(--txt)}
     <div class="actions">
       <span class="chip-premium" id="chipPro">★ Premium</span>
       <button class="btn btn-ghost" id="bPro" onclick="abrir('mPro')">Premium</button>
-      <button class="btn btn-ghost" id="bPais" onclick="cambiarPais()" title="España / USA">🇪🇸 España</button>
+      <select class="btn btn-ghost selpais" id="bPais" onchange="elegirPais(this.value)" title="País / Country"></select>
       <button class="btn btn-ghost" id="bLang" onclick="cambiarIdioma()" title="Español / English">EN</button>
       <button class="btn btn-main" id="bEntrar" onclick="abrir('mAuth')" data-i18n="entrar">Entrar</button>
       <button class="btn btn-main" id="bCuenta" style="display:none" onclick="abrirCuenta()" data-i18n="micuenta">Mi cuenta</button>
@@ -255,9 +256,9 @@ footer a:hover{color:var(--txt)}
       <button class="btn btn-main" onclick="pintar()" data-i18n="buscar">Buscar</button>
     </div>
     <div class="stats">
-      <div><b id="sPerf">0</b><span data-i18n="st1">personas apuntadas</span></div>
       <div><b id="sPlanes">0</b><span data-i18n="st2">planes distintos</span></div>
-      <div><b id="sCiud">0</b><span data-i18n="st3">ciudades</span></div>
+      <div><b id="sPaises">0</b><span data-i18n="st_paises">países</span></div>
+      <div><b>2</b><span data-i18n="st_idiomas">idiomas</span></div>
     </div>
   </section>
 
@@ -530,7 +531,7 @@ var I18N = {
  es: {},
  en: {
   p_es:"Spain", p_us:"USA", pais_es:"Now showing meetups in Spain 🇪🇸", pais_us:"Now showing meetups in the USA 🇺🇸", a_mi:"%d mi away", menos_mi:"Within %d miles",
-  lema:"Real people. Real plans.", tg_txt:"📲 Get a private Telegram alert when someone writes to you or wants to meet you.", tg_btn:"Connect Telegram", tg_ok:"Telegram connected: we will alert you about your messages. To stop, send /parar to the bot.", a_km:"%d km away", menos_km:"Within %d km", cualquier_dist:"Any distance", vq_cualquiera:"Who comes: everyone",
+  lema:"Real people. Real plans.", p_int:"International", pais_ok:"Now showing people from %s", pais_int:"International mode: people from all over the world 🌍", st_paises:"countries", st_idiomas:"languages", tg_txt:"📲 Get a private Telegram alert when someone writes to you or wants to meet you.", tg_btn:"Connect Telegram", tg_ok:"Telegram connected: we will alert you about your messages. To stop, send /parar to the bot.", a_km:"%d km away", menos_km:"Within %d km", cualquier_dist:"Any distance", vq_cualquiera:"Who comes: everyone",
   v_solo:"Coming alone", v_amigo:"With a friend", v_pareja:"As a couple", v_abierto:"Depends on the plan",
   vq_todos:"Everyone", vq_solo:"For people coming alone", vq_amigo:"For people coming with a friend", vq_pareja:"For couples",
   geo_usar:"Use my location", geo_ok:"Location saved (approximate)", geo_no:"Could not get your location. Check the browser permission.",
@@ -593,7 +594,7 @@ var I18N = {
 };
 var NOM_EN = {};
 CATALOGO.forEach(function(c){ NOM_EN[c.id] = c.en; c.planes.forEach(function(p){ NOM_EN[p[0]] = p[3]; }); });
-var ES_TXT = {tg_txt:"📲 Recibe en tu Telegram, solo para ti, un aviso cuando alguien te escriba o quiera quedar contigo.", tg_btn:"Conectar Telegram", tg_ok:"Telegram conectado: te avisaremos de tus mensajes. Para pararlo escribe /parar al bot.", p_es:"España", p_us:"EE. UU.", pais_es:"Ahora ves quedadas en España 🇪🇸", pais_us:"Ahora ves quedadas en Estados Unidos 🇺🇸", a_mi:"a %d millas", menos_mi:"A menos de %d millas", edad:"Edad", a_km:"a %d km", menos_km:"A menos de %d km", cualquier_dist:"Cualquier distancia", vq_cualquiera:"Quién viene: todos",
+var ES_TXT = {p_int:"Internacional", pais_ok:"Ahora ves gente de %s", pais_int:"Modo internacional: gente de todo el mundo 🌍", st_paises:"países", st_idiomas:"idiomas", tg_txt:"📲 Recibe en tu Telegram, solo para ti, un aviso cuando alguien te escriba o quiera quedar contigo.", tg_btn:"Conectar Telegram", tg_ok:"Telegram conectado: te avisaremos de tus mensajes. Para pararlo escribe /parar al bot.", p_es:"España", p_us:"EE. UU.", pais_es:"Ahora ves quedadas en España 🇪🇸", pais_us:"Ahora ves quedadas en Estados Unidos 🇺🇸", a_mi:"a %d millas", menos_mi:"A menos de %d millas", edad:"Edad", a_km:"a %d km", menos_km:"A menos de %d km", cualquier_dist:"Cualquier distancia", vq_cualquiera:"Quién viene: todos",
  v_solo:"Vengo solo/a", v_amigo:"Con un amigo o amiga", v_pareja:"En pareja", v_abierto:"Según el plan",
  vq_todos:"Todo el mundo", vq_solo:"Para quien viene solo/a", vq_amigo:"Para quien viene con amigo/a", vq_pareja:"Para parejas",
  geo_usar:"Usar mi ubicación", geo_ok:"Ubicación guardada (aproximada)", geo_no:"No se pudo obtener la ubicación. Revisa el permiso del navegador.",
@@ -630,18 +631,53 @@ try {
   var _q = (location.search.match(/[?&]lang=(es|en)/) || [])[1];
   LANG = _q || localStorage.getItem("qpLang") || ((navigator.language || "es").toLowerCase().indexOf("es") === 0 ? "es" : "en");
 } catch(e) { LANG = (navigator.language || "es").toLowerCase().indexOf("es") === 0 ? "es" : "en"; }
-/* ===== PAÍS: España o Estados Unidos ===== */
-var PAIS = "es";
-function detectarPais(){
-  var q = (location.search.match(/[?&]pais=(es|us)/) || [])[1]; if (q) return q;
-  try { var g = localStorage.getItem("qpPais"); if (g === "es" || g === "us") return g; } catch(e) {}
+/* ===== PAÍS: más de 50 países + modo internacional ===== */
+var PAISES = [["es", "🇪🇸", "España", "Spain", 1, "km", ["Madrid", "Barcelona", "Valencia", "Sevilla", "Bilbao", "Málaga"]], ["us", "🇺🇸", "Estados Unidos", "United States", 0, "mi", ["New York", "Los Angeles", "Miami", "Chicago", "Houston", "Austin"]], ["mx", "🇲🇽", "México", "Mexico", 1, "km", ["Ciudad de México", "Guadalajara", "Monterrey", "Puebla", "Cancún", "Tijuana"]], ["ar", "🇦🇷", "Argentina", "Argentina", 1, "km", ["Buenos Aires", "Córdoba", "Rosario", "Mendoza", "Mar del Plata", "La Plata"]], ["co", "🇨🇴", "Colombia", "Colombia", 1, "km", ["Bogotá", "Medellín", "Cali", "Barranquilla", "Cartagena", "Bucaramanga"]], ["cl", "🇨🇱", "Chile", "Chile", 1, "km", ["Santiago", "Valparaíso", "Concepción", "Viña del Mar", "Antofagasta", "Temuco"]], ["pe", "🇵🇪", "Perú", "Peru", 1, "km", ["Lima", "Arequipa", "Cusco", "Trujillo", "Piura", "Chiclayo"]], ["ve", "🇻🇪", "Venezuela", "Venezuela", 1, "km", ["Caracas", "Maracaibo", "Valencia", "Barquisimeto", "Mérida", "Maracay"]], ["ec", "🇪🇨", "Ecuador", "Ecuador", 1, "km", ["Quito", "Guayaquil", "Cuenca", "Manta", "Ambato", "Loja"]], ["gt", "🇬🇹", "Guatemala", "Guatemala", 1, "km", ["Ciudad de Guatemala", "Quetzaltenango", "Antigua", "Mixco", "Cobán", "Escuintla"]], ["cu", "🇨🇺", "Cuba", "Cuba", 1, "km", ["La Habana", "Santiago de Cuba", "Camagüey", "Holguín", "Santa Clara", "Matanzas"]], ["do", "🇩🇴", "República Dominicana", "Dominican Republic", 1, "km", ["Santo Domingo", "Santiago", "Punta Cana", "La Romana", "Puerto Plata", "San Pedro"]], ["bo", "🇧🇴", "Bolivia", "Bolivia", 1, "km", ["La Paz", "Santa Cruz", "Cochabamba", "Sucre", "El Alto", "Tarija"]], ["hn", "🇭🇳", "Honduras", "Honduras", 1, "km", ["Tegucigalpa", "San Pedro Sula", "La Ceiba", "Choloma", "Comayagua", "Roatán"]], ["py", "🇵🇾", "Paraguay", "Paraguay", 1, "km", ["Asunción", "Ciudad del Este", "Encarnación", "Luque", "San Lorenzo", "Capiatá"]], ["sv", "🇸🇻", "El Salvador", "El Salvador", 1, "km", ["San Salvador", "Santa Ana", "San Miguel", "Santa Tecla", "Soyapango", "La Libertad"]], ["ni", "🇳🇮", "Nicaragua", "Nicaragua", 1, "km", ["Managua", "León", "Granada", "Masaya", "Estelí", "Matagalpa"]], ["cr", "🇨🇷", "Costa Rica", "Costa Rica", 1, "km", ["San José", "Alajuela", "Heredia", "Cartago", "Liberia", "Puntarenas"]], ["pa", "🇵🇦", "Panamá", "Panama", 1, "km", ["Ciudad de Panamá", "Colón", "David", "Santiago", "Chitré", "Boquete"]], ["uy", "🇺🇾", "Uruguay", "Uruguay", 1, "km", ["Montevideo", "Punta del Este", "Salto", "Colonia", "Paysandú", "Maldonado"]], ["pr", "🇵🇷", "Puerto Rico", "Puerto Rico", 1, "mi", ["San Juan", "Ponce", "Mayagüez", "Bayamón", "Carolina", "Caguas"]], ["ca", "🇨🇦", "Canadá", "Canada", 0, "km", ["Toronto", "Montreal", "Vancouver", "Calgary", "Ottawa", "Edmonton"]], ["gb", "🇬🇧", "Reino Unido", "United Kingdom", 0, "mi", ["London", "Manchester", "Birmingham", "Edinburgh", "Glasgow", "Bristol"]], ["ie", "🇮🇪", "Irlanda", "Ireland", 0, "km", ["Dublin", "Cork", "Galway", "Limerick", "Waterford", "Kilkenny"]], ["fr", "🇫🇷", "Francia", "France", 0, "km", ["Paris", "Lyon", "Marseille", "Toulouse", "Nice", "Bordeaux"]], ["de", "🇩🇪", "Alemania", "Germany", 0, "km", ["Berlin", "Munich", "Hamburg", "Cologne", "Frankfurt", "Stuttgart"]], ["it", "🇮🇹", "Italia", "Italy", 0, "km", ["Rome", "Milan", "Naples", "Turin", "Florence", "Bologna"]], ["pt", "🇵🇹", "Portugal", "Portugal", 0, "km", ["Lisbon", "Porto", "Faro", "Braga", "Coimbra", "Funchal"]], ["nl", "🇳🇱", "Países Bajos", "Netherlands", 0, "km", ["Amsterdam", "Rotterdam", "Utrecht", "The Hague", "Eindhoven", "Groningen"]], ["be", "🇧🇪", "Bélgica", "Belgium", 0, "km", ["Brussels", "Antwerp", "Ghent", "Bruges", "Liège", "Leuven"]], ["ch", "🇨🇭", "Suiza", "Switzerland", 0, "km", ["Zurich", "Geneva", "Basel", "Bern", "Lausanne", "Lucerne"]], ["at", "🇦🇹", "Austria", "Austria", 0, "km", ["Vienna", "Salzburg", "Graz", "Innsbruck", "Linz", "Klagenfurt"]], ["se", "🇸🇪", "Suecia", "Sweden", 0, "km", ["Stockholm", "Gothenburg", "Malmö", "Uppsala", "Lund", "Umeå"]], ["no", "🇳🇴", "Noruega", "Norway", 0, "km", ["Oslo", "Bergen", "Trondheim", "Stavanger", "Tromsø", "Drammen"]], ["dk", "🇩🇰", "Dinamarca", "Denmark", 0, "km", ["Copenhagen", "Aarhus", "Odense", "Aalborg", "Esbjerg", "Roskilde"]], ["fi", "🇫🇮", "Finlandia", "Finland", 0, "km", ["Helsinki", "Espoo", "Tampere", "Turku", "Oulu", "Rovaniemi"]], ["pl", "🇵🇱", "Polonia", "Poland", 0, "km", ["Warsaw", "Kraków", "Wrocław", "Gdańsk", "Poznań", "Łódź"]], ["ro", "🇷🇴", "Rumanía", "Romania", 0, "km", ["Bucharest", "Cluj-Napoca", "Timișoara", "Iași", "Constanța", "Brașov"]], ["gr", "🇬🇷", "Grecia", "Greece", 0, "km", ["Athens", "Thessaloniki", "Patras", "Heraklion", "Rhodes", "Larissa"]], ["tr", "🇹🇷", "Turquía", "Turkey", 0, "km", ["Istanbul", "Ankara", "Izmir", "Antalya", "Bursa", "Bodrum"]], ["br", "🇧🇷", "Brasil", "Brazil", 0, "km", ["São Paulo", "Rio de Janeiro", "Brasília", "Salvador", "Fortaleza", "Belo Horizonte"]], ["au", "🇦🇺", "Australia", "Australia", 0, "km", ["Sydney", "Melbourne", "Brisbane", "Perth", "Adelaide", "Gold Coast"]], ["nz", "🇳🇿", "Nueva Zelanda", "New Zealand", 0, "km", ["Auckland", "Wellington", "Christchurch", "Queenstown", "Hamilton", "Dunedin"]], ["ma", "🇲🇦", "Marruecos", "Morocco", 0, "km", ["Casablanca", "Rabat", "Marrakech", "Tangier", "Fez", "Agadir"]], ["ae", "🇦🇪", "Emiratos Árabes", "United Arab Emirates", 0, "km", ["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah", "Fujairah"]], ["za", "🇿🇦", "Sudáfrica", "South Africa", 0, "km", ["Cape Town", "Johannesburg", "Durban", "Pretoria", "Port Elizabeth", "Stellenbosch"]], ["jp", "🇯🇵", "Japón", "Japan", 0, "km", ["Tokyo", "Osaka", "Kyoto", "Yokohama", "Sapporo", "Fukuoka"]], ["kr", "🇰🇷", "Corea del Sur", "South Korea", 0, "km", ["Seoul", "Busan", "Incheon", "Daegu", "Daejeon", "Jeju"]], ["ph", "🇵🇭", "Filipinas", "Philippines", 0, "km", ["Manila", "Cebu", "Davao", "Quezon City", "Makati", "Baguio"]], ["in", "🇮🇳", "India", "India", 0, "km", ["Mumbai", "Delhi", "Bangalore", "Chennai", "Kolkata", "Hyderabad"]], ["th", "🇹🇭", "Tailandia", "Thailand", 0, "km", ["Bangkok", "Chiang Mai", "Phuket", "Pattaya", "Krabi", "Hua Hin"]]];
+var PA = {}; PAISES.forEach(function(x){ PA[x[0]] = {c: x[0], f: x[1], es: x[2], en: x[3], hablaEs: !!x[4], u: x[5], ciu: x[6]}; });
+var TZ_PAIS = [["Europe/Madrid","es"],["Atlantic/Canary","es"],["Africa/Ceuta","es"],["America/Mexico_City","mx"],["America/Cancun","mx"],["America/Monterrey","mx"],["America/Tijuana","mx"],["America/Merida","mx"],["America/Chihuahua","mx"],["America/Hermosillo","mx"],["America/Mazatlan","mx"],
+  ["America/Argentina","ar"],["America/Buenos_Aires","ar"],["America/Bogota","co"],["America/Santiago","cl"],["America/Lima","pe"],["America/Caracas","ve"],["America/Guayaquil","ec"],["America/Guatemala","gt"],["America/Havana","cu"],
+  ["America/Santo_Domingo","do"],["America/La_Paz","bo"],["America/Tegucigalpa","hn"],["America/Asuncion","py"],["America/El_Salvador","sv"],["America/Managua","ni"],["America/Costa_Rica","cr"],["America/Panama","pa"],["America/Montevideo","uy"],["America/Puerto_Rico","pr"],
+  ["America/Toronto","ca"],["America/Vancouver","ca"],["America/Edmonton","ca"],["America/Winnipeg","ca"],["America/Halifax","ca"],["America/St_Johns","ca"],["America/Regina","ca"],
+  ["America/Sao_Paulo","br"],["America/Fortaleza","br"],["America/Recife","br"],["America/Bahia","br"],["America/Manaus","br"],["America/Belem","br"],
+  ["America/New_York","us"],["America/Chicago","us"],["America/Denver","us"],["America/Los_Angeles","us"],["America/Phoenix","us"],["America/Anchorage","us"],["America/Detroit","us"],["America/Boise","us"],["America/Indiana","us"],["America/Kentucky","us"],["Pacific/Honolulu","us"],["US/","us"],
+  ["Europe/London","gb"],["Europe/Dublin","ie"],["Europe/Paris","fr"],["Europe/Berlin","de"],["Europe/Rome","it"],["Europe/Lisbon","pt"],["Atlantic/Madeira","pt"],["Atlantic/Azores","pt"],["Europe/Amsterdam","nl"],["Europe/Brussels","be"],["Europe/Zurich","ch"],["Europe/Vienna","at"],
+  ["Europe/Stockholm","se"],["Europe/Oslo","no"],["Europe/Copenhagen","dk"],["Europe/Helsinki","fi"],["Europe/Warsaw","pl"],["Europe/Bucharest","ro"],["Europe/Athens","gr"],["Europe/Istanbul","tr"],
+  ["Australia/","au"],["Pacific/Auckland","nz"],["Africa/Casablanca","ma"],["Asia/Dubai","ae"],["Africa/Johannesburg","za"],["Asia/Tokyo","jp"],["Asia/Seoul","kr"],["Asia/Manila","ph"],["Asia/Kolkata","in"],["Asia/Calcutta","in"],["Asia/Bangkok","th"]];
+function paisReal(){
+  var langs = []; try { langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""]; } catch(e) {}
+  for (var i = 0; i < langs.length; i++) { var r = (langs[i] || "").split("-")[1]; if (r && PA[r.toLowerCase()]) return r.toLowerCase(); }
   var tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch(e) {}
-  if (/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Juneau|Sitka|Nome|Adak|Yakutat|Metlakatla|Menominee|Indiana|Kentucky|North_Dakota)|^Pacific\/Honolulu|^US\//.test(tz)) return "us";
-  if (/^Europe\/Madrid|^Atlantic\/Canary|^Africa\/Ceuta/.test(tz)) return "es";
+  for (var j = 0; j < TZ_PAIS.length; j++) if (tz.indexOf(TZ_PAIS[j][0]) === 0) return TZ_PAIS[j][1];
   return (navigator.language || "es").toLowerCase().indexOf("en") === 0 ? "us" : "es";
 }
-PAIS = detectarPais();
-function delPais(x){ return (x.pais || "es") === PAIS; }
+function detectarPais(){
+  var q = (location.search.match(/[?&]pais=([a-z]{2,3})/) || [])[1]; if (q && (PA[q] || q === "int")) return q;
+  try { var g = localStorage.getItem("qpPais"); if (g && (PA[g] || g === "int")) return g; } catch(e) {}
+  return paisReal();
+}
+var PAIS = detectarPais();
+function delPais(x){ return PAIS === "int" || (x.pais || "es") === PAIS; }
+function paisCasa(){ return PAIS !== "int" ? PAIS : ((miPerfil && miPerfil.pais && PA[miPerfil.pais]) ? miPerfil.pais : paisReal()); }
+function bandera(c){ return c === "int" ? "🌍" : (PA[c || "es"] || PA.es).f; }
+function nomPais(c){ return c === "int" ? T("p_int") : (PA[c] ? PA[c][LANG === "en" ? "en" : "es"] : c); }
+function enMillas(){ return PA[PAIS] && PA[PAIS].u === "mi"; }
+function pintarPaises(){
+  var L = LANG === "en" ? "en" : "es";
+  var resto = PAISES.filter(function(x){ return x[0] !== "es" && x[0] !== "us"; }).sort(function(a, b){ return (L === "en" ? a[3] : a[2]).localeCompare(L === "en" ? b[3] : b[2]); });
+  var op = function(c){ return '<option value="' + c + '"' + (PAIS === c ? " selected" : "") + ">" + bandera(c) + " " + esc(nomPais(c)) + "</option>"; };
+  $("bPais").innerHTML = op("es") + op("us") + op("int") + '<option disabled>──────────</option>' + resto.map(function(x){ return op(x[0]); }).join("");
+}
+function elegirPais(c){
+  if (!(PA[c] || c === "int")) return;
+  PAIS = c;
+  try { localStorage.setItem("qpPais", PAIS); } catch(e) {}
+  filtroDist = 0; $("qCity").value = "";
+  if (c === "int") { secActual = "internacional"; planActual = null; }
+  aplicarIdioma(); pintarTabs(); pintar();
+  if (vista === "quedadas") cargarQuedadas();
+  aviso(c === "int" ? T("pais_int") : T("pais_ok").replace("%s", bandera(c) + " " + nomPais(c)));
+  if (c !== "int" && db && usuario && miPerfil && miPerfil.pais !== PAIS) db.collection("perfiles").doc(usuario.uid).set({pais: PAIS}, {merge: true}).then(function(){ miPerfil.pais = PAIS; }).catch(function(){});
+}
 function T(k){ return LANG === "en" ? (I18N.en[k] || ES_TXT[k] || k) : (ES_TXT[k] || k); }
 function nomPlan(id){ return LANG === "en" && NOM_EN[id] ? NOM_EN[id] : PLAN[id].nom; }
 function nomSec(s){ return LANG === "en" && NOM_EN[s.id] ? NOM_EN[s.id] : s.nom; }
@@ -662,15 +698,7 @@ function aplicarIdioma(){
   document.title = LANG === "en" ? "RealTribu · Real people to meet today" : "RealTribu · Gente real para quedar hoy";
   $("bLang").textContent = LANG === "en" ? "ES" : "EN";
   aplicarPruebas();
-  $("bPais").textContent = PAIS === "us" ? "🇺🇸 " + T("p_us") : "🇪🇸 " + T("p_es");
-}
-function cambiarPais(){
-  PAIS = PAIS === "us" ? "es" : "us";
-  try { localStorage.setItem("qpPais", PAIS); } catch(e) {}
-  filtroDist = 0; $("qCity").value = "";
-  aplicarIdioma(); pintarTabs(); pintar();
-  aviso(T(PAIS === "us" ? "pais_us" : "pais_es"));
-  if (db && usuario && miPerfil && miPerfil.pais !== PAIS) db.collection("perfiles").doc(usuario.uid).set({pais: PAIS}, {merge: true}).then(function(){ miPerfil.pais = PAIS; }).catch(function(){});
+  pintarPaises();
 }
 function cambiarIdioma(){
   LANG = LANG === "en" ? "es" : "en";
@@ -749,7 +777,7 @@ function tarjeta(p, ejemplo, i){
     (p.premium ? '<span class="badge-pro">★ PRO</span>' : "") +
     '<div class="ph" ' + foto + (ejemplo ? "" : ' onclick="verPerfil(\'' + esc(p.uid) + '\')" style="cursor:pointer"') + ">" + (p.foto ? "" : PLAN[planes[0]].ic) + "</div><div class=\"shade\"></div>" +
     '<div class="info"><h3>' + esc(p.nick) + (p.edad ? ", " + esc(p.edad) : "") + "</h3>" +
-    '<div class="city">📍 ' + esc(p.ciudad || "") + (distLocal(p) !== null ? " · " + txtDist(distLocal(p)) : "") + "</div>" +
+    '<div class="city">📍 ' + esc(p.ciudad || "") + (PAIS === "int" ? " " + bandera(p.pais) : "") + (distLocal(p) !== null ? " · " + txtDist(distLocal(p)) : "") + "</div>" +
     (p.vengo && VENGO_IC[p.vengo] ? '<span class="badge-modo">' + VENGO_IC[p.vengo] + " " + T("v_" + p.vengo) + "</span> " : "") +
     (p.modo === "grupo" ? '<span class="badge-modo">👥 ' + T("m_grupo") + "</span> " : p.modo === "uno" ? '<span class="badge-modo">🙋 ' + T("m_uno") + "</span> " : "") + tags +
     '<div class="row"><button class="btn btn-main" onclick="quedar(\'' + esc(p.uid || "") + "','" + planes[0] + "'," + (ejemplo ? 1 : 0) + ')">' + T("quedar") + '</button>' +
@@ -784,7 +812,7 @@ function pintar(){
   perfiles.forEach(function(p){ if (delPais(p)) (p.planes || []).forEach(function(x){ if (PLAN[x]) conGente[PLAN[x].sec.id] = true; }); });
   reales.sort(function(a, b){ return (b.premium ? 1 : 0) - (a.premium ? 1 : 0) || (b.creado || 0) - (a.creado || 0); });
   var h = reales.map(function(p, i){ return tarjeta(p, false, i); }).join("");
-  var ej = (PAIS === "us" ? EJEMPLOS_US : EJEMPLOS).map(function(e){ return {pais:PAIS, nick:e[0], ciudad:e[1], edad:e[2], planes:e[3], modo:e[4] || (e[3][0] === "desconocidos" || e[3][0] === "perdida" || e[3][0] === "separacion" ? "grupo" : "ambos")}; }).filter(function(p){
+  var ej = ejemplosPais().map(function(e){ return {pais:e[5] || PAIS, nick:e[0], ciudad:e[1], edad:e[2], planes:e[3], modo:e[4] || (e[3][0] === "desconocidos" || e[3][0] === "perdida" || e[3][0] === "separacion" ? "grupo" : "ambos")}; }).filter(function(p){
     var s = PLAN[p.planes[0]].sec.id; return !conGente[s] && filtra(p);
   });
   h += ej.map(function(p, i){ return tarjeta(p, true, i + 2); }).join("");
@@ -793,9 +821,8 @@ function pintar(){
   var ciudades = {}, planesN = {};
   var delP = perfiles.filter(delPais);
   delP.forEach(function(p){ if (p.ciudad) ciudades[p.ciudad.toLowerCase()] = 1; (p.planes || []).forEach(function(x){ planesN[x] = 1; }); });
-  $("sPerf").textContent = delP.length;
   $("sPlanes").textContent = Object.keys(PLAN).length;
-  $("sCiud").textContent = Object.keys(ciudades).length;
+  $("sPaises").textContent = PAISES.length;
 }
 
 /* ===== QUEDADAS CON FECHA ===== */
@@ -815,13 +842,40 @@ var EJ_QUEDADAS_US = [
   {id:"u5", plan:"cafe", ciudad:"Miami", fecha:"", hora:"17:00", lugar:"Wynwood Walls", plazas:2, ocupadas:1, tipo:"uno", nick:"Sofía"},
   {id:"u6", plan:"soledad", ciudad:"Los Angeles", fecha:"", hora:"18:00", lugar:"Echo Park Lake", plazas:10, ocupadas:4, tipo:"grupo", nick:"Carlos"}
 ];
+var PLANES_INT = ["amigosmundo","tandem","viajarjuntos","guialocal","erasmus","expats","videollamada","nomadas","culturas","cocinamundo"];
+var PAISES_INT = ["es","mx","us","ar","fr","it","co","gb","br","de","jp","pt","cl","au","pe","ca","kr","nl","uy","ie"];
+function ejemplosPais(){
+  if (PAIS === "es") return EJEMPLOS;
+  if (PAIS === "us") return EJEMPLOS_US;
+  if (PAIS === "int") return EJEMPLOS.map(function(e, i){
+    var pc = PAISES_INT[i % PAISES_INT.length], base = PA[pc].hablaEs ? e : (EJEMPLOS_US[i] || e);
+    return [base[0], PA[pc].ciu[i % 6], base[2], [PLANES_INT[i % PLANES_INT.length], base[3][0]], "ambos", pc];
+  });
+  var P = PA[PAIS], base = P.hablaEs ? EJEMPLOS : EJEMPLOS_US;
+  return base.map(function(e, i){ return [e[0], P.ciu[i % P.ciu.length], e[2], e[3], e[4]]; });
+}
+var LUGARES = {es: ["Plaza principal", "Parque central", "Estación central", "Café del centro", "Paseo junto al río", "Parque de la ciudad"],
+  en: ["Main square", "Central park", "Central station", "Downtown café", "Riverside walk", "City park"]};
+function quedadasEjemplo(){
+  if (PAIS === "es") return EJ_QUEDADAS;
+  if (PAIS === "us") return EJ_QUEDADAS_US;
+  if (PAIS === "int") return EJ_QUEDADAS.map(function(q, i){
+    var pc = PAISES_INT[(i * 3) % PAISES_INT.length], o = {};
+    for (var k in q) o[k] = q[k];
+    o.id = "int" + i; o.pais = pc; o.plan = PLANES_INT[(i * 2) % PLANES_INT.length]; o.ciudad = PA[pc].ciu[0];
+    o.lugar = PLANES_INT[(i * 2) % PLANES_INT.length] === "videollamada" ? "Online" : LUGARES[PA[pc].hablaEs ? "es" : "en"][i % 6];
+    return o;
+  });
+  var P = PA[PAIS], base = P.hablaEs ? EJ_QUEDADAS : EJ_QUEDADAS_US, L = P.hablaEs ? "es" : "en";
+  return base.map(function(q, i){ var o = {}; for (var k in q) o[k] = q[k]; o.id = PAIS + i; o.pais = PAIS; o.ciudad = P.ciu[i % P.ciu.length]; o.lugar = LUGARES[L][i % 6]; return o; });
+}
 function hoyISO(d){ var x = new Date(); x.setDate(x.getDate() + (d || 0)); return x.toISOString().slice(0, 10); }
 EJ_QUEDADAS.forEach(function(q, i){ q.fecha = hoyISO(1 + i % 4); q.ejemplo = true; q.pais = "es"; });
 EJ_QUEDADAS_US.forEach(function(q, i){ q.fecha = hoyISO(1 + i % 4); q.ejemplo = true; q.pais = "us"; });
 function fechaBonita(f, h){
   try {
     var d = new Date(f + "T" + (h || "12:00"));
-    var loc = LANG === "en" ? (PAIS === "us" ? "en-US" : "en-GB") : "es-ES";
+    var loc = LANG === "en" ? (PAIS === "us" || PAIS === "pr" ? "en-US" : "en-GB") : "es-ES";
     var hora = h || "";
     if (PAIS === "us" && h) hora = d.toLocaleTimeString("en-US", {hour:"numeric", minute:"2-digit"});
     return d.toLocaleDateString(loc, {weekday:"long", day:"numeric", month:"long"}) + " · " + hora;
@@ -849,7 +903,7 @@ function tarjetaQuedada(q){
     (q.ejemplo ? '<span class="badge-ej">' + T("ejemplo") + '</span>' : "") +
     '<div class="qic">' + p.ic + '</div><h3>' + esc(nomPlan(q.plan)) + '</h3>' +
     '<div class="qd">📅 ' + esc(fechaBonita(q.fecha, q.hora)) + '</div>' +
-    '<div class="qd">📍 ' + esc(q.ciudad) + (q.lugar ? " · " + esc(q.lugar) : "") + '</div>' +
+    '<div class="qd">📍 ' + esc(q.ciudad) + (PAIS === "int" ? " " + bandera(q.pais) : "") + (q.lugar ? " · " + esc(q.lugar) : "") + '</div>' +
     '<div class="qd">' + (q.tipo === "uno" ? "🙋 " + T("m_uno") : "👥 " + T("m_grupo")) + " · " + T("q_organiza") + " " + esc(q.nick || q.creador_nick || "") + '</div>' +
     (q.quien && q.quien !== "todos" ? '<div class="qd">' + VENGO_IC[q.quien] + " " + T("vq_" + q.quien) + '</div>' : "") +
     (q.desc ? '<div class="qd" style="color:var(--mut)">' + esc(q.desc) + '</div>' : "") +
@@ -864,7 +918,7 @@ function pintarQuedadas(){
   var lista = quedadas.filter(delPais);
   var planesConReales = {};
   lista.forEach(function(q){ if (PLAN[q.plan]) planesConReales[PLAN[q.plan].sec.id] = true; });
-  (PAIS === "us" ? EJ_QUEDADAS_US : EJ_QUEDADAS).forEach(function(q){ if (!planesConReales[PLAN[q.plan].sec.id]) lista.push(q); });
+  quedadasEjemplo().forEach(function(q){ if (!planesConReales[PLAN[q.plan].sec.id]) lista.push(q); });
   lista = lista.filter(function(q){
     var p = PLAN[q.plan]; if (!p) return false;
     if (secActual !== "todo" && p.sec.id !== secActual) return false;
@@ -911,7 +965,7 @@ function guardarQuedada(){
 }
 function apuntarse(id, si){
   if (!usuario) { modoRegistro(true); abrir("mAuth"); return; }
-  var q = quedadas.filter(function(x){ return x.id === id; })[0] || EJ_QUEDADAS.concat(EJ_QUEDADAS_US).filter(function(x){ return x.id === id; })[0];
+  var q = quedadas.filter(function(x){ return x.id === id; })[0] || quedadasEjemplo().filter(function(x){ return x.id === id; })[0];
   if (!q) return;
   if (!puedeVer(PLAN[q.plan].sec)) { abrir("mPro"); return; }
   if (q.ejemplo) { aviso(T("q_ejemplo")); return; }
@@ -1039,7 +1093,7 @@ function guardarPerfil(){
   var planes = Array.prototype.map.call(document.querySelectorAll("#pPick .opt.on"), function(b){ return b.getAttribute("data-p"); });
   var edad = parseInt($("pEdad").value, 10);
   var datos = {uid: usuario.uid, nick: $("pNick").value.trim(), ciudad: $("pCity").value.trim(), edad: edad || null,
-    bio: $("pBio").value.trim(), planes: planes, modo: $("pModo").value, vengo: $("pVengo").value, pais: PAIS, actualizado: Date.now()};
+    bio: $("pBio").value.trim(), planes: planes, modo: $("pModo").value, vengo: $("pVengo").value, pais: paisCasa(), actualizado: Date.now()};
   if (fotoNueva) datos.foto = fotoNueva;
   if (miGeo) datos.geo = miGeo;
   if (!datos.nick || !datos.ciudad) { $("pErr").textContent = T("e_nombre"); return; }
@@ -1124,8 +1178,8 @@ function copiarPub(l){
 
 /* ===== CERCA DE TI, EDAD Y QUIÉN VIENE ===== */
 var VENGO_IC = {solo:"🙋", amigo:"👯", pareja:"💑", abierto:"✨"};
-function distLocal(p){ var k = distancia(p); if (k === null) return null; return PAIS === "us" ? Math.max(1, Math.round(k * 0.621371)) : k; }
-function txtDist(d){ return T(PAIS === "us" ? "a_mi" : "a_km").replace("%d", d); }
+function distLocal(p){ var k = distancia(p); if (k === null) return null; return enMillas() ? Math.max(1, Math.round(k * 0.621371)) : k; }
+function txtDist(d){ return T(enMillas() ? "a_mi" : "a_km").replace("%d", d); }
 function distancia(p){
   if (!miGeo || !p || !p.geo) return null;
   var R = 6371, toR = Math.PI / 180, dLa = (p.geo.lat - miGeo.lat) * toR, dLo = (p.geo.lon - miGeo.lon) * toR;
@@ -1147,7 +1201,7 @@ function usarUbicacion(desdePerfil){
 function pintarFiltros(){
   var d = [0, 5, 10, 25, 50, 100];
   var h = '<span class="fl">📍 <select onchange="cambiarDist(this.value)">' + d.map(function(x){
-      return '<option value="' + x + '"' + (filtroDist === x ? " selected" : "") + ">" + (x ? T(PAIS === "us" ? "menos_mi" : "menos_km").replace("%d", x) : T("cualquier_dist")) + "</option>"; }).join("") + "</select></span>" +
+      return '<option value="' + x + '"' + (filtroDist === x ? " selected" : "") + ">" + (x ? T(enMillas() ? "menos_mi" : "menos_km").replace("%d", x) : T("cualquier_dist")) + "</option>"; }).join("") + "</select></span>" +
     '<span class="fl">🎂 ' + T("edad") + ' <input type="number" min="18" max="99" value="' + edadMin + '" onchange="edadMin=Math.max(18,parseInt(this.value,10)||18);pintar()"> – ' +
     '<input type="number" min="18" max="99" value="' + edadMax + '" onchange="edadMax=Math.min(99,parseInt(this.value,10)||99);pintar()"></span>' +
     '<span class="fl">👥 <select onchange="vengoFiltro=this.value;pintar()">' + ["todos", "solo", "amigo", "pareja"].map(function(x){
@@ -1372,7 +1426,7 @@ function listaChats(){
 
 /* ===== ATENCIÓN AL CLIENTE AUTOMÁTICA ===== */
 var FAQ = [
- {k:["pais","país","españa","eeuu","ee.uu","usa","estados unidos","america","country","spain","united states","miles","millas"], es:"RealTribu funciona en <b>España</b> y en <b>Estados Unidos</b>. Detectamos dónde estás y te enseñamos la gente y las quedadas de tu país. Puedes cambiarlo con el botón de la bandera, arriba. En Estados Unidos las distancias se ven en millas.", en:"RealTribu works in <b>Spain</b> and the <b>United States</b>. We detect where you are and show you people and meetups in your country. You can switch with the flag button at the top. In the US distances are shown in miles."},
+ {k:["pais","país","españa","eeuu","ee.uu","usa","estados unidos","america","mexico","argentina","colombia","internacional","extranjero","otros paises","country","spain","united states","international","abroad","miles","millas"], es:"RealTribu funciona en <b>más de 50 países</b>: España, Estados Unidos, toda Latinoamérica, Europa y más. Detectamos dónde estás y te enseñamos la gente de tu país; puedes cambiarlo en el desplegable de la bandera, arriba. Elige <b>🌍 Internacional</b> para conocer gente de otros países: tándem de idiomas, viajes, Erasmus, expats o amigos por videollamada.", en:"RealTribu works in <b>50+ countries</b>: Spain, the United States, Latin America, Europe and more. We detect where you are and show people from your country; you can change it in the flag menu at the top. Choose <b>🌍 International</b> to meet people from other countries: language tandems, travel, exchange students, expats or video-call friends."},
  {k:["precio","cuesta","premium","pagar","pago","suscrip","price","cost","pay","subscription"], es:"Crear tu cuenta es gratis y te da Deportes y Grupos de apoyo. <b>Premium cuesta 5 € al mes</b> y abre las 13 secciones, quedadas con fecha en todas, tarjeta destacada y el álbum privado. Se paga con tarjeta de forma segura con Stripe.", en:"Creating your account is free and gives you Sports and Support groups. <b>Premium is €5 a month</b> and unlocks all 13 sections, meetups in every section, a featured card and the private album. You pay securely by card with Stripe."},
  {k:["cancel","baja","darme de baja","devol","reembolso","refund","unsubscribe"], es:"Puedes cancelar Premium cuando quieras, sin permanencia: escríbenos a <b>community16jalda@gmail.com</b> con el correo de tu cuenta y lo cancelamos ese mismo día. Mantienes Premium hasta el final del mes pagado.", en:"You can cancel Premium anytime, no commitment: email <b>community16jalda@gmail.com</b> from your account email and we cancel it the same day. You keep Premium until the end of the paid month."},
  {k:["registr","cuenta","entrar","login","contraseña","password","acceder","sign"], es:"Pulsa <b>Entrar</b> arriba a la derecha y elige <b>Continuar con Google</b> o tu correo y una contraseña. Después completa tu perfil con foto, ciudad y los planes que te gustan.", en:"Tap <b>Log in</b> at the top right and choose <b>Continue with Google</b> or your email and a password. Then complete your profile with a photo, city and the plans you like."},

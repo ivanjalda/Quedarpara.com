@@ -62,6 +62,12 @@ var CATALOGO = [
  {id:"familia", ic:"👨‍👩‍👧", es:"Familia", en:"Family", gratis:false, planes:[
   ["ninos","🧒","Planes con niños","Plans with kids"], ["parque","🛝","Parque infantil","Playground"],
   ["primerizos","🍼","Padres primerizos","New parents"], ["cumples","🎂","Cumpleaños infantiles","Kids' birthdays"]]},
+ {id:"internacional", ic:"🌍", es:"Internacional", en:"International", gratis:false, planes:[
+  ["amigosmundo","🌍","Amigos de otros países","Friends from other countries"], ["tandem","🗣️","Tándem de idiomas online","Online language tandem"],
+  ["viajarjuntos","🧳","Viajar con gente de fuera","Travel with people from abroad"], ["guialocal","🗺️","Enseñar mi ciudad a viajeros","Show my city to travelers"],
+  ["erasmus","🎓","Erasmus y estudiantes","Exchange students"], ["expats","🏠","Expats y recién llegados","Expats and newcomers"],
+  ["videollamada","📹","Charlar por videollamada","Video chats"], ["nomadas","💻","Nómadas digitales","Digital nomads"],
+  ["culturas","🎎","Intercambio cultural","Cultural exchange"], ["cocinamundo","🍲","Cocina del mundo","World cooking"]]},
  {id:"apoyo", ic:"🤝", es:"Grupos de apoyo", en:"Support groups", gratis:true, planes:[
   ["separacion","💔","Separaciones","Breakups"], ["depresion","🌧️","Días grises","Grey days"], ["perdida","🕊️","Pérdida de un ser querido","Losing a loved one"],
   ["soledad","🫂","Soledad","Loneliness"], ["enfermedad","🩺","Enfermedad","Illness"], ["ansiedad","🌀","Ansiedad y estrés","Anxiety and stress"],
