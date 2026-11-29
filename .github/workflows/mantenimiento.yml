@@ -1,0 +1,32 @@
+name: Motor de mantenimiento
+
+# Cada 3 horas revisa la web, Firebase, Stripe y las tareas, y arregla solo lo que falla.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 */3 * * *"
+
+permissions:
+  contents: write
+  actions: write
+  pages: write
+
+concurrency:
+  group: motores-quedarpara
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 30
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Revisar y arreglar
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: PYTHONPATH=scripts python3 -u scripts/mantenimiento.py

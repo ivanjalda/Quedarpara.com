@@ -1,0 +1,27 @@
+name: Motor de mejora diaria
+
+# Cada dia: paginas de cada plan con numeros reales, mapa para Google/Bing y crecimiento del dia.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 5 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: motores-quedarpara
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Mejorar la web
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+        run: PYTHONPATH=scripts python3 -u scripts/mejora.py
