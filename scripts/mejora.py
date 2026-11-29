@@ -89,6 +89,41 @@ def leer_quedadas(db):
         return []
 
 
+def leer_textos(db, coleccion, dias=7):
+    """Busquedas o preguntas de los ultimos dias (para aprender que quiere la gente)."""
+    if db is None:
+        return []
+    desde = (AHORA - timedelta(days=dias)).timestamp() * 1000
+    try:
+        return [(d.to_dict() or {}) for d in db.collection(coleccion).where("fecha", ">=", desde).stream()]
+    except Exception as ex:
+        print("Aviso: %s no leídas: %s" % (coleccion, ex))
+        return []
+
+
+def norm(t):
+    import unicodedata
+    t = unicodedata.normalize("NFD", (t or "").lower())
+    return "".join(c for c in t if unicodedata.category(c) != "Mn").strip()
+
+
+def destacados(conteo):
+    """Planes para la franja 'Hoy destacan' de la portada: primero los que tienen gente o quedadas,
+    y el resto rotando cada dia (sin +18 ni grupos de apoyo, que no se anuncian en portada)."""
+    aptos = [k for k, p in PLANES.items() if p["sec"] not in ("citas", "apoyo")]
+    con_vida = sorted([k for k in aptos if conteo[k]["total"] or conteo[k]["quedadas"]],
+                      key=lambda k: -(conteo[k]["total"] + 3 * conteo[k]["quedadas"]))
+    dia = AHORA.timetuple().tm_yday
+    rota = [aptos[(dia * 7 + i * 11) % len(aptos)] for i in range(len(aptos))]
+    salida = []
+    for k in con_vida + rota:
+        if k not in salida:
+            salida.append(k)
+        if len(salida) == 8:
+            break
+    return salida
+
+
 def contar(perfiles, quedadas=()):
     por_plan = {k: {"total": 0, "ciudades": {}, "quedadas": 0} for k in PLANES}
     for q in quedadas:
@@ -307,6 +342,26 @@ def main():
         print("Aviso: publicación de redes no generada:", ex)
 
     reco = recomendaciones(perfiles, conteo, premium)
+    # lo que la gente busca y pregunta: ideas de mejora
+    busq = leer_textos(db, "busquedas")
+    nombres = [norm(p["nom"]) + " " + norm(p["en"]) for p in PLANES.values()]
+    sin_plan = {}
+    for b in busq:
+        q = norm(b.get("q"))
+        if q and not any(q in n for n in nombres):
+            sin_plan[q] = sin_plan.get(q, 0) + 1
+    top_sin = sorted(sin_plan.items(), key=lambda x: -x[1])[:5]
+    if top_sin:
+        reco.append("La gente busca planes que aún no existen: " + ", ".join("«%s» (%d)" % x for x in top_sin) + ". Añadirlos al catálogo.")
+    preg = leer_textos(db, "preguntas")
+    if preg:
+        reco.append("Preguntas sin respuesta en la ayuda (%d esta semana): " % len(preg) +
+                    " | ".join("«%s»" % (p.get("texto") or "")[:60] for p in preg[:3]))
+    lista_dest = destacados(conteo)
+    with open("destacados.json", "w", encoding="utf-8") as f:
+        json.dump({"fecha": HOY, "planes": lista_dest}, f, ensure_ascii=False)
+    archivos.append("destacados.json")
+    print("Destacados de hoy en portada:", ", ".join(PLANES[k]["nom"] for k in lista_dest))
     for x in reco:
         print("Mejora recomendada:", x)
 
