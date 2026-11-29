@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Piezas comunes de los motores de QuedarPara (solo libreria estandar + firebase-admin)."""
+"""Piezas comunes de los motores de RealTribu (solo libreria estandar + firebase-admin)."""
 import json
 import os
 import re
@@ -50,7 +50,7 @@ def base_url():
 
 
 def pedir(url, timeout=30, headers=None):
-    req = urllib.request.Request(url, headers=dict({"User-Agent": "QuedarPara-motor/1.0"}, **(headers or {})))
+    req = urllib.request.Request(url, headers=dict({"User-Agent": "RealTribu-motor/1.0"}, **(headers or {})))
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.status, r.read().decode("utf-8", "replace")
 
@@ -60,7 +60,7 @@ def github(metodo, ruta, datos=None):
     req = urllib.request.Request("https://api.github.com/repos/%s%s" % (REPO, ruta), method=metodo,
                                  data=json.dumps(datos).encode() if datos is not None else None,
                                  headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json",
-                                          "User-Agent": "QuedarPara-motor/1.0"})
+                                          "User-Agent": "RealTribu-motor/1.0"})
     with urllib.request.urlopen(req, timeout=30) as r:
         cuerpo = r.read().decode("utf-8")
         return r.status, (json.loads(cuerpo) if cuerpo.strip() else {})
@@ -85,7 +85,7 @@ def git(*args):
 
 def subir(mensaje, archivos):
     """Guarda en el repositorio los archivos cambiados (si hay cambios)."""
-    git("config", "user.name", "Motor QuedarPara")
+    git("config", "user.name", "Motor RealTribu")
     git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
     git("add", "-A", "--", *archivos)
     ok, _ = git("diff", "--cached", "--quiet")

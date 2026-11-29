@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-"""QuedarPara - activa y desactiva Premium segun los pagos de Stripe.
+"""RealTribu - activa y desactiva Premium segun los pagos de Stripe.
 
 Cada hora (GitHub Actions):
-1. Lee en Stripe los pagos del enlace "QuedarPara Premium".
+1. Lee en Stripe los pagos del enlace "RealTribu Premium".
 2. Cada pago lleva el numero de usuario de la web (client_reference_id).
 3. Si su suscripcion esta activa -> premium = true en su perfil.
    Si la ha cancelado o no paga -> premium = false.
@@ -19,7 +19,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-ENLACE = "plink_1UgAUOLJVU4oTPuXyi6cDOre"  # enlace de pago QuedarPara Premium
+ENLACE = "plink_1UgAUOLJVU4oTPuXyi6cDOre"  # enlace de pago RealTribu Premium
 ACTIVAS = {"active", "trialing", "past_due"}
 
 

@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-"""QuedarPara - PUBLICACION DIARIA PARA REDES SOCIALES.
+"""RealTribu - PUBLICACION DIARIA PARA REDES SOCIALES.
 
 Cada dia prepara la publicacion del dia, lista para Instagram, Facebook, TikTok y Pinterest:
-- Una imagen vertical 1080x1350 con el logo de QuedarPara, en espanol y otra en ingles.
+- Una imagen vertical 1080x1350 con el logo de RealTribu, en espanol y otra en ingles.
 - El texto de la publicacion con sus etiquetas, en los dos idiomas, y el enlace a la pagina del plan.
 El plan del dia va rotando (deporte, ocio y planes locos). Los numeros que aparecen son los reales.
 Se guarda en publicaciones/AAAA-MM-DD/ y en publicaciones/ultima.json (el panel del dueno la muestra).
@@ -24,8 +24,8 @@ FUENTES = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/f
 FUENTES_N = ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf"]
 
 ETIQUETAS = {
-    "es": "#QuedarPara #quedadas #conocergente #planes #amigos #planesconamigos #ocio #%s",
-    "en": "#QuedarPara #meetpeople #makefriends #plans #socialclub #thingstodo #%s",
+    "es": "#RealTribu #quedadas #conocergente #planes #amigos #planesconamigos #ocio #%s",
+    "en": "#RealTribu #meetpeople #makefriends #plans #socialclub #thingstodo #%s",
 }
 
 
@@ -49,20 +49,10 @@ def degradado(w, h, c1, c2):
 
 
 def logo(tam):
-    """El logo de QuedarPara (cuadro con degradado y dos personas), dibujado a tamano tam."""
-    from PIL import Image, ImageDraw
-    k = tam / 64.0
-    fondo = degradado(tam, tam, (255, 61, 127), (255, 154, 61)).convert("RGBA")
-    mascara = Image.new("L", (tam, tam), 0)
-    ImageDraw.Draw(mascara).rounded_rectangle([0, 0, tam - 1, tam - 1], radius=int(16 * k), fill=255)
-    capa = Image.new("RGBA", (tam, tam), (0, 0, 0, 0))
-    capa.paste(fondo, (0, 0), mascara)
-    d = ImageDraw.Draw(capa)
-    blanco, suave = (255, 255, 255, 255), (255, 255, 255, 190)
-    for cx, col in ((40, suave), (24, blanco)):
-        d.ellipse([(cx - 9) * k, 19 * k, (cx + 9) * k, 37 * k], fill=col)
-        d.pieslice([(cx - 10) * k, 39 * k, (cx + 10) * k, 61 * k], 180, 360, fill=col)
-    return capa
+    """El logo de RealTribu (logo-512.png de la web), a tamano tam."""
+    from PIL import Image
+    ruta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "logo-512.png")
+    return Image.open(ruta).convert("RGBA").resize((tam, tam), Image.LANCZOS)
 
 
 def partir(texto, f, ancho, d):
@@ -94,9 +84,9 @@ def imagen(plan, total, lang, ruta):
     d = ImageDraw.Draw(img)
     # cabecera con logo
     img.alpha_composite(logo(110), (80, 80))
-    d.text((215, 102), "Quedar", font=fuente(56), fill=(243, 243, 248))
-    w1 = d.textlength("Quedar", font=fuente(56))
-    d.text((215 + w1, 102), "Para", font=fuente(56), fill=(255, 120, 90))
+    d.text((215, 102), "Real", font=fuente(56), fill=(243, 243, 248))
+    w1 = d.textlength("Real", font=fuente(56))
+    d.text((215 + w1, 102), "Tribu", font=fuente(56), fill=(255, 120, 90))
     # texto principal: "Plan de hoy" + nombre del plan
     nom = plan["nom"] if lang == "es" else plan["en"]
     d.text((80, 330), "PLAN DE HOY" if lang == "es" else "TODAY'S PLAN", font=fuente(44), fill=(255, 201, 77))
@@ -153,14 +143,31 @@ def textos(plan, total, base):
     gente_en = ("%d people have already joined. " % total) if total else "Be one of the first. "
     etiqueta = plan["id"]
     es = ("Plan de hoy: %s 🙌 ¿No tienes con quién?\n\n"
-          "En QuedarPara eliges tu plan y encuentras gente de tu ciudad que quiere exactamente lo mismo. %s"
+          "En RealTribu eliges tu plan y encuentras gente de tu ciudad que quiere exactamente lo mismo. %s"
           "Crear tu perfil es gratis.\n\n👉 %s\n\n%s") % (plan["nom"], gente_es, url_es, ETIQUETAS["es"] % etiqueta)
     en = ("Today's plan: %s 🙌 Nobody to go with?\n\n"
-          "On QuedarPara you pick your plan and find people in your city who want exactly the same. %s"
+          "On RealTribu you pick your plan and find people in your city who want exactly the same. %s"
           "Creating your profile is free.\n\n👉 %s\n\n%s") % (plan["en"], gente_en, url_en, ETIQUETAS["en"] % etiqueta.replace("-", ""))
     titulo_pin_es = "Quedar para %s: encuentra gente en tu ciudad" % nom_es
     titulo_pin_en = "Meet people for %s in your city" % nom_en
     return {"es": es, "en": en, "pinterest": {"es": titulo_pin_es, "en": titulo_pin_en}, "enlace_es": url_es, "enlace_en": url_en}
+
+
+def video(img, ruta):
+    """Video vertical de 8 s (720x1280, ligero) para TikTok, Reels y Shorts a partir de la imagen del dia."""
+    import subprocess
+    filtro = ("[0:v]split[a][b];[a]scale=1536:1920,crop=1080:1920,boxblur=30:3,eq=brightness=-0.12[bg];"
+              "[b]scale=1080:1350,zoompan=z='1+0.04*on/240':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=240:s=1080x1350:fps=30[z];"
+              "[bg]loop=loop=-1:size=1,fps=30[bgl];[bgl][z]overlay=0:285:shortest=1,"
+              "fade=t=in:st=0:d=0.5,fade=t=out:st=7.5:d=0.5,scale=720:1280,format=yuv420p")
+    try:
+        r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", img, "-filter_complex", filtro, "-t", "8",
+                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "28", "-movflags", "+faststart", ruta],
+                           capture_output=True, text=True, timeout=180)
+        return r.returncode == 0 and os.path.exists(ruta)
+    except Exception as ex:
+        print("Video no creado:", ex)
+        return False
 
 
 def generar(conteo):
@@ -176,8 +183,12 @@ def generar(conteo):
         ruta = "%s/%s.png" % (carpeta, lang)
         imagen(plan, total, lang, ruta)
         archivos.append(ruta)
+        if video(ruta, "%s/%s.mp4" % (carpeta, lang)):
+            archivos.append("%s/%s.mp4" % (carpeta, lang))
     datos = {"fecha": HOY, "plan": pid, "plan_nombre": plan["nom"], "apuntados": total,
              "imagen_es": carpeta + "/es.png", "imagen_en": carpeta + "/en.png"}
+    if os.path.exists(carpeta + "/es.mp4"):
+        datos.update({"video_es": carpeta + "/es.mp4", "video_en": carpeta + "/en.mp4"})
     datos.update(textos(plan, total, base_url()))
     with open(carpeta + "/textos.json", "w", encoding="utf-8") as f:
         json.dump(datos, f, ensure_ascii=False, indent=1)
@@ -189,5 +200,5 @@ def generar(conteo):
     for v in viejas:
         shutil.rmtree(os.path.join("publicaciones", v), ignore_errors=True)
         archivos.append(os.path.join("publicaciones", v))
-    print("Publicación del día: %s (%s) · imágenes ES y EN listas" % (plan["nom"], HOY))
+    print("Publicación del día: %s (%s) · imágenes y vídeos ES y EN listos" % (plan["nom"], HOY))
     return archivos

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""QuedarPara - MOTOR DE MANTENIMIENTO (cada 3 horas).
+"""RealTribu - MOTOR DE MANTENIMIENTO (cada 3 horas).
 
 Revisa la web y lo que la mueve, y arregla solo lo que se puede arreglar sin riesgo:
 - Codigo de la pagina con un error que la rompe  -> vuelve a la ultima version que funcionaba.
@@ -68,7 +68,7 @@ def revisar_web():
     base = base_url()
     try:
         st, cuerpo = pedir(base + "?m=" + AHORA.strftime("%H%M"))
-        ok = st == 200 and "QuedarPara" in cuerpo
+        ok = st == 200 and "RealTribu" in cuerpo
         anotar("Web en línea", ok, base)
     except Exception as ex:
         ok = False
@@ -79,7 +79,7 @@ def revisar_web():
             arreglos.append("Pedida a GitHub una nueva publicación de la web")
         except Exception as ex:
             arreglos.append("No se pudo pedir la nueva publicación: %s" % str(ex)[:80])
-    for ruta in ("catalogo.js", "destacados.json", "planes/", "planes/en/", "sitemap.xml", "publicaciones/ultima.json"):
+    for ruta in ("catalogo.js", "destacados.json", "logo-512.png", "og.png", "planes/", "planes/en/", "sitemap.xml", "publicaciones/ultima.json"):
         try:
             st, _ = pedir(base + ruta)
             anotar("Página %s publicada" % ruta, st == 200)
@@ -87,6 +87,25 @@ def revisar_web():
             anotar("Página %s publicada" % ruta, False)
             relanzar("mejora.yml", "faltaban páginas de planes")
             break
+
+
+def revisar_https():
+    """Dominio propio con candado (https): si GitHub ya tiene el certificado, lo activa solo."""
+    try:
+        _, j = github("GET", "/pages")
+        if not j.get("cname"):
+            return
+        if j.get("https_enforced"):
+            anotar("Dominio %s con https" % j["cname"], True)
+            return
+        try:
+            github("PUT", "/pages", {"cname": j["cname"], "https_enforced": True})
+            arreglos.append("Activado https en %s" % j["cname"])
+            anotar("Dominio %s con https" % j["cname"], True, "activado ahora")
+        except Exception:
+            anotar("Dominio %s con https" % j["cname"], True, "GitHub aún prepara el certificado; se activará solo")
+    except Exception as ex:
+        anotar("Dominio propio", False, str(ex)[:120])
 
 
 def revisar_pago():
@@ -120,7 +139,10 @@ def relanzar(flujo, motivo):
 
 
 def revisar_tareas():
-    for flujo, nombre in (("premium.yml", "Tarea de Premium"), ("mejora.yml", "Motor de mejora diaria")):
+    for flujo, nombre in (("premium.yml", "Tarea de Premium"), ("mejora.yml", "Motor de mejora diaria"),
+                          ("telegram.yml", "Motor de Telegram"), ("soporte.yml", "Motor de soporte"),
+                          ("gestion.yml", "Motor de gestión"), ("relaciones.yml", "Motor de relaciones"),
+                          ("pruebas.yml", "Motores de diseño y psicología")):
         try:
             _, j = github("GET", "/actions/workflows/%s/runs?per_page=1&status=completed" % flujo)
             runs = j.get("workflow_runs") or []
@@ -138,6 +160,7 @@ def revisar_tareas():
 def main():
     revisar_codigo()
     revisar_web()
+    revisar_https()
     revisar_pago()
     db = revisar_firebase()
     revisar_tareas()

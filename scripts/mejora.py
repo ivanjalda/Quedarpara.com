@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""QuedarPara - MOTOR DE MEJORA DIARIA.
+"""RealTribu - MOTOR DE MEJORA DIARIA.
 
 Cada dia, sin que nadie toque nada:
 1. Cuenta la gente real apuntada a cada plan y en cada ciudad (Firebase).
@@ -30,16 +30,16 @@ TX = {
            "apN": "personas apuntadas", "ciud": "ciudades con gente", "sec": "sección", "quiero": "Quiero quedar para",
            "otros": "Otros planes de", "ciudh": "Ciudades con gente para", "gratis": "Gratis.", "pro": "Sección Premium.",
            "lead": "Encuentra gente de tu ciudad para %s. Elige el plan, crea tu perfil con foto y queda hoy mismo. %s",
-           "hay": "Ahora mismo hay <b>%d %s</b> en QuedarPara con ganas de quedar para %s.",
+           "hay": "Ahora mismo hay <b>%d %s</b> en RealTribu con ganas de quedar para %s.",
            "nuevo": "Este plan acaba de abrir. Apúntate el primero y te encontrará la gente de tu ciudad que quiere lo mismo.",
            "apoyo": "💚 Encuentros en grupo para hablar y acompañarse, siempre gratis. Si lo estás pasando muy mal, llama al <b>024</b> (gratis, 24 horas). En una emergencia, al <b>112</b>.",
            "citas": "🔞 Solo mayores de 18 años. Respeto siempre: si alguien no quiere, es no. Puedes bloquear y denunciar cualquier perfil.",
            "premium": "★ <b>Premium · 5 €/mes</b>: todas las secciones, planes ilimitados, tarjeta destacada y ver quién quiere quedar contigo. Cancelas cuando quieras.",
-           "titulo": "Quedar para %s | Gente para %s en tu ciudad · QuedarPara",
-           "desc": "Encuentra gente para %s en tu ciudad. %s Crea tu perfil gratis en QuedarPara.",
+           "titulo": "Quedar para %s | Gente para %s en tu ciudad · RealTribu",
+           "desc": "Encuentra gente para %s en tu ciudad. %s Crea tu perfil gratis en RealTribu.",
            "descN": "%d personas apuntadas.", "desc0": "Sé el primero en apuntarte.", "h1": "Quedar para <span>%s</span>",
            "ih1": "Todos los planes para <span>quedar</span>", "ilead": "%d planes en 5 secciones. Elige el tuyo y encuentra gente de tu ciudad.",
-           "itit": "Todos los planes para quedar · QuedarPara",
+           "itit": "Todos los planes para quedar · RealTribu",
            "idesc": "Quedar para correr, salir de fiesta, cenar, ir al cine, hablar o conocer gente: %d planes.",
            "apts": "%d apuntados", "primero": "Sé el primero", "persona": "persona", "personas": "personas", "otro": "English",
            "qued": "quedadas próximas", "modos": "👥 En grupo o 🙋 uno a uno: tú eliges cómo quedar."},
@@ -47,16 +47,16 @@ TX = {
            "apN": "people joined", "ciud": "cities with people", "sec": "section", "quiero": "I want to meet for",
            "otros": "More plans in", "ciudh": "Cities with people for", "gratis": "Free.", "pro": "Premium section.",
            "lead": "Find people in your city for %s. Pick the plan, create your profile with a photo and meet today. %s",
-           "hay": "Right now there are <b>%d %s</b> on QuedarPara who want to meet for %s.",
+           "hay": "Right now there are <b>%d %s</b> on RealTribu who want to meet for %s.",
            "nuevo": "This plan has just opened. Be the first to join and people in your city who want the same will find you.",
            "apoyo": "💚 Group meetings to talk and support each other, always free. If you are struggling, call your local helpline (in Spain, <b>024</b>). In an emergency, call <b>112</b>.",
            "citas": "🔞 Adults only (18+). Respect always: if someone says no, it means no. You can block and report any profile.",
            "premium": "★ <b>Premium · €5/month</b>: every section, unlimited plans, featured card and see who wants to meet you. Cancel anytime.",
-           "titulo": "Meet people for %s | Find people for %s in your city · QuedarPara",
-           "desc": "Find people for %s in your city. %s Create your free profile on QuedarPara.",
+           "titulo": "Meet people for %s | Find people for %s in your city · RealTribu",
+           "desc": "Find people for %s in your city. %s Create your free profile on RealTribu.",
            "descN": "%d people joined.", "desc0": "Be the first to join.", "h1": "Meet people for <span>%s</span>",
            "ih1": "Every plan to <span>meet people</span>", "ilead": "%d plans in 5 sections. Pick yours and find people in your city.",
-           "itit": "Every plan to meet people · QuedarPara",
+           "itit": "Every plan to meet people · RealTribu",
            "idesc": "Meet people to go running, party, have dinner, go to the cinema, talk or date: %d plans.",
            "apts": "%d joined", "primero": "Be the first", "persona": "person", "personas": "people", "otro": "Español",
            "qued": "upcoming meetups", "modos": "👥 In a group or 🙋 one to one: you choose how to meet."},
@@ -189,16 +189,17 @@ def pagina(lang, titulo, descripcion, pid, cuerpo):
 <title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s">
 <link rel="alternate" hreflang="es" href="%s"><link rel="alternate" hreflang="en" href="%s"><link rel="alternate" hreflang="x-default" href="%s">
 <meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">
+<meta property="og:image" content="%sog.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0b12"><link rel="icon" type="image/svg+xml" href="%sfavicon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>%s</style></head><body>
-<header><div class="wrap top"><a class="logo" href="%s"><img src="%sfavicon.svg" alt="">Quedar<b>Para</b></a>
+<header><div class="wrap top"><a class="logo" href="%s"><img src="%sfavicon.svg" alt="">Real<b>Tribu</b></a>
 <div class="acc"><a class="btn g" href="%s" hreflang="%s">%s</a><a class="btn" href="%s">%s</a></div></div></header>
 <main class="wrap">%s</main>
-<footer><div class="wrap">© %d QuedarPara · Community16 LLC · <a href="%s">%s</a> · %s %s</div></footer>
+<footer><div class="wrap">© %d RealTribu · Community16 LLC · <a href="%s">%s</a> · %s %s</div></footer>
 </body></html>
 """ % (lang, e(titulo), e(descripcion), e(BASE + ruta), e(BASE + rutas(pid, "es")), e(BASE + rutas(pid, "en")),
-       e(BASE + rutas(pid, "es")), e(titulo), e(descripcion), e(BASE + ruta), raiz, ESTILO, app, raiz,
+       e(BASE + rutas(pid, "es")), e(titulo), e(descripcion), e(BASE + ruta), BASE, raiz, ESTILO, app, raiz,
        hacia_otra, "en" if lang == "es" else "es", t["otro"], app, t["entrar"], cuerpo, AHORA.year,
        "./" if pid is None else ("./" if True else ""), t["todos"], t["act"], AHORA.strftime("%d/%m/%Y"))
 
