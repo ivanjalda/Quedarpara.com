@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Preparar
-        run: pip install -q firebase-admin
+        run: pip install -q firebase-admin pillow
       - name: Mejorar la web
         env:
           FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
