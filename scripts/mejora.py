@@ -312,7 +312,14 @@ def main():
 
     publicado = subir("Mejora diaria %s: páginas ES/EN, mapa web y publicación del día" % HOY, archivos)
     print("Cambios publicados en la web." if publicado else "Sin cambios que publicar.")
-    bing = avisar_bing(urls) if publicado else 0
+    bing = 0
+    if publicado:
+        import time
+        for espera in (120, 180):
+            time.sleep(espera)  # dar tiempo a que GitHub publique la web antes de avisar a Bing
+            bing = avisar_bing(urls)
+            if bing in (200, 202):
+                break
 
     if db is not None:
         top = sorted(conteo.items(), key=lambda x: -x[1]["total"])[0]
