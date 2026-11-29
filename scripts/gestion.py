@@ -26,11 +26,13 @@ def contar(db):
         "nuevos_7d": sum(1 for p in perf if p.get("creado", 0) > AHORA_MS - 7 * DIA),
         "activos_7d": sum(1 for p in perf if p.get("actualizado", 0) > AHORA_MS - 7 * DIA),
         "premium": sum(1 for p in perf if p.get("premium")),
-        "espana": sum(1 for p in perf if (p.get("pais") or "es") == "es"),
-        "eeuu": sum(1 for p in perf if p.get("pais") == "us"),
+        "paises": {},
         "telegram": sum(1 for p in perf if p.get("tg")),
         "ocultos": sum(1 for p in perf if p.get("oculto")),
     }
+    for p in perf:
+        c = p.get("pais") or "es"
+        k["paises"][c] = k["paises"].get(c, 0) + 1
     k["ingresos_mes"] = k["premium"] * PRECIO
     hoy = AHORA.strftime("%Y-%m-%d")
     k["quedadas"] = sum(1 for _ in db.collection("quedadas").where("fecha", ">=", hoy).stream())
@@ -43,6 +45,12 @@ def contar(db):
             emb[t] += 1
     k["embudo_7d"] = emb
     return k
+
+
+def bandera(c):
+    """Bandera a partir del codigo de pais (es -> 🇪🇸)."""
+    c = (c or "es").upper()
+    return "".join(chr(0x1F1E6 + ord(x) - 65) for x in c) if len(c) == 2 and c.isalpha() else c
 
 
 def flecha(a, b):
@@ -84,7 +92,7 @@ def main():
         "🆕 Nuevas: %d hoy · %d esta semana" % (k["nuevos_24h"], k["nuevos_7d"]),
         "★ Premium: <b>%d</b>%s → <b>%d €/mes</b>" % (k["premium"], flecha(k["premium"], prev.get("premium")), k["ingresos_mes"]),
         "📅 Quedadas próximas: %d · 💬 Chats activos hoy: %d" % (k["quedadas"], k["chats_24h"]),
-        "🇪🇸 España: %d · 🇺🇸 EE. UU.: %d · 📲 Telegram: %d" % (k["espana"], k["eeuu"], k["telegram"]),
+        "🌍 Países: %s · 📲 Telegram: %d" % (" · ".join("%s %d" % (bandera(c), n) for c, n in sorted(k["paises"].items(), key=lambda x: -x[1])[:8]) or "—", k["telegram"]),
         "",
         "🔎 Últimos 7 días: %d visitas → %d abren registro → %d se registran → %d miran Premium → %d pagan" % (
             e["visita"], e["abre_registro"], e["registro"], e["abre_premium"], e["pago"]),

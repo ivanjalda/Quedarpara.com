@@ -103,10 +103,10 @@ def imagen(plan, total, lang, ruta):
         d.text((80, y), linea, font=fuente(52), fill=(243, 243, 248))
         y += 68
     # numeros reales
-    if total:
+    if total >= 100:
         frase = ("%d personas ya se han apuntado." % total) if lang == "es" else ("%d people have already joined." % total)
     else:
-        frase = "Sé de los primeros en apuntarte." if lang == "es" else "Be one of the first to join."
+        frase = "Gente real de tu ciudad ya está quedando." if lang == "es" else "Real people in your city are meeting up."
     y += 16
     d.text((80, y), frase, font=fuente(42, False), fill=(200, 200, 220))
     # tres pasos
@@ -139,8 +139,8 @@ def textos(plan, total, base):
     url_es = base + "planes/%s.html" % plan["id"]
     url_en = base + "planes/en/%s.html" % plan["id"]
     nom_es, nom_en = plan["nom"].lower(), plan["en"].lower()
-    gente_es = ("Ya hay %d personas apuntadas. " % total) if total else "Sé de los primeros. "
-    gente_en = ("%d people have already joined. " % total) if total else "Be one of the first. "
+    gente_es = ("Ya hay %d personas apuntadas. " % total) if total >= 100 else "Gente real, planes reales. "
+    gente_en = ("%d people have already joined. " % total) if total >= 100 else "Real people, real plans. "
     etiqueta = plan["id"]
     es = ("Plan de hoy: %s 🙌 ¿No tienes con quién?\n\n"
           "En RealTribu eliges tu plan y encuentras gente de tu ciudad que quiere exactamente lo mismo. %s"

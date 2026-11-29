@@ -37,11 +37,11 @@ TX = {
            "premium": "★ <b>Premium · 5 €/mes</b>: todas las secciones, planes ilimitados, tarjeta destacada y ver quién quiere quedar contigo. Cancelas cuando quieras.",
            "titulo": "Quedar para %s | Gente para %s en tu ciudad · RealTribu",
            "desc": "Encuentra gente para %s en tu ciudad. %s Crea tu perfil gratis en RealTribu.",
-           "descN": "%d personas apuntadas.", "desc0": "Sé el primero en apuntarte.", "h1": "Quedar para <span>%s</span>",
-           "ih1": "Todos los planes para <span>quedar</span>", "ilead": "%d planes en 5 secciones. Elige el tuyo y encuentra gente de tu ciudad.",
+           "descN": "%d personas apuntadas.", "desc0": "Gente real, planes reales. Gratis.", "h1": "Quedar para <span>%s</span>",
+           "ih1": "Todos los planes para <span>quedar</span>", "ilead": "%d planes en 14 secciones y más de 50 países. Elige el tuyo y encuentra gente de tu ciudad.",
            "itit": "Todos los planes para quedar · RealTribu",
            "idesc": "Quedar para correr, salir de fiesta, cenar, ir al cine, hablar o conocer gente: %d planes.",
-           "apts": "%d apuntados", "primero": "Sé el primero", "persona": "persona", "personas": "personas", "otro": "English",
+           "apts": "%d apuntados", "primero": "Únete gratis", "vivo": "Gente real de tu ciudad ya queda para %s. Entra gratis, elige tu plan y encuentra a los tuyos.", "planes_n": "planes distintos", "paises_n": "países", "persona": "persona", "personas": "personas", "otro": "English",
            "qued": "quedadas próximas", "modos": "👥 En grupo o 🙋 uno a uno: tú eliges cómo quedar."},
     "en": {"entrar": "Join free", "todos": "All plans", "act": "Updated on", "ap1": "person joined",
            "apN": "people joined", "ciud": "cities with people", "sec": "section", "quiero": "I want to meet for",
@@ -54,11 +54,11 @@ TX = {
            "premium": "★ <b>Premium · €5/month</b>: every section, unlimited plans, featured card and see who wants to meet you. Cancel anytime.",
            "titulo": "Meet people for %s | Find people for %s in your city · RealTribu",
            "desc": "Find people for %s in your city. %s Create your free profile on RealTribu.",
-           "descN": "%d people joined.", "desc0": "Be the first to join.", "h1": "Meet people for <span>%s</span>",
-           "ih1": "Every plan to <span>meet people</span>", "ilead": "%d plans in 5 sections. Pick yours and find people in your city.",
+           "descN": "%d people joined.", "desc0": "Real people, real plans. Free.", "h1": "Meet people for <span>%s</span>",
+           "ih1": "Every plan to <span>meet people</span>", "ilead": "%d plans in 14 sections and 50+ countries. Pick yours and find people in your city.",
            "itit": "Every plan to meet people · RealTribu",
            "idesc": "Meet people to go running, party, have dinner, go to the cinema, talk or date: %d plans.",
-           "apts": "%d joined", "primero": "Be the first", "persona": "person", "personas": "people", "otro": "Español",
+           "apts": "%d joined", "primero": "Join free", "vivo": "Real people in your city already meet for %s. Join free, pick your plan and find your people.", "planes_n": "different plans", "paises_n": "countries", "persona": "person", "personas": "people", "otro": "Español",
            "qued": "upcoming meetups", "modos": "👥 In a group or 🙋 one to one: you choose how to meet."},
 }
 
@@ -209,17 +209,16 @@ def pagina_plan(p, datos, lang):
     nom = p["nom"] if lang == "es" else p["en"]
     nl = nom.lower() if lang == "es" else nom.lower()
     sec_nom = p["sec_nom"] if lang == "es" else p["sec_en"]
-    total = datos["total"]
+    total = datos["total"] if datos["total"] >= MOSTRAR_DESDE else 0
     ciudades = sorted(datos["ciudades"].items(), key=lambda x: -x[1])[:12]
     hermanos = [q for q in PLANES.values() if q["sec"] == p["sec"] and q["id"] != p["id"]]
     raiz = "../" if lang == "es" else "../../"
     entrar = raiz + "index.html" + ("" if lang == "es" else "?lang=en") + "#plan-" + p["id"]
-    frase = (t["hay"] % (total, t["ap1"] if total == 1 else t["apN"], e(nl))) if total else t["nuevo"]
+    frase = (t["hay"] % (total, t["ap1"] if total == 1 else t["apN"], e(nl))) if total else t["vivo"] % e(nl)
     cuerpo = ['<section class="hero"><div class="ic">%s</div><h1>%s</h1>' % (p["ic"], t["h1"] % e(nl)),
               '<p class="lead">%s</p>' % (t["lead"] % (e(nl), t["gratis"] if p["gratis"] else t["pro"])),
-              '<div class="nums"><div class="num"><b>%d</b><span>%s</span></div>' % (total, t["apN"]),
-              '<div class="num"><b>%d</b><span>%s</span></div>' % (len(datos["ciudades"]), t["ciud"]),
-              '<div class="num"><b>%d</b><span>%s</span></div>' % (datos.get("quedadas", 0), t["qued"]),
+              '<div class="nums"><div class="num"><b>%d</b><span>%s</span></div>' % (len(PLANES), t["planes_n"]),
+              '<div class="num"><b>50+</b><span>%s</span></div>' % t["paises_n"],
               '<div class="num"><b>%s %s</b><span>%s</span></div></div>' % (p["sec_ic"], e(sec_nom), t["sec"]),
               '<p class="lead">%s</p><p class="lead" style="margin-top:8px">%s</p><p style="margin-top:22px"><a class="btn" href="%s">%s %s</a></p></section>'
               % (frase, t["modos"], entrar, t["quiero"], e(nl))]
@@ -243,6 +242,9 @@ def pagina_plan(p, datos, lang):
     return pagina(lang, titulo, desc, p["id"], "".join(cuerpo))
 
 
+MOSTRAR_DESDE = 100  # por debajo de esta cifra no se ensena cuanta gente hay (no ayuda a vender)
+
+
 def pagina_indice(conteo, lang):
     t = TX[lang]
     cuerpo = ['<section class="hero"><h1>%s</h1>' % t["ih1"], '<p class="lead">%s</p></section>' % (t["ilead"] % len(PLANES))]
@@ -252,7 +254,7 @@ def pagina_indice(conteo, lang):
         for pid, pic, pnom in planes:
             n = conteo[pid]["total"]
             cuerpo.append('<a class="card" href="%s.html">%s %s<small>%s</small></a>' % (
-                pid, pic, e(pnom if lang == "es" else PLANES[pid]["en"]), (t["apts"] % n) if n else t["primero"]))
+                pid, pic, e(pnom if lang == "es" else PLANES[pid]["en"]), (t["apts"] % n) if n >= MOSTRAR_DESDE else t["primero"]))
         cuerpo.append("</div>")
     return pagina(lang, t["itit"], t["idesc"] % len(PLANES), None, "".join(cuerpo))
 
