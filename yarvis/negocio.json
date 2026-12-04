@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "repo": "Quedarpara.com",
+  "url": "https://ivanjalda.github.io/Quedarpara.com/",
+  "nombre": "RealTribu",
+  "marca": {
+    "nombre": "RealTribu",
+    "logo": "logo-192.png",
+    "colores": [
+      "#0b0b12",
+      "#ff3d7f",
+      "#ff9a3d",
+      "#2fd48a",
+      "#ffc94d"
+    ]
+  },
+  "tipo": "suscripcion",
+  "descripcion": "Plataforma para encontrar gente real en más de 50 países para hacer planes, deporte, fiesta, grupos de apoyo o citas.",
+  "productos": [
+    {
+      "nombre": "RealTribu Premium",
+      "precio": 5.0,
+      "moneda": "EUR",
+      "periodo": "mes",
+      "enlace_pago": "https://buy.stripe.com/aFa6oI1IM4eo8aygX41gY3L"
+    }
+  ],
+  "enlaces_pago": [
+    "https://buy.stripe.com/aFa6oI1IM4eo8aygX41gY3L"
+  ],
+  "idiomas": [
+    "es",
+    "en"
+  ],
+  "paises": [
+    "ES",
+    "US"
+  ],
+  "publico": "Personas mayores de 18 años que buscan hacer planes, quedar con gente de su ciudad, hacer deporte, salir de fiesta o conocer amigos y pareja.",
+  "llamada_a_la_accion": "Hazte Premium",
+  "objetivo_mensual_eur": null,
+  "stripe": {
+    "productos": [],
+    "palabras": [
+      "quedarpara.com"
+    ]
+  },
+  "autonomia": {
+    "mejora_diaria": true,
+    "arreglos_automaticos": true,
+    "cambios_grandes": "pedir_permiso",
+    "publicar_redes": "pedir_permiso"
+  },
+  "motores_propios": [
+    "gestion.yml",
+    "mantenimiento.yml",
+    "mejora.yml",
+    "premium.yml",
+    "pruebas.yml",
+    "relaciones.yml",
+    "soporte.yml",
+    "telegram.yml"
+  ],
+  "creada": "2026-12-04",
+  "revisada_por_dueno": false
+}
