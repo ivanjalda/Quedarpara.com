@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "Quedarpara.com",
-  "url": "https://ivanjalda.github.io/Quedarpara.com/",
+  "url": "https://realtribu.com/",
   "nombre": "RealTribu",
   "marca": {
     "nombre": "RealTribu",
@@ -15,7 +15,7 @@
     ]
   },
   "tipo": "suscripcion",
-  "descripcion": "Plataforma para encontrar gente real en más de 50 países para hacer planes, deporte, fiesta, grupos de apoyo o citas.",
+  "descripcion": "Plataforma para encontrar gente real en 51 países para hacer planes, deporte, fiesta, grupos de apoyo, conocer gente de otros países o citas (+18).",
   "productos": [
     {
       "nombre": "RealTribu Premium",
@@ -34,7 +34,13 @@
   ],
   "paises": [
     "ES",
-    "US"
+    "US",
+    "MX",
+    "AR",
+    "CO",
+    "CL",
+    "PE",
+    "INT"
   ],
   "publico": "Personas mayores de 18 años que buscan hacer planes, quedar con gente de su ciudad, hacer deporte, salir de fiesta o conocer amigos y pareja.",
   "llamada_a_la_accion": "Hazte Premium",
@@ -62,5 +68,11 @@
     "telegram.yml"
   ],
   "creada": "2026-12-04",
-  "revisada_por_dueno": false
+  "revisada_por_dueno": false,
+  "dominio": "realtribu.com",
+  "correos": {
+    "contacto": "hola@realtribu.com",
+    "redes": "social@realtribu.com"
+  },
+  "telegram_bot": "RealTribuBot"
 }
