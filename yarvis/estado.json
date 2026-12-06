@@ -1,0 +1,129 @@
+{
+ "negocio": "RealTribu",
+ "repo": "Quedarpara.com",
+ "director": "comun",
+ "director_version": 1,
+ "actualizado": "2026-12-06T20:16:22+00:00",
+ "dominio": "realtribu.com",
+ "web": {
+  "responde": true,
+  "codigo": 200,
+  "boton_cobro_en_portada": true,
+  "redes_enlazadas": {
+   "instagram": false,
+   "facebook": false,
+   "tiktok": false,
+   "youtube": false,
+   "pinterest": false,
+   "threads": false
+  },
+  "url": "https://realtribu.com/"
+ },
+ "canales": {
+  "stripe": true,
+  "meta": false,
+  "threads": false,
+  "tiktok": false,
+  "youtube": false,
+  "pinterest": false,
+  "bing": false,
+  "amazon": false,
+  "google_merchant": false,
+  "correo": false,
+  "telegram": true
+ },
+ "automatizaciones": {
+  "director-yarvis.yml": [
+   "11 */3 * * *"
+  ],
+  "gestion.yml": [
+   "47 6 * * *"
+  ],
+  "mantenimiento.yml": [
+   "41 */3 * * *"
+  ],
+  "mejora.yml": [
+   "7 5 * * *"
+  ],
+  "premium.yml": [
+   "23 * * * *"
+  ],
+  "pruebas.yml": [
+   "37 4 * * *"
+  ],
+  "relaciones.yml": [
+   "13 17 * * *"
+  ],
+  "soporte.yml": [
+   "17 * * * *"
+  ],
+  "telegram.yml": [
+   "*/10 * * * *"
+  ]
+ },
+ "ejecuciones": {
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T18:16:17Z",
+   "fallos_recientes": 0
+  },
+  "telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T17:03:49Z",
+   "fallos_recientes": 0
+  },
+  "gestion.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T15:58:22Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T14:21:53Z",
+   "fallos_recientes": 0
+  },
+  "pruebas.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T13:54:33Z",
+   "fallos_recientes": 0
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T13:43:42Z",
+   "fallos_recientes": 0
+  },
+  "soporte.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T13:28:02Z",
+   "fallos_recientes": 0
+  },
+  "relaciones.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-05T23:13:26Z",
+   "fallos_recientes": 0
+  }
+ },
+ "problemas": [],
+ "pendientes": [
+  {
+   "codigo": "meta",
+   "texto": "Falta publicación automática en Instagram y Facebook"
+  },
+  {
+   "codigo": "tiktok",
+   "texto": "Falta publicación automática en TikTok"
+  },
+  {
+   "codigo": "youtube",
+   "texto": "Falta publicación automática en YouTube"
+  },
+  {
+   "codigo": "pinterest",
+   "texto": "Falta publicación automática en Pinterest"
+  },
+  {
+   "codigo": "bing",
+   "texto": "Falta publicación automática en Bing"
+  }
+ ]
+}
