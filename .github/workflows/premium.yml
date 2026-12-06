@@ -1,10 +1,10 @@
 name: Premium automatico
 
-# Cada hora mira en Stripe quien ha pagado QuedarPara Premium y le abre las secciones.
+# Cada 10 minutos mira en Stripe quien ha pagado RealTribu Premium y le abre las secciones.
 on:
   workflow_dispatch:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "*/10 * * * *"
 
 jobs:
   run:
