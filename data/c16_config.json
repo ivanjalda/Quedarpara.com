@@ -1,0 +1,32 @@
+{
+ "negocio": "RealTribu",
+ "url": "https://realtribu.com",
+ "almacen": "firestore",
+ "coleccion": "analitica_eventos",
+ "formatos": [
+  "imagen",
+  "video"
+ ],
+ "horas_utc": [
+  14,
+  17,
+  20
+ ],
+ "ganchos": [
+  {
+   "id": "pregunta",
+   "es": "¿Tienes plan y nadie con quién ir?",
+   "en": "Got a plan but nobody to go with?"
+  },
+  {
+   "id": "directo",
+   "es": "Encuentra gente de tu ciudad para tu plan.",
+   "en": "Find people in your city for your plan."
+  },
+  {
+   "id": "empieza",
+   "es": "Tu próximo plan empieza aquí.",
+   "en": "Your next plan starts here."
+  }
+ ]
+}
