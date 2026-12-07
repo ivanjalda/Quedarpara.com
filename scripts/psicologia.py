@@ -80,7 +80,17 @@ def main():
     if db is None:
         print("Falta FIREBASE_CUENTA")
         return
-    nota, historia = avanzar(db, "t", FRASES, "Frase de portada")
+    # el motor de competencia ordena la cola: primero el principio que mas usan hoy los competidores
+    biblioteca = FRASES
+    try:
+        d = db.collection("sistema").document("competencia").get()
+        orden = ((d.to_dict() or {}).get("orden_principios") or []) if d.exists else []
+        if orden:
+            resto = sorted(FRASES[1:], key=lambda v: orden.index(v["k"]) if v["k"] in orden else 99)
+            biblioteca = [FRASES[0]] + resto
+    except Exception as ex:
+        print("Aviso: sin orden de la competencia:", ex)
+    nota, historia = avanzar(db, "t", biblioteca, "Frase de portada")
     e, analisis, ideas = embudo(db)
     lecciones = [h["leccion"] for h in historia[:5]]
     db.collection("panel").document("psicologia").set({
