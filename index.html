@@ -1072,6 +1072,7 @@ function denunciar(uid){
 function pagar(){
   if (!usuario) { try { sessionStorage.setItem("qpPagar", "1"); } catch(e) {} cerrar("mPro"); modoRegistro(true); abrir("mAuth"); return; }
   if (!ENLACE_PAGO) { $("proMsg").textContent = T("t_pronto"); return; }
+  if (window.c16) c16.evento("clic_premium");
   location.href = ENLACE_PAGO + "?prefilled_email=" + encodeURIComponent(usuario.email || "") + "&client_reference_id=" + usuario.uid;
 }
 
@@ -1097,12 +1098,12 @@ function entrarCorreo(){
   var m = $("aMail").value.trim(), p = $("aPass").value;
   if (registro && !$("aAgeC").checked) { $("aErr").textContent = T("e_edad"); return; }
   var f = registro ? auth.createUserWithEmailAndPassword(m, p) : auth.signInWithEmailAndPassword(m, p);
-  f.then(function(){ cerrar("mAuth"); }).catch(function(e){ $("aErr").textContent = traducir(e); });
+  f.then(function(){ if (registro && window.c16) c16.evento("registro"); cerrar("mAuth"); }).catch(function(e){ $("aErr").textContent = traducir(e); });
 }
 function entrarGoogle(){
   if (!auth) { sinFirebase(); return; }
   if (registro && !$("aAgeC").checked) { $("aErr").textContent = T("e_edad"); return; }
-  auth.signInWithPopup(new firebase.auth.GoogleAuthProvider()).then(function(){ cerrar("mAuth"); }).catch(function(e){ $("aErr").textContent = traducir(e); });
+  auth.signInWithPopup(new firebase.auth.GoogleAuthProvider()).then(function(){ if (registro && window.c16) c16.evento("registro"); cerrar("mAuth"); }).catch(function(e){ $("aErr").textContent = traducir(e); });
 }
 function salir(){ if (auth) auth.signOut(); cerrar("mCuenta"); }
 
@@ -1665,5 +1666,6 @@ function arrancar(){
 arrancar();
 if (location.search.indexOf("premium=ok") >= 0) { setTimeout(function(){ aviso(T("t_gracias")); registrarEvento("pago"); }, 1500); }
 </script>
+<script src="analitica.js" defer></script>
 </body>
 </html>
