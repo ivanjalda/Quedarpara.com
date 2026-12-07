@@ -174,6 +174,11 @@ def generar(conteo):
     """Crea la publicacion de hoy y devuelve la lista de archivos para guardar en el repositorio."""
     dia = AHORA.timetuple().tm_yday
     pid = ROTA[dia % len(ROTA)]
+    try:  # motor de viralidad: elige el plan segun lo que mejor funciona (si aun no hay datos, sigue la rotacion de siempre)
+        import c16_viralidad as V
+        pid = V.elegir_plan(ROTA, dia, pid)
+    except Exception as ex:
+        print("Viralidad (plan) no aplicada:", ex)
     plan = PLANES[pid]
     total = conteo.get(pid, {}).get("total", 0)
     carpeta = "publicaciones/%s" % HOY
@@ -190,6 +195,14 @@ def generar(conteo):
     if os.path.exists(carpeta + "/es.mp4"):
         datos.update({"video_es": carpeta + "/es.mp4", "video_en": carpeta + "/en.mp4"})
     datos.update(textos(plan, total, base_url()))
+    try:  # gancho del dia segun el motor de viralidad + enlace con marca propia para medir clics
+        archivos += V.aplicar(datos, pid, dia, os.path.exists(carpeta + "/es.mp4"))
+        for l in ("es", "en"):
+            u = datos.get("enlace_" + l)
+            if u and datos.get(l):
+                datos[l] = datos[l].replace(u, u + "?utm_content=" + datos["id_viral"])
+    except Exception as ex:
+        print("Viralidad (gancho) no aplicada:", ex)
     with open(carpeta + "/textos.json", "w", encoding="utf-8") as f:
         json.dump(datos, f, ensure_ascii=False, indent=1)
     with open("publicaciones/ultima.json", "w", encoding="utf-8") as f:
