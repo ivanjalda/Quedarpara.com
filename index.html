@@ -1660,6 +1660,7 @@ function arrancar(){
   if (h === "chats") { var _esp = setInterval(function(){ if (usuario) { clearInterval(_esp); abrirCuenta("chats"); } }, 500); setTimeout(function(){ clearInterval(_esp); }, 15000); }
   if (h.indexOf("plan-") === 0 && PLAN[h.slice(5)]) { irA(PLAN[h.slice(5)].sec.id); elegirPlan(h.slice(5)); }
   else if (h && SECCIONES.some(function(s){ return s.id === h; })) irA(h); else { pintarTabs(); pintar(); }
+  if (h === "premium" && !esPremium()) { setTimeout(function(){ abrir("mPro"); }, 300); }
 }
 arrancar();
 if (location.search.indexOf("premium=ok") >= 0) { setTimeout(function(){ aviso(T("t_gracias")); registrarEvento("pago"); }, 1500); }

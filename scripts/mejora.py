@@ -34,7 +34,7 @@ TX = {
            "nuevo": "Este plan acaba de abrir. Apúntate el primero y te encontrará la gente de tu ciudad que quiere lo mismo.",
            "apoyo": "💚 Encuentros en grupo para hablar y acompañarse, siempre gratis. Si lo estás pasando muy mal, en EE. UU. llama o escribe al <b>988</b> (gratis, 24 horas; pulsa 2 para español) y en España llama al <b>024</b> (gratis, 24 horas). En una emergencia, <b>911</b> en EE. UU. o <b>112</b> en España.",
            "citas": "🔞 Solo mayores de 18 años. Respeto siempre: si alguien no quiere, es no. Puedes bloquear y denunciar cualquier perfil.",
-           "premium": "★ <b>Premium · 5 €/mes</b>: todas las secciones, planes ilimitados, tarjeta destacada y ver quién quiere quedar contigo. Cancelas cuando quieras.",
+           "hazte": "★ Hazte Premium", "premium": "★ <b>Premium · 5 €/mes</b>: todas las secciones, planes ilimitados, tarjeta destacada y ver quién quiere quedar contigo. Cancelas cuando quieras.",
            "titulo": "Quedar para %s | Gente para %s en tu ciudad · RealTribu",
            "desc": "Encuentra gente para %s en tu ciudad. %s Crea tu perfil gratis en RealTribu.",
            "descN": "%d personas apuntadas.", "desc0": "Gente real, planes reales. Gratis.", "h1": "Quedar para <span>%s</span>",
@@ -51,7 +51,7 @@ TX = {
            "nuevo": "This plan has just opened. Be the first to join and people in your city who want the same will find you.",
            "apoyo": "💚 Group meetings to talk and support each other, always free. If you are struggling, in the US call or text <b>988</b> (free, 24/7); in Spain call <b>024</b> (free, 24 h). In an emergency, call <b>911</b> in the US or <b>112</b> in Spain.",
            "citas": "🔞 Adults only (18+). Respect always: if someone says no, it means no. You can block and report any profile.",
-           "premium": "★ <b>Premium · €5/month</b>: every section, unlimited plans, featured card and see who wants to meet you. Cancel anytime.",
+           "hazte": "★ Go Premium", "premium": "★ <b>Premium · €5/month</b>: every section, unlimited plans, featured card and see who wants to meet you. Cancel anytime.",
            "titulo": "Meet people for %s | Find people for %s in your city · RealTribu",
            "desc": "Find people for %s in your city. %s Create your free profile on RealTribu.",
            "descN": "%d people joined.", "desc0": "Real people, real plans. Free.", "h1": "Meet people for <span>%s</span>",
@@ -227,7 +227,8 @@ def pagina_plan(p, datos, lang):
     if p["sec"] == "citas":
         cuerpo.append('<div class="pro">%s</div>' % t["citas"])
     if not p["gratis"]:
-        cuerpo.append('<div class="pro">%s</div>' % t["premium"])
+        pro_url = raiz + "index.html" + ("" if lang == "es" else "?lang=en") + "#premium"
+        cuerpo.append('<div class="pro">%s<p style="margin-top:12px"><a class="btn" href="%s">%s</a></p></div>' % (t["premium"], pro_url, t["hazte"]))
     if ciudades:
         cuerpo.append('<h2>%s %s</h2><div class="grid">' % (t["ciudh"], e(nl)))
         for c, n in ciudades:
