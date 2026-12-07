@@ -523,6 +523,8 @@ footer a:hover{color:var(--txt)}
   <p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, EE. UU. · hola@realtribu.com</p>
   <h3>Qué datos guardamos</h3>
   <p>Tu correo, tu perfil (foto, nick, ciudad, edad, texto) y los planes a los que te apuntas. Los usamos solo para que la web funcione y para que otras personas registradas vean tu tarjeta. No vendemos tus datos. Puedes borrar tu cuenta cuando quieras desde Mi cuenta o escribiéndonos.</p>
+  <h3>Medición anónima</h3>
+  <p>Si aceptas en el aviso de cookies, contamos de forma anónima páginas vistas y clics (sin nombre, correo ni IP) para mejorar la web. Si lo rechazas, no se mide nada de eso. Puedes cambiarlo cuando quieras con el botón «Cookies» de abajo a la izquierda.</p>
   <h3>Normas de la comunidad</h3>
   <p>Solo mayores de 18 años. Fotos reales y sin desnudos explícitos (tampoco en el álbum privado), y nunca fotos de otras personas sin su permiso. Respeto siempre. Prohibido el acoso, el spam y cualquier cobro entre usuarios. Los perfiles denunciados se revisan y pueden eliminarse.</p>
   <h3>Grupos de apoyo</h3>
@@ -650,7 +652,7 @@ var I18N = {
   activar:"Activate Premium · €5/month", m18t:"🔞 Adults only (18+)",
   m18p:"The Dating and Special section is for adults only. Respect always: if someone says no, it means no. You can block and report any profile.",
   m18si:"I am 18 or older", volver:"Back",
-  legal:"<h2>Legal notice, privacy and rules</h2><h3>Owner</h3><p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · hola@realtribu.com</p><h3>What data we keep</h3><p>Your email, your profile (photo, nickname, city, age, text) and the plans you join. We use them only to run the site and so that other registered people can see your card. We never sell your data. You can delete your account anytime from My account or by writing to us.</p><h3>Community rules</h3><p>Adults only (18+). Real photos, no explicit nudity (also in the private album), and never photos of other people without their consent. Respect always. Harassment, spam and any payment between users are forbidden. Reported profiles are reviewed and may be removed.</p><h3>Support groups</h3><p>These are meetings between people, not professional therapy. If you need urgent help: in the US call or text 988, or call 911 in an emergency; in Spain call 024 or 112; elsewhere, your local emergency number.</p><h3>Payments</h3><p>Premium costs €5 a month, is charged securely with Stripe and can be cancelled at any time.</p>",
+  legal:"<h2>Legal notice, privacy and rules</h2><h3>Owner</h3><p>Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · hola@realtribu.com</p><h3>What data we keep</h3><p>Your email, your profile (photo, nickname, city, age, text) and the plans you join. We use them only to run the site and so that other registered people can see your card. We never sell your data. You can delete your account anytime from My account or by writing to us.</p><h3>Anonymous measurement</h3><p>If you accept the cookie notice, we count page views and clicks anonymously (no name, email or IP) to improve the site. If you reject it, none of that is measured. You can change it anytime with the «Cookies» button at the bottom left.</p><h3>Community rules</h3><p>Adults only (18+). Real photos, no explicit nudity (also in the private album), and never photos of other people without their consent. Respect always. Harassment, spam and any payment between users are forbidden. Reported profiles are reviewed and may be removed.</p><h3>Support groups</h3><p>These are meetings between people, not professional therapy. If you need urgent help: in the US call or text 988, or call 911 in an emergency; in Spain call 024 or 112; elsewhere, your local emergency number.</p><h3>Payments</h3><p>Premium costs €5 a month, is charged securely with Stripe and can be cancelled at any time.</p>",
   todo:"All", todos:"All", ejemplo:"EXAMPLE", quedar:"Meet", bloquear:"Block or report", seccionpro:"Premium section", desbloq5:"Unlock · €5/month",
   vacio:"<b>Nobody with this plan here yet</b>Be the first to join and people will find you.<br><br><button class=\"btn btn-main\" onclick=\"empezar()\">Join this plan</button>",
   t_ejemplo:"This is an example card. Create your profile and you will appear here!", t_hecho:"Done! We have let them know you want to meet.",
@@ -1561,6 +1563,7 @@ function preguntar(texto){
 var TG_BOT = "", AB = {t: null, d: null}, abVar = "";
 function registrarEvento(t){
   if (!db) return;
+  try { if (localStorage.getItem("c16_cookies") === "no") return; } catch(e) {}
   try { var k = "qpEv_" + t; if (t !== "registro" && t !== "pago") { if (sessionStorage.getItem(k)) return; sessionStorage.setItem(k, "1"); } } catch(e) {}
   db.collection("eventos").add({t: t, v: abVar.slice(0, 60), d: hoyISO(0), p: PAIS, l: LANG}).catch(function(){});
 }
@@ -1664,8 +1667,9 @@ function arrancar(){
   if (h === "premium" && !esPremium()) { setTimeout(function(){ abrir("mPro"); }, 300); }
 }
 arrancar();
-if (location.search.indexOf("premium=ok") >= 0) { setTimeout(function(){ aviso(T("t_gracias")); registrarEvento("pago"); }, 1500); }
+if (location.search.indexOf("premium=ok") >= 0) { setTimeout(function(){ aviso(T("t_gracias")); registrarEvento("pago"); if (window.c16) c16.evento("pago"); }, 1500); }
 </script>
+<script>window.C16_ANALITICA = {sink: "firestore", coleccion: "analitica_eventos"};</script>
 <script src="analitica.js" defer></script>
 </body>
 </html>
