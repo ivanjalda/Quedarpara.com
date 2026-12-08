@@ -326,6 +326,15 @@ def main():
 
     urls = [BASE, BASE + "index.html?lang=en"] + [BASE + rutas(None, l) for l in ("es", "en")] + \
            [BASE + rutas(k, l) for l in ("es", "en") for k in PLANES]
+    # paginas de ciudad (EE. UU. primero, tambien Espana) para busquedas como "make friends in Miami"
+    try:
+        import ciudades
+        rc = ciudades.generar(BASE)
+        archivos += rc
+        urls += [BASE + r.replace("index.html", "") for r in rc]
+        print("Páginas de ciudad: %d (español e inglés)" % len(rc))
+    except Exception as ex:
+        print("Aviso: páginas de ciudad no generadas:", ex)
     with open("sitemap.xml", "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for u in urls:
