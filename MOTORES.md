@@ -18,7 +18,7 @@ Cada motor es un trabajo automático de GitHub Actions con su forma de medirse (
 | 11 | Viralidad C16 | diario | panel/viralidad |
 | 12 | Predicción C16 | diario | panel/prediccion |
 
-## Programados y probados en seco (esperan el sí del dueño) — 9
+## Programados y probados en seco (esperan el sí del dueño) — 11
 | # | Motor | PR | Cómo se mide |
 |---|---|---|---|
 | 13 | Páginas de ciudad (54 ES/EN) | #2 | páginas generadas |
@@ -30,6 +30,10 @@ Cada motor es un trabajo automático de GitHub Actions con su forma de medirse (
 | 19 | SEO técnico | #9 | panel/seo (nota 0-100) |
 | 20 | Recuperación de pagos sin terminar | #10 | panel/recuperacion (pagaron tras el recordatorio) |
 | 21 | Bajas y sus motivos | #10 | panel/bajas (bajas, días, motivos) |
+| 22 | Velocidad de todas las páginas | #11 | panel/velocidad (nota 0-100) |
+| 23 | Accesibilidad | #11 | panel/accesibilidad (nota 0-100) |
 
-## Siguientes hasta 70, por impacto en ventas
-El embudo (visita→alta→Premium) ya lo mide el motor 10 de psicología: no se duplica. · 23 avisos de quedadas cercanas · 24 coincidencias diarias por Telegram · 25 reseñas tras quedar · 26 referidos · 27 Bing/IndexNow · 28 enlaces rotos · 29 velocidad de página · 30 accesibilidad · 31 contenido de blog por ciudad · 32 eventos de temporada · 33 traducción revisada ES/EN · 34 seguridad (denuncias) · 35 verificación de foto · 36 perfiles inactivos · 37 reactivación a 30 días · 38 prueba de pago en seco · 39 copia de seguridad de Firestore · 40 límites gratis de Firebase · 41-70 se detallan según los datos de los motores 20-40.
+## Siguientes hasta 70, por impacto en ventas (sin repetir lo que ya hacen otros)
+Ya cubierto y NO se duplica: embudo (psicología), gente nueva y recordatorios de quedadas y reactivación semanal (relaciones), denuncias y limpieza (soporte), web caída (mantenimiento), Bing/IndexNow (mejora), enlaces rotos (revisión de calidad), contraste (diseño).
+
+24 referidos (invita a un amigo, medido por enlace) · 25 valoraciones tras quedar · 26 eventos de temporada por ciudad · 27 artículos por ciudad y plan · 28 traducción ES/EN revisada · 29 verificación de foto · 30 copia de seguridad privada de Firestore · 31 consumo del plan gratis de Firebase · 32 horario de publicación que más funciona · 33 respuestas del asistente que fallan · 34-70 se definen con los datos de los motores 20-33.
