@@ -35,7 +35,7 @@ PLANES_CIUDAD = ["conocer", "desconocidos", "correr", "gimnasio", "padel", "send
 
 TX = {
     "es": {
-        "titulo": "Conocer gente en %s: hacer amigos, planes y citas | RealTribu",
+        "titulo": "Conocer gente en %s: amigos, planes y citas | RealTribu",
         "desc": "Haz amigos y conoce gente nueva en %s: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
         "h1": "Conocer gente en <span>%s</span>",
         "lead": "¿Acabas de llegar a %s o quieres ampliar tu círculo? En RealTribu eliges un plan —correr, cenar, salir, practicar idiomas o conocer a alguien— y encuentras gente real de la ciudad que quiere exactamente lo mismo.",
@@ -53,7 +53,7 @@ TX = {
         "us": "Estados Unidos", "es": "España", "pref": "ciudades/", "copy": "Community16 LLC",
     },
     "en": {
-        "titulo": "Meet new people in %s: make friends, find activity partners & dates | RealTribu",
+        "titulo": "Meet people in %s: friends, plans & dates | RealTribu",
         "desc": "Make friends and meet new people in %s: sports, dinners, nightlife, language exchange or dates. Pick your plan and meet today. Free.",
         "h1": "Make friends in <span>%s</span>",
         "lead": "New in %s or want to grow your circle? On RealTribu you pick a plan —running, dinner, a night out, language exchange or meeting someone— and find real people in the city who want exactly the same.",
