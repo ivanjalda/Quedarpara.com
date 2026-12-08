@@ -145,7 +145,10 @@ def pagina_ciudad(c, region, pais, costa, lang, base):
               {"@type": "ListItem", "position": 1, "name": "RealTribu", "item": base},
               {"@type": "ListItem", "position": 2, "name": t["todas"], "item": base + ruta(None, lang)},
               {"@type": "ListItem", "position": 3, "name": c, "item": base + ruta(c, lang)}]}]
-    return plantilla(lang, base, t["titulo"] % c, t["desc"] % c, c, cuerpo, ld)
+    titulo = t["titulo"] % c
+    if len(titulo) > 65:  # que Google no lo corte
+        titulo = titulo.split(":")[0] + " | RealTribu"
+    return plantilla(lang, base, titulo, t["desc"] % c, c, cuerpo, ld)
 
 
 def pagina_indice(lang, base):
