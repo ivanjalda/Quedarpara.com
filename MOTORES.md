@@ -18,7 +18,7 @@ Cada motor es un trabajo automático de GitHub Actions con su forma de medirse (
 | 11 | Viralidad C16 | diario | panel/viralidad |
 | 12 | Predicción C16 | diario | panel/prediccion |
 
-## Programados y probados en seco (esperan el sí del dueño) — 11
+## Programados y probados en seco (esperan el sí del dueño) — 12
 | # | Motor | PR | Cómo se mide |
 |---|---|---|---|
 | 13 | Páginas de ciudad (54 ES/EN) | #2 | páginas generadas |
@@ -32,8 +32,9 @@ Cada motor es un trabajo automático de GitHub Actions con su forma de medirse (
 | 21 | Bajas y sus motivos | #10 | panel/bajas (bajas, días, motivos) |
 | 22 | Velocidad de todas las páginas | #11 | panel/velocidad (nota 0-100) |
 | 23 | Accesibilidad | #11 | panel/accesibilidad (nota 0-100) |
+| 24 | Consumo del plan gratis de Firebase | #13 | panel/cuota (% de espacio y escrituras) |
 
 ## Siguientes hasta 70, por impacto en ventas (sin repetir lo que ya hacen otros)
 Ya cubierto y NO se duplica: embudo (psicología), gente nueva y recordatorios de quedadas y reactivación semanal (relaciones), denuncias y limpieza (soporte), web caída (mantenimiento), Bing/IndexNow (mejora), enlaces rotos (revisión de calidad), contraste (diseño).
 
-24 referidos (invita a un amigo, medido por enlace) · 25 valoraciones tras quedar · 26 eventos de temporada por ciudad · 27 artículos por ciudad y plan · 28 traducción ES/EN revisada · 29 verificación de foto · 30 copia de seguridad privada de Firestore · 31 consumo del plan gratis de Firebase · 32 horario de publicación que más funciona · 33 respuestas del asistente que fallan · 34-70 se definen con los datos de los motores 20-33.
+24 referidos (invita a un amigo, medido por enlace) · 25 valoraciones tras quedar · 26 eventos de temporada por ciudad · 27 artículos por ciudad y plan · 28 traducción ES/EN revisada · 29 verificación de foto · 30 copia de seguridad privada de Firestore · 32 horario de publicación que más funciona · 33 respuestas del asistente que fallan · 34-70 se definen con los datos de los motores 20-33.
