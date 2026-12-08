@@ -35,7 +35,7 @@ TX = {
            "apoyo": "💚 Encuentros en grupo para hablar y acompañarse, siempre gratis. Si lo estás pasando muy mal, en EE. UU. llama o escribe al <b>988</b> (gratis, 24 horas; pulsa 2 para español) y en España llama al <b>024</b> (gratis, 24 horas). En una emergencia, <b>911</b> en EE. UU. o <b>112</b> en España.",
            "citas": "🔞 Solo mayores de 18 años. Respeto siempre: si alguien no quiere, es no. Puedes bloquear y denunciar cualquier perfil.",
            "hazte": "★ Hazte Premium", "premium": "★ <b>Premium · 5 €/mes</b>: todas las secciones, planes ilimitados, tarjeta destacada y ver quién quiere quedar contigo. Cancelas cuando quieras.",
-           "titulo": "Quedar para %s | Gente para %s en tu ciudad · RealTribu",
+           "titulo": "%s: gente para quedar en tu ciudad | RealTribu",
            "desc": "Encuentra gente para %s en tu ciudad. %s Crea tu perfil gratis en RealTribu.",
            "descN": "%d personas apuntadas.", "desc0": "Gente real, planes reales. Gratis.", "h1": "Quedar para <span>%s</span>",
            "ih1": "Todos los planes para <span>quedar</span>", "ilead": "%d planes en 14 secciones y más de 50 países. Elige el tuyo y encuentra gente de tu ciudad.",
@@ -52,7 +52,7 @@ TX = {
            "apoyo": "💚 Group meetings to talk and support each other, always free. If you are struggling, in the US call or text <b>988</b> (free, 24/7); in Spain call <b>024</b> (free, 24 h). In an emergency, call <b>911</b> in the US or <b>112</b> in Spain.",
            "citas": "🔞 Adults only (18+). Respect always: if someone says no, it means no. You can block and report any profile.",
            "hazte": "★ Go Premium", "premium": "★ <b>Premium · €5/month</b>: every section, unlimited plans, featured card and see who wants to meet you. Cancel anytime.",
-           "titulo": "Meet people for %s | Find people for %s in your city · RealTribu",
+           "titulo": "%s: meet people in your city | RealTribu",
            "desc": "Find people for %s in your city. %s Create your free profile on RealTribu.",
            "descN": "%d people joined.", "desc0": "Real people, real plans. Free.", "h1": "Meet people for <span>%s</span>",
            "ih1": "Every plan to <span>meet people</span>", "ilead": "%d plans in 14 sections and 50+ countries. Pick yours and find people in your city.",
@@ -238,7 +238,9 @@ def pagina_plan(p, datos, lang):
     for q in hermanos:
         cuerpo.append('<a class="card" href="%s.html">%s %s</a>' % (q["id"], q["ic"], e(q["nom"] if lang == "es" else q["en"])))
     cuerpo.append("</div>")
-    titulo = t["titulo"] % (nl, nl)
+    titulo = t["titulo"] % nl
+    if len(titulo) > 65:  # Google corta los titulos largos: se deja el nombre del plan y la marca
+        titulo = "%s | RealTribu" % nl
     desc = t["desc"] % (nl, (t["descN"] % total) if total else t["desc0"])
     return pagina(lang, titulo, desc, p["id"], "".join(cuerpo))
 
