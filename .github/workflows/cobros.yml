@@ -1,0 +1,34 @@
+name: Motores de recuperacion de pagos y bajas
+
+# Solo lectura en Stripe. Cada hora: recordatorio unico a quien dejo el pago a medias. Una vez al dia: bajas y motivos.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "27 * * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cobros-realtribu
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      STRIPE_KEY: ${{ secrets.STRIPE_KEY }}
+      FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Recuperacion de pagos sin terminar
+        run: PYTHONPATH=scripts python3 -u scripts/recuperacion.py
+      - name: Bajas y motivos (una vez al dia)
+        run: |
+          if [ "$(date -u +%H)" = "06" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            PYTHONPATH=scripts python3 -u scripts/bajas.py
+          fi
