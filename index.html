@@ -397,12 +397,7 @@ footer a:hover{color:var(--txt)}
 </div></div>
 
 <!-- Atención al cliente automática -->
-<button class="ayudaBtn" onclick="abrirAyuda()" id="ayudaBtn">💬 <span data-i18n="ayuda">Ayuda</span></button>
-<div class="ayudaBox" id="ayudaBox">
-  <div class="cab"><span data-i18n="ayudatit">Atención al cliente · 24 h</span><button onclick="$('ayudaBox').classList.remove('on')" style="background:none;color:#fff;font-size:18px">✕</button></div>
-  <div class="cuerpo" id="ayudaCuerpo"></div>
-  <div class="escribir"><input id="ayudaTxt" maxlength="300" data-i18n-ph="ph_ayuda" placeholder="Escribe tu pregunta…" onkeydown="if(event.key==='Enter')preguntar()"><button class="btn btn-main" onclick="preguntar()">➤</button></div>
-</div>
+<!-- Asistente virtual Tribu (asistente.js) -->
 
 <!-- Nueva quedada -->
 <div class="modal" id="mQuedada"><div class="box">
@@ -780,6 +775,7 @@ function cambiarIdioma(){
   LANG = LANG === "en" ? "es" : "en";
   try { localStorage.setItem("qpLang", LANG); } catch(e) {}
   aplicarIdioma(); modoRegistro(registro); pintarTabs(); pintar();
+  if (window.TribuAsistente) TribuAsistente.idioma(LANG);
 }
 
 /* ===== ESTADO ===== */
@@ -1539,6 +1535,7 @@ var FAQ = [
  {k:["contact","hablar con alguien","humano","persona","email","correo","human"], es:"Escríbenos a <b>hola@realtribu.com</b> y te respondemos lo antes posible.", en:"Email us at <b>hola@realtribu.com</b> and we will reply as soon as possible."}
 ];
 function abrirAyuda(){
+  if (window.TribuAsistente) { TribuAsistente.abrir(); return; }
   var b = $("ayudaBox"); b.classList.toggle("on");
   if (!$("ayudaCuerpo").innerHTML) {
     var chips = LANG === "en" ? ["How much is Premium?", "How do I create a meetup?", "Private chats", "Photos and album", "Couples and threesomes", "Safety"] :
@@ -1671,5 +1668,6 @@ if (location.search.indexOf("premium=ok") >= 0) { setTimeout(function(){ aviso(T
 </script>
 <script>window.C16_ANALITICA = {sink: "firestore", coleccion: "analitica_eventos"};</script>
 <script src="analitica.js" defer></script>
+<script src="asistente.js" defer></script>
 </body>
 </html>
