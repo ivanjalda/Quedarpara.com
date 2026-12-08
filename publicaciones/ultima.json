@@ -1,18 +1,23 @@
 {
- "fecha": "2026-12-07",
- "plan": "ajedrez",
- "plan_nombre": "Ajedrez",
+ "fecha": "2026-12-08",
+ "plan": "anime",
+ "plan_nombre": "Anime y manga",
  "apuntados": 0,
- "imagen_es": "publicaciones/2026-12-07/es.png",
- "imagen_en": "publicaciones/2026-12-07/en.png",
- "video_es": "publicaciones/2026-12-07/es.mp4",
- "video_en": "publicaciones/2026-12-07/en.mp4",
- "es": "Plan de hoy: Ajedrez 🙌 ¿No tienes con quién?\n\nEn RealTribu eliges tu plan y encuentras gente de tu ciudad que quiere exactamente lo mismo. Gente real, planes reales. Crear tu perfil es gratis.\n\n👉 https://realtribu.com/planes/ajedrez.html\n\n#RealTribu #quedadas #conocergente #planes #amigos #planesconamigos #ocio #ajedrez",
- "en": "Today's plan: Chess 🙌 Nobody to go with?\n\nOn RealTribu you pick your plan and find people in your city who want exactly the same. Real people, real plans. Creating your profile is free.\n\n👉 https://realtribu.com/planes/en/ajedrez.html\n\n#RealTribu #meetpeople #makefriends #plans #socialclub #thingstodo #ajedrez",
+ "imagen_es": "publicaciones/2026-12-08/es.png",
+ "imagen_en": "publicaciones/2026-12-08/en.png",
+ "video_es": "publicaciones/2026-12-08/es.mp4",
+ "video_en": "publicaciones/2026-12-08/en.mp4",
+ "es": "¿Tienes plan y nadie con quién ir?\n\nPlan de hoy: Anime y manga 🙌 ¿No tienes con quién?\n\nEn RealTribu eliges tu plan y encuentras gente de tu ciudad que quiere exactamente lo mismo. Gente real, planes reales. Crear tu perfil es gratis.\n\n👉 https://realtribu.com/planes/anime.html?utm_content=2026-12-08-anime\n\n#RealTribu #quedadas #conocergente #planes #amigos #planesconamigos #ocio #anime",
+ "en": "Got a plan but nobody to go with?\n\nToday's plan: Anime and manga 🙌 Nobody to go with?\n\nOn RealTribu you pick your plan and find people in your city who want exactly the same. Real people, real plans. Creating your profile is free.\n\n👉 https://realtribu.com/planes/en/anime.html?utm_content=2026-12-08-anime\n\n#RealTribu #meetpeople #makefriends #plans #socialclub #thingstodo #anime",
  "pinterest": {
-  "es": "Quedar para ajedrez: encuentra gente en tu ciudad",
-  "en": "Meet people for chess in your city"
+  "es": "Quedar para anime y manga: encuentra gente en tu ciudad",
+  "en": "Meet people for anime and manga in your city"
  },
- "enlace_es": "https://realtribu.com/planes/ajedrez.html",
- "enlace_en": "https://realtribu.com/planes/en/ajedrez.html"
+ "enlace_es": "https://realtribu.com/planes/anime.html",
+ "enlace_en": "https://realtribu.com/planes/en/anime.html",
+ "gancho": "pregunta",
+ "pregunta": "si",
+ "formato": "video",
+ "hora_utc": "14",
+ "id_viral": "2026-12-08-anime"
 }
