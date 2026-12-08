@@ -61,10 +61,13 @@ def nick(db, uid, cache={}):
 
 
 def atender_bot(db, estado, duenio):
-    upd = tg.api("getUpdates", {"offset": estado.get("offset", 0), "timeout": 0, "allowed_updates": ["message"]}) or []
+    upd = tg.api("getUpdates", {"offset": estado.get("offset", 0), "timeout": 0, "allowed_updates": ["message", "callback_query"]}) or []
     n = 0
     for u in upd:
         estado["offset"] = u["update_id"] + 1
+        if u.get("callback_query"):
+            boton_veto(db, u["callback_query"], duenio)
+            continue
         m = u.get("message") or {}
         texto = (m.get("text") or "").strip()
         chat = (m.get("chat") or {}).get("id")
@@ -101,6 +104,28 @@ def atender_bot(db, estado, duenio):
         else:
             tg.enviar(chat, t["otro"], t["boton"])
     return n
+
+
+def boton_veto(db, cb, duenio):
+    """Botón «🚫 No publicar» de la publicación del día (motor de redes con veto). Solo vale si lo pulsa el dueño."""
+    datos = cb.get("data") or ""
+    chat = ((cb.get("message") or {}).get("chat") or {}).get("id")
+    if not datos.startswith("nop:") or not duenio or chat != duenio:
+        tg.api("answerCallbackQuery", {"callback_query_id": cb.get("id"), "text": "Solo el dueño puede usar este botón."})
+        return
+    fecha = datos[4:14]
+    ref = db.collection("sistema").document("redes")
+    est = (ref.get().to_dict() or {}) if ref.get().exists else {}
+    dia = est.get(fecha) or {}
+    if dia.get("publicado"):
+        txt = "Ya estaba publicada; no se puede parar."
+    else:
+        dia["vetado"] = AHORA_MS / 1000
+        est[fecha] = dia
+        ref.set(est)
+        txt = "🚫 Hecho: la publicación de %s no saldrá." % fecha
+    tg.api("answerCallbackQuery", {"callback_query_id": cb.get("id"), "text": txt})
+    tg.enviar(chat, txt)
 
 
 def palabras(texto):
