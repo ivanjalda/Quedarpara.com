@@ -152,6 +152,11 @@ header{position:sticky;top:0;z-index:40;background:rgba(11,11,18,.82);backdrop-f
 .badge-modo{display:inline-flex;align-items:center;gap:4px;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;margin-bottom:6px}
 .qcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:8px;position:relative;overflow:hidden}
 .qcard .qic{font-size:40px}
+.escaparate{max-width:1100px;margin:0 auto 10px;padding:0 16px}.escaparate h2{font-size:20px;margin:6px 0 10px}
+.esc-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.esc-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;cursor:pointer;text-align:left;color:inherit;font:inherit;display:flex;flex-direction:column;gap:4px}
+.esc-card:hover{border-color:var(--acc,#7c5cff)}.esc-card b{font-size:16px}.esc-card small{color:var(--mut)}
+.esc-vacio{background:var(--card);border:1px dashed var(--line);border-radius:18px;padding:18px;text-align:center}
 .qcard .badge-ej{position:static;align-self:flex-start}
 .qcard h3{font-size:19px}
 .qcard .qd{color:#d6d6e6;font-size:14px}
@@ -288,6 +293,7 @@ footer a:hover{color:var(--txt)}
     </div>
   </section>
 
+  <section class="escaparate" id="escaparate"></section>
   <div class="destacados" id="destacados"></div>
   <div class="modos" id="modos"></div>
   <div class="filtros" id="filtros"></div>
@@ -857,7 +863,42 @@ function tarjeta(p, ejemplo, i){
     '<div class="lockov"><div style="font-size:34px">🔒</div><b>' + T("seccionpro") + '</b><button class="btn btn-gold" onclick="abrir(\'mPro\')">' + T("desbloq5") + '</button></div>' +
     "</article>";
 }
+/* Escaparate: quedadas REALES de los proximos 30 dias (quedadas.json lo publica el motor escaparate; sin datos de personas) */
+var ESC = null;
+function cargarEscaparate(){
+  fetch("quedadas.json", {cache: "no-store"}).then(function(r){ return r.ok ? r.json() : {quedadas: []}; })
+    .then(function(j){ ESC = j.quedadas || []; pintarEscaparate(); })
+    .catch(function(){ ESC = []; pintarEscaparate(); });
+}
+function pintarEscaparate(){
+  var box = $("escaparate"); if (!box || ESC === null) return;
+  if (vista === "quedadas") { box.innerHTML = ""; return; }
+  var en = LANG === "en";
+  var ciudad = (($("qCity") && $("qCity").value) || (miPerfil && miPerfil.ciudad) || "").trim();
+  var cn = ciudad.toLowerCase();
+  var lista = ESC.filter(function(q){ return PLAN[q.plan] && delPais(q); });
+  var enCiudad = cn ? lista.filter(function(q){ return (q.ciudad || "").toLowerCase().indexOf(cn) >= 0; }) : lista;
+  var ver = function(){ if (usuario) elegirVista("quedadas"); else { modoRegistro(true); abrir("mAuth"); } };
+  window._escVer = ver;
+  if (!enCiudad.length) {
+    box.innerHTML = '<div class="esc-vacio"><b>' + esc(en ? (ciudad ? "Be the first in " + ciudad : "Be the first in your city") :
+      (ciudad ? "Sé el primero en " + ciudad : "Sé el primero en tu ciudad")) + '</b><p style="color:var(--mut);margin:6px 0 12px">' +
+      (en ? "No meetups here yet. Create one in 1 minute and people with the same plan will join." :
+            "Aún no hay quedadas aquí. Crea una en 1 minuto y se apuntará gente con el mismo plan.") +
+      '</p><button class="btn btn-main" onclick="nuevaQuedada()">' + (en ? "Create a meetup" : "Crear quedada") + '</button></div>';
+    return;
+  }
+  box.innerHTML = '<h2>' + esc(en ? "Upcoming meetups" + (ciudad ? " in " + ciudad : "") : "Próximas quedadas" + (ciudad ? " en " + ciudad : "")) + '</h2><div class="esc-lista">' +
+    enCiudad.slice(0, 6).map(function(q){
+      var libres = Math.max(0, (q.plazas || 0) - (q.ocupadas || 0));
+      return '<button class="esc-card" onclick="_escVer()"><span style="font-size:28px">' + PLAN[q.plan].ic + '</span><b>' + esc(nomPlan(q.plan)) + '</b>' +
+        '<small>📅 ' + esc(fechaBonita(q.fecha, q.hora)) + '</small><small>📍 ' + esc(q.ciudad) + '</small>' +
+        '<small>' + (en ? libres + " spots left of " + q.plazas : "Quedan " + libres + " de " + q.plazas + " plazas") + '</small></button>';
+    }).join("") + '</div>';
+}
+cargarEscaparate();
 function pintar(){
+  pintarEscaparate();
   if (vista === "quedadas") { pintarQuedadas(); return; }
   var q = ($("qTxt").value || "").toLowerCase().trim();
   var c = ($("qCity").value || "").toLowerCase().trim();
