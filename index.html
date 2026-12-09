@@ -234,6 +234,8 @@ footer a:hover{color:var(--txt)}
 .oferta span{background:var(--bg2);border:1px solid var(--line);padding:8px 14px;border-radius:999px}
 .ctas{display:flex;justify-content:center;gap:10px;margin-top:16px;flex-wrap:wrap}
 .invita{background:var(--bg2,rgba(255,255,255,.04));border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:10px 0}
+.valq{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:6px 0}
+.estrellas button{background:none;border:0;color:#f5b301;font-size:24px;cursor:pointer;padding:0 2px}.estrellas button:hover{transform:scale(1.15)}
 .intenciones{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:760px;margin:14px auto 4px}
 .int{border:1px solid var(--line);border-radius:20px;padding:16px 10px;color:#fff;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;transition:transform .15s}
 .int:hover{transform:translateY(-2px)}.int b{font-size:18px}.int small{opacity:.85;font-size:12px;line-height:1.3}
@@ -1270,6 +1272,31 @@ function compartirInvita(){
   try { navigator.clipboard.writeText(url).then(function(){ aviso(en ? "Link copied" : "Enlace copiado"); }); } catch(e) { aviso(url); }
 }
 
+/* ===== VALORAR QUEDADAS PASADAS (1-5 estrellas; el motor de valoraciones las resume y avisa al dueño de las malas) ===== */
+function yaValorada(id){ try { return (JSON.parse(localStorage.getItem("qpVal") || "[]")).indexOf(id) >= 0; } catch(e) { return false; } }
+function pintarValorar(pasadas){
+  window._pasadas = pasadas;
+  var box = $("valorar"); if (!box) return;
+  var en = LANG === "en";
+  var pend = pasadas.filter(function(q){ return PLAN[q.plan] && !yaValorada(q.id); });
+  if (!pend.length) { box.innerHTML = ""; return; }
+  box.innerHTML = '<h3 style="margin:4px 0 8px">' + (en ? "How did it go?" : "¿Qué tal fue?") + '</h3>' + pend.slice(0, 5).map(function(q){
+    return '<div class="valq" id="v_' + q.id + '"><span>' + PLAN[q.plan].ic + " <b>" + esc(nomPlan(q.plan)) + "</b> · " + esc(fechaBonita(q.fecha, q.hora)) + '</span><span class="estrellas">' +
+      [1,2,3,4,5].map(function(n){ return '<button aria-label="' + n + (en ? " stars" : " estrellas") + '" onclick="valorar(\'' + q.id + '\',' + n + ')">★</button>'; }).join("") + '</span></div>';
+  }).join("");
+}
+function valorar(id, n){
+  if (!db || !usuario) return;
+  var q = (window._pasadas || []).concat(quedadas).filter(function(x){ return x.id === id; })[0] || {};
+  var txt = n <= 2 ? (prompt(LANG === "en" ? "What went wrong? (optional, only the team reads it)" : "¿Qué falló? (opcional, solo lo lee el equipo)") || "") : "";
+  db.collection("valoraciones").add({autor: usuario.uid, quedada: id, plan: q.plan || "", ciudad: (q.ciudad || "").slice(0, 40), pais: q.pais || PAIS,
+    estrellas: n, texto: txt.slice(0, 300), fecha: Date.now()}).then(function(){
+    try { var l = JSON.parse(localStorage.getItem("qpVal") || "[]"); l.push(id); localStorage.setItem("qpVal", JSON.stringify(l.slice(-200))); } catch(e) {}
+    var e = $("v_" + id); if (e) e.remove();
+    aviso(LANG === "en" ? "Thanks! It helps make meetups better" : "¡Gracias! Así mejoramos las quedadas");
+  }).catch(function(){ aviso(T("e_guardar")); });
+}
+
 /* ===== MI CUENTA Y PANEL DEL DUEÑO ===== */
 function abrirCuenta(tab){
   $("cTit").textContent = esDueno() ? T("c_dueno") : T("c_mi");
@@ -1479,10 +1506,13 @@ function pintarCuenta(){
   } else if (cTab === "misq") {
     z.innerHTML = '<div class="grid" id="misQ"><p class="s">' + T("cargando") + "</p></div>";
     db.collection("quedadas").where("apuntados", "array-contains", usuario.uid).get().then(function(x){
-      var l = []; x.forEach(function(d){ var q = d.data(); q.id = d.id; if (q.fecha >= hoyISO(0)) l.push(q); });
+      var l = [], pasadas = [];
+      x.forEach(function(d){ var q = d.data(); q.id = d.id; if (q.fecha >= hoyISO(0)) l.push(q); else if (q.fecha >= hoyISO(-14)) pasadas.push(q); });
+      setTimeout(function(){ pintarValorar(pasadas); }, 0);
       quedadas = quedadas.concat(l.filter(function(q){ return !quedadas.some(function(y){ return y.id === q.id; }); }));
       l.sort(function(a, b){ return (a.fecha + a.hora).localeCompare(b.fecha + b.hora); });
       $("misQ").innerHTML = l.length ? l.map(tarjetaQuedada).join("") : '<div class="empty">' + T("misq_vacio") + "</div>";
+      if (pasadas.length) $("misQ").insertAdjacentHTML("beforebegin", '<div id="valorar"></div>');
     }).catch(function(){ $("misQ").innerHTML = '<div class="empty">' + T("misq_vacio") + "</div>"; });
   }
 }
