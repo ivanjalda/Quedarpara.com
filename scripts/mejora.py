@@ -15,6 +15,7 @@ Nada se inventa: si un plan aun no tiene gente, la pagina invita a ser el primer
 import html
 import json
 import os
+import re
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -39,7 +40,7 @@ TX = {
            "desc": "Encuentra gente para %s en tu ciudad. %s Crea tu perfil gratis en RealTribu.",
            "descN": "%d personas apuntadas.", "desc0": "Gente real, planes reales. Gratis.", "h1": "Quedar para <span>%s</span>",
            "ih1": "Todos los planes para <span>quedar</span>", "ilead": "%d planes en 14 secciones y más de 50 países. Elige el tuyo y encuentra gente de tu ciudad.",
-           "itit": "Todos los planes para quedar · RealTribu",
+           "itit": "Todos los planes para quedar · RealTribu", "ciudades": "Ciudades", "porciudad": "Quedar por ciudad",
            "idesc": "Quedar para correr, salir de fiesta, cenar, ir al cine, hablar o conocer gente: %d planes.",
            "apts": "%d apuntados", "primero": "Únete gratis", "vivo": "Gente real de tu ciudad ya queda para %s. Entra gratis, elige tu plan y encuentra a los tuyos.", "planes_n": "planes distintos", "paises_n": "países", "persona": "persona", "personas": "personas", "otro": "English",
            "qued": "quedadas próximas", "modos": "👥 En grupo o 🙋 uno a uno: tú eliges cómo quedar."},
@@ -56,7 +57,7 @@ TX = {
            "desc": "Find people for %s in your city. %s Create your free profile on RealTribu.",
            "descN": "%d people joined.", "desc0": "Real people, real plans. Free.", "h1": "Meet people for <span>%s</span>",
            "ih1": "Every plan to <span>meet people</span>", "ilead": "%d plans in 14 sections and 50+ countries. Pick yours and find people in your city.",
-           "itit": "Every plan to meet people · RealTribu",
+           "itit": "Every plan to meet people · RealTribu", "ciudades": "Cities", "porciudad": "Meet people by city",
            "idesc": "Meet people to go running, party, have dinner, go to the cinema, talk or date: %d plans.",
            "apts": "%d joined", "primero": "Join free", "vivo": "Real people in your city already meet for %s. Join free, pick your plan and find your people.", "planes_n": "different plans", "paises_n": "countries", "persona": "person", "personas": "people", "otro": "Español",
            "qued": "upcoming meetups", "modos": "👥 In a group or 🙋 one to one: you choose how to meet."},
@@ -237,12 +238,13 @@ def pagina(lang, titulo, descripcion, pid, cuerpo):
 <header><div class="wrap top"><a class="logo" href="%s"><img src="%sfavicon.svg" alt="">Real<b>Tribu</b></a>
 <div class="acc"><a class="btn g" href="%s" hreflang="%s">%s</a><a class="btn" href="%s">%s</a></div></div></header>
 <main class="wrap">%s</main>
-<footer><div class="wrap">© %d RealTribu · Community16 LLC · <a href="%s">%s</a> · %s %s</div></footer>
+<footer><div class="wrap">© %d RealTribu · Community16 LLC · <a href="%s">%s</a> · <a href="%s">%s</a> · %s %s</div></footer>
 </body></html>
 """ % (lang, e(titulo), e(descripcion), e(BASE + ruta), e(BASE + rutas(pid, "es")), e(BASE + rutas(pid, "en")),
        e(BASE + rutas(pid, "es")), datos_google(lang, titulo, descripcion, BASE + ruta), e(titulo), e(descripcion), e(BASE + ruta), BASE, raiz, ESTILO, app, raiz,
        hacia_otra, "en" if lang == "es" else "es", t["otro"], app, t["entrar"], cuerpo, AHORA.year,
-       "./" if pid is None else ("./" if True else ""), t["todos"], t["act"], AHORA.strftime("%d/%m/%Y"))
+       "./" if pid is None else ("./" if True else ""), t["todos"],
+       "/ciudades/" if lang == "es" else "/ciudades/en/", t["ciudades"], t["act"], AHORA.strftime("%d/%m/%Y"))
 
 
 def pagina_plan(p, datos, lang):
@@ -287,6 +289,25 @@ def pagina_plan(p, datos, lang):
 MOSTRAR_DESDE = 100  # por debajo de esta cifra no se ensena cuanta gente hay (no ayuda a vender)
 
 
+def ciudades_hub(lang):
+    """Ciudades con pagina propia (ciudades/<ciudad>.html y ciudades/en/...), para enlazarlas desde los indices.
+    Se leen de la carpeta, asi cualquier ciudad nueva entra sola. Sin paginas de Navidad ni indices."""
+    import glob
+    carpeta = "ciudades" if lang == "es" else "ciudades/en"
+    out = []
+    for ruta in sorted(glob.glob(carpeta + "/*.html")):
+        slug = os.path.basename(ruta)[:-5]
+        if slug == "index" or slug.startswith("navidad-"):
+            continue
+        try:
+            txt = open(ruta, encoding="utf-8", errors="ignore").read(6000)
+        except OSError:
+            continue
+        m = re.search(r"<title>(?:Conocer gente en|Meet people in)\s+([^:|<]+?)\s*(?::|\||<)", txt)
+        out.append((slug, html.unescape(m.group(1)) if m else slug.replace("-", " ").title()))
+    return sorted(out, key=lambda x: x[1])
+
+
 def pagina_indice(conteo, lang):
     t = TX[lang]
     cuerpo = ['<section class="hero"><h1>%s</h1>' % t["ih1"], '<p class="lead">%s</p></section>' % (t["ilead"] % len(PLANES))]
@@ -297,6 +318,13 @@ def pagina_indice(conteo, lang):
             n = conteo[pid]["total"]
             cuerpo.append('<a class="card" href="/%s%s.html">%s %s<small>%s</small></a>' % (
                 PREF[lang], pid, pic, e(pnom if lang == "es" else PLANES[pid]["en"]), (t["apts"] % n) if n >= MOSTRAR_DESDE else t["primero"]))
+        cuerpo.append("</div>")
+    ciu = ciudades_hub(lang)
+    if ciu:
+        pre = "/ciudades/" if lang == "es" else "/ciudades/en/"
+        cuerpo.append('<h2>\U0001F4CD %s</h2><div class="grid">' % t["porciudad"])
+        for slug, nombre in ciu:
+            cuerpo.append('<a class="card" href="%s%s.html">\U0001F4CD %s</a>' % (pre, slug, e(nombre)))
         cuerpo.append("</div>")
     return pagina(lang, t["itit"], t["idesc"] % len(PLANES), None, "".join(cuerpo))
 

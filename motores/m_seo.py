@@ -54,7 +54,7 @@ def seo_hreflang(ctx):
 @motor("seo_huerfanas", "seo", "Encuentra paginas a las que no llega ningun enlace interno.")
 def seo_huerfanas(ctx):
     inl = inlinks(ctx)
-    hu = [p.ruta for p in ctx.sitio.paginas() if inl.get(p.ruta, 0) == 0 and p.ruta != "index.html"]
+    hu = [p.ruta for p in ctx.sitio.paginas() if inl.get(p.ruta, 0) == 0 and p.ruta != "index.html" and not p.redireccion]
     ctx.estado("seo_huerfanas", {"huerfanas": len(hu), "ejemplos": hu[:40]})
     return R("%d paginas huerfanas" % len(hu), len(hu), 1 if hu else 0)
 

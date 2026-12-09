@@ -93,7 +93,7 @@ def limpia(t):
 class Pagina:
     __slots__ = ("ruta", "url", "lang", "titulo", "desc", "canon", "h1", "h2", "palabras", "imgs",
                  "enlaces", "jsonld", "og", "viewport", "tam", "texto", "hreflang", "tiene_main",
-                 "fechas", "scripts", "estilos_ancho")
+                 "fechas", "scripts", "estilos_ancho", "redireccion")
 
     def __repr__(self):
         return "<Pagina %s>" % self.ruta
@@ -161,6 +161,8 @@ class Sitio:
         p = Pagina()
         p.ruta = ruta
         p.url = self.url_de(ruta)
+        # Alias de redireccion (<meta http-equiv="refresh"> + noindex): no son contenido, solo reenvian a su pagina real.
+        p.redireccion = bool(re.search(r'(?is)<meta[^>]+http-equiv=["\']?refresh', h[:3000])) and bool(re.search(r'(?is)<meta[^>]+name=["\']robots["\'][^>]+noindex', h[:3000]))
         p.tam = len(h.encode("utf-8", "ignore"))
         m = re.search(r"(?is)<html[^>]*>", h)
         p.lang = ((_attr(m.group(0), "lang") if m else None) or "").lower()[:2]
@@ -263,13 +265,15 @@ class Sitio:
         g = {}
         pr = self.por_ruta()
         for p in self.paginas():
+            if p.redireccion:
+                continue  # los alias de redireccion no cuentan como paginas huerfanas ni como nodos del grafo
             s = set()
             for h in p.enlaces:
                 r = self.resolver(p.ruta, h)
                 if r is None:
                     continue
                 n = self.normaliza(r)
-                if n and n in pr and n != p.ruta:
+                if n and n in pr and n != p.ruta and not pr[n].redireccion:
                     s.add(n)
             g[p.ruta] = s
         with self.lock:
