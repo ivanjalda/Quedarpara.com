@@ -116,6 +116,15 @@ def plantilla(lang, base, titulo, desc, c, cuerpo, ld):
        json.dumps(ld, ensure_ascii=False), app, raiz, hacia, otro, t["otro"], app, t["entrar"], cuerpo, t["copy"])
 
 
+def temporada_banner(c, lang):
+    try:
+        import sys
+        import temporada
+        return temporada.banner(c, lang, sys.modules[__name__])
+    except Exception:
+        return ""
+
+
 def pagina_ciudad(c, region, pais, costa, lang, base):
     t = TX[lang]
     raiz = "../" if lang == "es" else "../../"
@@ -135,6 +144,7 @@ def pagina_ciudad(c, region, pais, costa, lang, base):
         '<div class="ctas"><a class="btn" href="%s">%s</a><a class="btn g" href="%s#premium">%s</a></div></section>' % (
             app, e(t["cta"] % c), app.split("?")[0] + "?lang=" + lang, e(t["pro"])) +
         '<div class="aviso">%s</div>' % t["gratis"] +
+        temporada_banner(c, lang) +
         '<h2>%s</h2><div class="grid">%s</div>' % (e(t["planes"] % c), tarjetas) +
         '<h2>%s</h2><div class="pasos">%s</div>' % (e(t["como"]), "".join('<div class="paso"><b>%d.</b> %s</div>' % (i + 1, e(x)) for i, x in enumerate(t["pasos"]))) +
         '<h2>FAQ</h2>' + "".join("<details><summary>%s</summary><p>%s</p></details>" % (e(q), e(a)) for q, a in faq) +
@@ -177,4 +187,10 @@ def generar(base):
         with open(r, "w", encoding="utf-8") as f:
             f.write(pagina_indice(lang, base))
         rutas.append(r)
+    try:  # paginas de temporada (Navidad y Nochevieja...) mientras estan activas
+        import sys
+        import temporada
+        rutas += temporada.generar(base, sys.modules[__name__])
+    except Exception as ex:
+        print("Aviso: páginas de temporada no generadas:", ex)
     return rutas
