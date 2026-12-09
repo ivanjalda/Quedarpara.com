@@ -2,7 +2,7 @@
 
 Cada motor es un trabajo automático de GitHub Actions con su forma de medirse (documento en Firestore `panel/*` o resultado del turno).
 
-## En marcha (main) — 15
+## En marcha (main) — 16
 | # | Motor | Cada cuánto | Cómo se mide |
 |---|---|---|---|
 | 1 | Director (informa a YARVIS) | diario | estado en YARVIS |
@@ -36,8 +36,9 @@ Cada motor es un trabajo automático de GitHub Actions con su forma de medirse (
 | 25 | Temas que más preguntan al asistente | #14 | panel/asistente (% respondidas, dudas prioritarias) |
 | 26 | Escaparate de quedadas reales en la portada | #16 | panel/escaparate (quedadas publicadas por país) |
 | 27 | Referidos (invita a un amigo) | #17 | panel/referidos (altas por invitación, Premium) |
+| 28 | Valoraciones de quedadas | #18 | panel/valoraciones (nota media, por plan y ciudad) |
 
 ## Siguientes hasta 70, por impacto en ventas (sin repetir lo que ya hacen otros)
 Ya cubierto y NO se duplica: embudo (psicología), gente nueva y recordatorios de quedadas y reactivación semanal (relaciones), denuncias y limpieza (soporte), web caída (mantenimiento), Bing/IndexNow (mejora), enlaces rotos (revisión de calidad), contraste (diseño).
 
-25 valoraciones tras quedar · 26 eventos de temporada por ciudad · 27 artículos por ciudad y plan · 28 traducción ES/EN revisada · 29 verificación de foto · 30 copia de seguridad privada de Firestore · 32 horario de publicación que más funciona · 34-70 se definen con los datos de los motores 20-33.
+26 eventos de temporada por ciudad · 27 artículos por ciudad y plan · 28 traducción ES/EN revisada · 29 verificación de foto · 30 copia de seguridad privada de Firestore · 32 horario de publicación que más funciona · 34-70 se definen con los datos de los motores 20-33.
