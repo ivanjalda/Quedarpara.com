@@ -74,5 +74,6 @@
     "contacto": "hola@realtribu.com",
     "redes": "social@realtribu.com"
   },
-  "telegram_bot": "RealTribuBot"
+  "telegram_bot": "RealTribuBot",
+  "publicar_redes": "auto_con_veto"
 }
