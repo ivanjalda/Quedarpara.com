@@ -148,9 +148,10 @@ a{color:inherit;text-decoration:none}
 .wrap{width:100%;padding:0 clamp(16px,3vw,48px)}
 header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,11,18,.9);backdrop-filter:blur(12px);z-index:5}
 .top{display:flex;justify-content:space-between;align-items:center;height:64px;gap:10px}
-.logo{font-weight:800;font-size:22px;display:flex;align-items:center;gap:10px}.logo img{width:34px;height:34px}
+.logo{font-weight:800;font-size:22px;display:flex;align-items:center;gap:10px}.logo img{width:34px;height:34px}.logo b{margin-left:-10px}
 .logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .acc{display:flex;gap:8px;align-items:center}
+@media(max-width:420px){.top .btn{padding:9px 12px;font-size:13px;white-space:nowrap}.logo{font-size:19px;gap:8px}.logo img{width:28px;height:28px}.logo b{margin-left:-8px}.acc{gap:6px}}
 .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;background:var(--grad);color:#fff}
 .btn.g{background:transparent;border:1px solid var(--line);padding:10px 16px}
 .hero{padding:56px 0 30px}
@@ -178,6 +179,15 @@ def rutas(pid, lang):
     return pre + ("%s.html" % pid if pid else "")
 
 
+def datos_google(lang, titulo, descripcion, url):
+    """Datos para Google (schema.org WebPage) de cada pagina de plan."""
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": titulo, "description": descripcion,
+          "url": url, "inLanguage": lang,
+          "isPartOf": {"@type": "WebSite", "name": "RealTribu", "url": BASE},
+          "publisher": {"@type": "Organization", "name": "Community16 LLC", "url": BASE, "logo": BASE + "logo-512.png"}}
+    return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
 def pagina(lang, titulo, descripcion, pid, cuerpo):
     t = TX[lang]
     ruta, otra = rutas(pid, lang), rutas(pid, "en" if lang == "es" else "es")
@@ -188,6 +198,7 @@ def pagina(lang, titulo, descripcion, pid, cuerpo):
 <html lang="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s">
 <link rel="alternate" hreflang="es" href="%s"><link rel="alternate" hreflang="en" href="%s"><link rel="alternate" hreflang="x-default" href="%s">
+%s
 <meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">
 <meta property="og:image" content="%sog.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0b12"><link rel="icon" type="image/svg+xml" href="%sfavicon.svg">
@@ -199,7 +210,7 @@ def pagina(lang, titulo, descripcion, pid, cuerpo):
 <footer><div class="wrap">© %d RealTribu · Community16 LLC · <a href="%s">%s</a> · %s %s</div></footer>
 </body></html>
 """ % (lang, e(titulo), e(descripcion), e(BASE + ruta), e(BASE + rutas(pid, "es")), e(BASE + rutas(pid, "en")),
-       e(BASE + rutas(pid, "es")), e(titulo), e(descripcion), e(BASE + ruta), BASE, raiz, ESTILO, app, raiz,
+       e(BASE + rutas(pid, "es")), datos_google(lang, titulo, descripcion, BASE + ruta), e(titulo), e(descripcion), e(BASE + ruta), BASE, raiz, ESTILO, app, raiz,
        hacia_otra, "en" if lang == "es" else "es", t["otro"], app, t["entrar"], cuerpo, AHORA.year,
        "./" if pid is None else ("./" if True else ""), t["todos"], t["act"], AHORA.strftime("%d/%m/%Y"))
 
