@@ -339,7 +339,7 @@ def main():
            [BASE + rutas(k, l) for l in ("es", "en") for k in PLANES]
     # Páginas fijas que también deben estar en el mapa: aviso legal y guías/ciudades ya publicadas.
     import glob
-    urls += [BASE + "legal/", BASE + "en/legal/"]
+    urls += [BASE + "legal/", BASE + "en/legal/"] + [BASE + b + "legal/" + k + "/" for b in ("", "en/") for k in ("privacy", "terms", "cookies")]
     for carpeta in ("ciudades", "guias"):
         for ruta in sorted(glob.glob(carpeta + "/**/*.html", recursive=True)):
             ruta = ruta.replace(os.sep, "/")

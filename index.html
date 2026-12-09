@@ -386,7 +386,7 @@ footer a:hover{color:var(--txt)}
 <footer>
   <div class="wrap cols">
     <div>© 2026 RealTribu · Una marca de <b>Community16 LLC</b><br>500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA<br>Teléfono: <a href="tel:+15054375675">+1 505 437 5675</a> · Correo: <a href="mailto:community16jalda@gmail.com">community16jalda@gmail.com</a> · <a href="https://t.me/RealTribuBot" target="_blank" rel="noopener">Telegram @RealTribuBot</a></div>
-    <div><a href="planes/" data-i18n="todosplanes">Todos los planes</a><a href="ciudades/" data-i18n="ciudades_f">Ciudades</a> · <a href="guias/" data-i18n="guias_f">Guías</a><a href="legal/" onclick="abrir('mLegal');return false" data-i18n="avisolegal">Aviso legal</a><a href="legal/" onclick="abrir('mLegal');return false" data-i18n="privacidad">Privacidad</a><a href="legal/" onclick="abrir('mLegal');return false" data-i18n="normas">Normas</a></div>
+    <div><a href="planes/" data-i18n="todosplanes">Todos los planes</a><a href="ciudades/" data-i18n="ciudades_f">Ciudades</a> · <a href="guias/" data-i18n="guias_f">Guías</a><a href="legal/" data-legal="" data-i18n="avisolegal">Aviso legal</a><a href="legal/privacy/" data-legal="privacy/" data-i18n="privacidad">Privacidad</a><a href="legal/terms/" data-legal="terms/" data-i18n="terminos">Condiciones</a><a href="legal/cookies/" data-legal="cookies/" data-i18n="cookiesf">Cookies</a></div>
   </div>
 </footer>
 
@@ -659,7 +659,7 @@ var I18N = {
   lgratis:"<li>Profile with photo</li><li>Full Sports section</li><li>Support groups, always free</li><li>Join 2 plans</li><li>Private chat and Telegram alerts</li>",
   crearcuenta:"Create free account", precio:"€5 <small>/ month</small>",
   lpremium:"<li>All 14 sections and 154 plans</li><li>International section: people from 51 countries</li><li>Create meetups with a date in every section</li><li>Unlimited plans on your profile</li><li>Your card featured at the top</li><li>See who wants to meet you</li><li>Incognito mode: you don't show up in the list</li><li>View private albums (when they let you)</li>",
-  hazte:"Go Premium", todosplanes:"All plans", avisolegal:"Legal notice", privacidad:"Privacy", normas:"Rules",
+  hazte:"Go Premium", todosplanes:"All plans", avisolegal:"Legal notice", privacidad:"Privacy", normas:"Rules", terminos:"Terms", cookiesf:"Cookies",
   asub:"Your people with your same plan are waiting for you.", google:"Continue with Google", ocorreo:"or with your email",
   correo:"Email", clave:"Password", edadchk:"I am 18 or older and accept the RealTribu rules and privacy policy.",
   tuperfil:"Your profile", asiteveran:"This is how people will see you on the cards.", subirfoto:"Upload photo",
@@ -776,6 +776,7 @@ function nomPlan(id){ return LANG === "en" && NOM_EN[id] ? NOM_EN[id] : PLAN[id]
 function nomSec(s){ return LANG === "en" && NOM_EN[s.id] ? NOM_EN[s.id] : s.nom; }
 function aplicarIdioma(){
   document.documentElement.lang = LANG;
+  document.querySelectorAll("[data-legal]").forEach(function(a){ a.href = (LANG === "en" ? "/en/legal/" : "/legal/") + a.getAttribute("data-legal"); });
   document.querySelectorAll("[data-i18n]").forEach(function(el){
     if (!el._es) el._es = el.textContent;
     el.textContent = LANG === "en" && I18N.en[el.getAttribute("data-i18n")] ? I18N.en[el.getAttribute("data-i18n")] : el._es;
