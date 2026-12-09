@@ -2,7 +2,7 @@
 
 Cada motor es un trabajo automático de GitHub Actions con su forma de medirse (documento en Firestore `panel/*` o resultado del turno).
 
-## En marcha (main) — 13
+## En marcha (main) — 14
 | # | Motor | Cada cuánto | Cómo se mide |
 |---|---|---|---|
 | 1 | Director (informa a YARVIS) | diario | estado en YARVIS |
@@ -34,6 +34,7 @@ Cada motor es un trabajo automático de GitHub Actions con su forma de medirse (
 | 23 | Accesibilidad | #11 | panel/accesibilidad (nota 0-100) |
 | 24 | Consumo del plan gratis de Firebase | #13 | panel/cuota (% de espacio y escrituras) |
 | 25 | Temas que más preguntan al asistente | #14 | panel/asistente (% respondidas, dudas prioritarias) |
+| 26 | Escaparate de quedadas reales en la portada | #16 | panel/escaparate (quedadas publicadas por país) |
 
 ## Siguientes hasta 70, por impacto en ventas (sin repetir lo que ya hacen otros)
 Ya cubierto y NO se duplica: embudo (psicología), gente nueva y recordatorios de quedadas y reactivación semanal (relaciones), denuncias y limpieza (soporte), web caída (mantenimiento), Bing/IndexNow (mejora), enlaces rotos (revisión de calidad), contraste (diseño).
