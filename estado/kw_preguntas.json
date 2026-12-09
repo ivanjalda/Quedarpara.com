@@ -1,0 +1,249 @@
+{
+ "motor": "kw_preguntas",
+ "firma": "— Mapa, Jefa de SEO local de RealTribu",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "preguntas": [
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona todos los planes para quedar · realtribu?",
+    "pagina": "https://realtribu.com/planes/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con todos los planes para quedar · realtribu?",
+    "pagina": "https://realtribu.com/planes/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona quedar para cena con desconocidos?",
+    "pagina": "https://realtribu.com/planes/desconocidos.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para cena con desconocidos?",
+    "pagina": "https://realtribu.com/planes/desconocidos.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona quedar para salir de fiesta?",
+    "pagina": "https://realtribu.com/planes/fiesta.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para salir de fiesta?",
+    "pagina": "https://realtribu.com/planes/fiesta.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona quedar para brunch?",
+    "pagina": "https://realtribu.com/planes/brunch.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para brunch?",
+    "pagina": "https://realtribu.com/planes/brunch.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona quedar para cenar?",
+    "pagina": "https://realtribu.com/planes/cenar.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para cenar?",
+    "pagina": "https://realtribu.com/planes/cenar.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona quedar para amigos de otros países?",
+    "pagina": "https://realtribu.com/planes/amigosmundo.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para amigos de otros países?",
+    "pagina": "https://realtribu.com/planes/amigosmundo.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona quedar para correr?",
+    "pagina": "https://realtribu.com/planes/correr.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para correr?",
+    "pagina": "https://realtribu.com/planes/correr.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona quedar para pádel?",
+    "pagina": "https://realtribu.com/planes/padel.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para pádel?",
+    "pagina": "https://realtribu.com/planes/padel.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona quedar para gimnasio?",
+    "pagina": "https://realtribu.com/planes/gimnasio.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para gimnasio?",
+    "pagina": "https://realtribu.com/planes/gimnasio.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona quedar para patinaje?",
+    "pagina": "https://realtribu.com/planes/patinaje.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para patinaje?",
+    "pagina": "https://realtribu.com/planes/patinaje.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona quedar para conciertos?",
+    "pagina": "https://realtribu.com/planes/conciertos.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para conciertos?",
+    "pagina": "https://realtribu.com/planes/conciertos.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona quedar para cine?",
+    "pagina": "https://realtribu.com/planes/cine.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para cine?",
+    "pagina": "https://realtribu.com/planes/cine.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does every plan to meet people · realtribu work?",
+    "pagina": "https://realtribu.com/planes/en/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with every plan to meet people · realtribu?",
+    "pagina": "https://realtribu.com/planes/en/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does meet people for dinner with strangers work?",
+    "pagina": "https://realtribu.com/planes/en/desconocidos.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet people for dinner with strangers?",
+    "pagina": "https://realtribu.com/planes/en/desconocidos.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does meet people for partying work?",
+    "pagina": "https://realtribu.com/planes/en/fiesta.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet people for partying?",
+    "pagina": "https://realtribu.com/planes/en/fiesta.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does meet people for brunch work?",
+    "pagina": "https://realtribu.com/planes/en/brunch.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet people for brunch?",
+    "pagina": "https://realtribu.com/planes/en/brunch.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does meet people for dinner work?",
+    "pagina": "https://realtribu.com/planes/en/cenar.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet people for dinner?",
+    "pagina": "https://realtribu.com/planes/en/cenar.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does meet people for friends from other countries work?",
+    "pagina": "https://realtribu.com/planes/en/amigosmundo.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet people for friends from other countries?",
+    "pagina": "https://realtribu.com/planes/en/amigosmundo.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does meet people for running work?",
+    "pagina": "https://realtribu.com/planes/en/correr.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet people for running?",
+    "pagina": "https://realtribu.com/planes/en/correr.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does meet people for padel work?",
+    "pagina": "https://realtribu.com/planes/en/padel.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet people for padel?",
+    "pagina": "https://realtribu.com/planes/en/padel.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does meet people for gym work?",
+    "pagina": "https://realtribu.com/planes/en/gimnasio.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet people for gym?",
+    "pagina": "https://realtribu.com/planes/en/gimnasio.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does meet people for skating work?",
+    "pagina": "https://realtribu.com/planes/en/patinaje.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet people for skating?",
+    "pagina": "https://realtribu.com/planes/en/patinaje.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does meet people for concerts work?",
+    "pagina": "https://realtribu.com/planes/en/conciertos.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet people for concerts?",
+    "pagina": "https://realtribu.com/planes/en/conciertos.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does meet people for cinema work?",
+    "pagina": "https://realtribu.com/planes/en/cine.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet people for cinema?",
+    "pagina": "https://realtribu.com/planes/en/cine.html"
+   }
+  ]
+ }
+}

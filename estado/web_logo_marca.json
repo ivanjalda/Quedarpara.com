@@ -1,0 +1,31 @@
+{
+ "motor": "web_logo_marca",
+ "firma": "— Leña, Calidad tecnica de RealTribu",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "sin_logo": 154,
+  "sin_nombre_marca": 0,
+  "ejemplos": [
+   "acampada.html",
+   "afterwork.html",
+   "ajedrez.html",
+   "amanecer.html",
+   "amigosmundo.html",
+   "amistad.html",
+   "anime.html",
+   "ansiedad.html",
+   "artesmarciales.html",
+   "atracciones.html",
+   "avion.html",
+   "bailar.html",
+   "baloncesto.html",
+   "banonocturno.html",
+   "barbacoa.html",
+   "barranquismo.html",
+   "bici.html",
+   "billar.html",
+   "bolera.html",
+   "boxeo.html"
+  ]
+ }
+}

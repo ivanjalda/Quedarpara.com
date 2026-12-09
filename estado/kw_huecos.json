@@ -1,0 +1,86 @@
+{
+ "motor": "kw_huecos",
+ "firma": "— Mapa, Jefa de SEO local de RealTribu",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "cubiertas": 9,
+  "huecos": 15,
+  "lista": [
+   {
+    "idioma": "es",
+    "busqueda": "quedar con gente nueva en mi ciudad",
+    "slug": "quedar-con-gente-nueva-en-mi-ciudad"
+   },
+   {
+    "idioma": "es",
+    "busqueda": "hacer amigos despues de los 30",
+    "slug": "hacer-amigos-despues-de-los-30"
+   },
+   {
+    "idioma": "es",
+    "busqueda": "quedadas para correr",
+    "slug": "quedadas-para-correr"
+   },
+   {
+    "idioma": "es",
+    "busqueda": "grupos para hacer senderismo",
+    "slug": "grupos-para-hacer-senderismo"
+   },
+   {
+    "idioma": "es",
+    "busqueda": "conocer gente nueva en erasmus",
+    "slug": "conocer-gente-nueva-en-erasmus"
+   },
+   {
+    "idioma": "es",
+    "busqueda": "actividades para mayores de 40",
+    "slug": "actividades-para-mayores-de-40"
+   },
+   {
+    "idioma": "es",
+    "busqueda": "intercambio de idiomas cerca de mi",
+    "slug": "intercambio-de-idiomas-cerca-de-mi"
+   },
+   {
+    "idioma": "es",
+    "busqueda": "grupos de juegos de mesa",
+    "slug": "grupos-de-juegos-de-mesa"
+   },
+   {
+    "idioma": "es",
+    "busqueda": "como conocer gente siendo extranjero",
+    "slug": "como-conocer-gente-siendo-extranjero"
+   },
+   {
+    "idioma": "en",
+    "busqueda": "make friends after 30",
+    "slug": "make-friends-after-30"
+   },
+   {
+    "idioma": "en",
+    "busqueda": "running groups near me",
+    "slug": "running-groups-near-me"
+   },
+   {
+    "idioma": "en",
+    "busqueda": "hiking groups",
+    "slug": "hiking-groups"
+   },
+   {
+    "idioma": "en",
+    "busqueda": "activities for over 40s",
+    "slug": "activities-for-over-40s"
+   },
+   {
+    "idioma": "en",
+    "busqueda": "language exchange near me",
+    "slug": "language-exchange-near-me"
+   },
+   {
+    "idioma": "en",
+    "busqueda": "board game groups",
+    "slug": "board-game-groups"
+   }
+  ]
+ }
+}

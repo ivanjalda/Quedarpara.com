@@ -1,0 +1,18 @@
+{
+ "motor": "cro_prueba_social",
+ "firma": "— Brasa, Jefe de conversion de RealTribu",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "cifras_reales": [
+   "595 paginas publicadas en 2 idiomas",
+   "310 paginas en la seccion /planes",
+   "110 paginas en la seccion /ciudades",
+   "10 paginas en la seccion /guias",
+   "5 paginas en la seccion /en"
+  ],
+  "por_idioma": {
+   "es": 375,
+   "en": 220
+  }
+ }
+}

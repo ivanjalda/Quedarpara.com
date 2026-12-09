@@ -1,0 +1,14 @@
+{
+ "motor": "datos_workflows_audit",
+ "firma": "— Llama, Datos y fiabilidad de RealTribu",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "flujos": 13,
+  "con_avisos": [
+   [
+    "premium.yml",
+    "sin concurrency, sin permissions"
+   ]
+  ]
+ }
+}

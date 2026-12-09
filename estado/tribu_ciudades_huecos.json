@@ -1,0 +1,43 @@
+{
+ "motor": "tribu_ciudades_huecos",
+ "firma": "— Tribu, Especialista en quedadas de RealTribu",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "con_pagina": 55,
+  "deseadas": 51,
+  "faltan": [
+   "Zaragoza",
+   "Mexico DF",
+   "Guadalajara",
+   "Monterrey",
+   "Bogota",
+   "Medellin",
+   "Lima",
+   "Santiago",
+   "Buenos Aires",
+   "Montevideo",
+   "Quito",
+   "Caracas",
+   "Panama",
+   "San Jose",
+   "Santo Domingo",
+   "San Juan",
+   "Nueva York",
+   "Filadelfia",
+   "Washington",
+   "Londres",
+   "Paris",
+   "Berlin",
+   "Roma",
+   "Lisboa",
+   "Oporto",
+   "Amsterdam",
+   "Dublin",
+   "Toronto",
+   "Vancouver",
+   "Montreal",
+   "Sidney",
+   "Melbourne"
+  ]
+ }
+}

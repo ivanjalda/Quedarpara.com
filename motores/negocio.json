@@ -1,0 +1,445 @@
+{
+ "marca": "RealTribu",
+ "equipo": "Fogata",
+ "repo": "ivanjalda/Quedarpara.com",
+ "web": "https://realtribu.com",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "idioma_base": "es",
+ "portadas": [
+  "index.html",
+  "en/index.html"
+ ],
+ "correo_marca": "hola@realtribu.com",
+ "correo_confirmado": true,
+ "correos_personales": [
+  "community16jalda@gmail.com"
+ ],
+ "logo_archivo": "logo",
+ "logo_url": "https://realtribu.com/logo-512.png",
+ "og_imagen": "https://realtribu.com/og.png",
+ "audiencia": "mayores de 18 que quieren hacer planes reales, deporte y amistades en su ciudad o en otro pais",
+ "propuesta": {
+  "es": "Encuentra gente real para hacer planes, deporte y conocer gente en tu ciudad y en 51 paises.",
+  "en": "Find real people to make plans, play sports and meet new friends in your city and in 51 countries."
+ },
+ "cta": {
+  "es": "Encuentra tu plan en realtribu.com",
+  "en": "Find your plan at realtribu.com"
+ },
+ "cta_destinos": "premium|planes/|unirme|join|registr|signup|cuenta",
+ "canales": [
+  "instagram",
+  "tiktok",
+  "pinterest",
+  "facebook",
+  "youtube_shorts",
+  "telegram"
+ ],
+ "evitar_en_redes": "(^|/)(en/)?(cita|citasgrupo|swinger|trios|sexogrupo|liberal|banonocturno|speeddating)([-.]|$)",
+ "roles": {
+  "seo": {
+   "nombre": "Mapa",
+   "cargo": "Jefa de SEO local"
+  },
+  "contenido": {
+   "nombre": "Plan",
+   "cargo": "Editor de planes y ciudades"
+  },
+  "conversion": {
+   "nombre": "Brasa",
+   "cargo": "Jefe de conversion"
+  },
+  "captacion": {
+   "nombre": "Chispa",
+   "cargo": "Captacion y alianzas"
+  },
+  "social": {
+   "nombre": "Humo",
+   "cargo": "Redes sociales"
+  },
+  "email": {
+   "nombre": "Ascua",
+   "cargo": "Email y retencion"
+  },
+  "calidad": {
+   "nombre": "Leña",
+   "cargo": "Calidad tecnica"
+  },
+  "datos": {
+   "nombre": "Llama",
+   "cargo": "Datos y fiabilidad"
+  },
+  "cumplimiento": {
+   "nombre": "Guardia",
+   "cargo": "Seguridad y legal"
+  },
+  "comunidad": {
+   "nombre": "Corro",
+   "cargo": "Atencion y comunidad"
+  },
+  "aprendizaje": {
+   "nombre": "Cenizas",
+   "cargo": "Aprendizaje y evolucion"
+  },
+  "negocio": {
+   "nombre": "Tribu",
+   "cargo": "Especialista en quedadas"
+  }
+ },
+ "semillas": {
+  "es": [
+   "quedar con gente nueva en mi ciudad",
+   "hacer amigos despues de los 30",
+   "planes para ir solo",
+   "amigos en una ciudad nueva",
+   "quedadas para correr",
+   "grupos para hacer senderismo",
+   "conocer gente nueva en erasmus",
+   "actividades para mayores de 40",
+   "primera quedada segura",
+   "intercambio de idiomas cerca de mi",
+   "grupos de juegos de mesa",
+   "como conocer gente siendo extranjero"
+  ],
+  "en": [
+   "meet new people in my city",
+   "make friends after 30",
+   "things to do alone",
+   "friends in a new city",
+   "running groups near me",
+   "hiking groups",
+   "meet people as an expat",
+   "activities for over 40s",
+   "safe first meetup tips",
+   "language exchange near me",
+   "board game groups",
+   "how to meet people abroad"
+  ]
+ },
+ "prohibido_regex": "(?<!no )(?<!not )garantiz(amos|ado)\\s+(que\\s+)?(encuentres|pareja|amigos|ligar)|guaranteed\\s+(date|partner|match|hookup|friends)|ligar\\s+(seguro|garantizado)|100\\s?%\\s+(verificad|seguro)",
+ "reglas_ia": [
+  "Plataforma solo para mayores de 18 anos; sin contenido sexual explicito; seguridad primero (primera quedada en lugar publico); no prometas pareja ni amistades.",
+  "Nunca uses las categorias para adultos (citas, swinger, trios, sexo en grupo, liberal, ban nocturno, speed dating) en contenido para redes."
+ ],
+ "avisos": [
+  {
+   "nombre": "mayores-18",
+   "aplicar_a": "(^|/)(en/)?(cita|citasgrupo|swinger|trios|sexogrupo|liberal|banonocturno|speeddating)([-.]|$)",
+   "detectar": "\\+?18|mayores? de edad|adults? only|over 18",
+   "etiqueta": "Solo adultos",
+   "por_dia": 20,
+   "es": "Esta seccion es solo para mayores de 18 anos. Quedad siempre en lugares publicos, avisa a alguien de confianza y respeta el consentimiento y las normas de la comunidad.",
+   "en": "This section is for adults aged 18 and over only. Always meet in public places, tell someone you trust and respect consent and the community rules."
+  }
+ ],
+ "enlaces_legales": {
+  "detectar": "legal/|privacidad|privacy|terminos|terms",
+  "aplicar_a": "^(?!legal/)",
+  "por_dia": 80,
+  "es": [
+   [
+    "Privacidad",
+    "/legal/privacy/"
+   ],
+   [
+    "Terminos",
+    "/legal/terms/"
+   ]
+  ],
+  "en": [
+   [
+    "Privacy",
+    "/legal/privacy/"
+   ],
+   [
+    "Terms",
+    "/legal/terms/"
+   ]
+  ]
+ },
+ "backlinks": [
+  "blogs de expatriados y nomadas digitales",
+  "universidades (servicios Erasmus)",
+  "directorios de comunidades y meetups",
+  "blogs de planes y ocio por ciudad"
+ ],
+ "alianzas": [
+  "clubes deportivos locales",
+  "escuelas de idiomas",
+  "cafeterias y espacios de coworking",
+  "organizadores de eventos locales"
+ ],
+ "foros": [
+  "r/makefriends",
+  "r/expats",
+  "r/running",
+  "foros de Erasmus",
+  "Quora (hacer amigos)"
+ ],
+ "mercados": [],
+ "prensa": [
+  "Cuanta gente busca planes para ir sola: datos de uso de la plataforma (solo cifras reales)"
+ ],
+ "objeciones": [
+  "¿Es seguro quedar con gente de la plataforma?",
+  "¿Que incluye Premium?",
+  "¿Como cancelo?",
+  "¿Quien puede registrarse?"
+ ],
+ "estacional": [
+  {
+   "mes": 1,
+   "dia": 2,
+   "es": "Inicio de ano: propositos y planes nuevos",
+   "en": "New year: goals and fresh plans"
+  },
+  {
+   "mes": 3,
+   "dia": 1,
+   "es": "Primavera: temporada alta de planes y viajes",
+   "en": "Spring: peak season for plans and travel"
+  },
+  {
+   "mes": 6,
+   "dia": 1,
+   "es": "Inicio del verano",
+   "en": "Start of summer"
+  },
+  {
+   "mes": 9,
+   "dia": 1,
+   "es": "Vuelta a la rutina de septiembre",
+   "en": "September back-to-routine"
+  },
+  {
+   "mes": 11,
+   "dia": 25,
+   "es": "Viernes negro y fin de ano: campanas y regalos",
+   "en": "Black Friday and year-end season"
+  },
+  {
+   "mes": 12,
+   "dia": 26,
+   "es": "Despues de Navidad: nuevos objetivos de ano",
+   "en": "After Christmas: new-year goals"
+  }
+ ],
+ "ciudades_deseadas": [
+  "Madrid",
+  "Barcelona",
+  "Valencia",
+  "Sevilla",
+  "Malaga",
+  "Zaragoza",
+  "Bilbao",
+  "Mexico DF",
+  "Guadalajara",
+  "Monterrey",
+  "Bogota",
+  "Medellin",
+  "Lima",
+  "Santiago",
+  "Buenos Aires",
+  "Montevideo",
+  "Quito",
+  "Caracas",
+  "Panama",
+  "San Jose",
+  "Santo Domingo",
+  "San Juan",
+  "Miami",
+  "Nueva York",
+  "Los Angeles",
+  "Chicago",
+  "Houston",
+  "Dallas",
+  "Austin",
+  "Atlanta",
+  "Boston",
+  "Seattle",
+  "San Francisco",
+  "San Diego",
+  "Denver",
+  "Phoenix",
+  "Filadelfia",
+  "Washington",
+  "Londres",
+  "Paris",
+  "Berlin",
+  "Roma",
+  "Lisboa",
+  "Oporto",
+  "Amsterdam",
+  "Dublin",
+  "Toronto",
+  "Vancouver",
+  "Montreal",
+  "Sidney",
+  "Melbourne"
+ ],
+ "kpi": [],
+ "ventas_nota": [
+  "Altas y Premium viven en Firebase y Stripe: este informe no las ve. Los motores existentes (premium, gestion) las miden en el panel del dueno."
+ ],
+ "necesita_dueno": [
+  "Decidir si las categorias para adultos (citas, swinger, trios, sexo en grupo...) deben anunciarse en redes: ahora quedan excluidas del calendario por las politicas de Meta/TikTok/Pinterest.",
+  "Token de Meta para publicar y medir viralidad."
+ ],
+ "telegram_env": {
+  "token": [
+   "TELEGRAM_TOKEN"
+  ],
+  "chat": [
+   "TELEGRAM_CHAT_ID"
+  ]
+ },
+ "limite_aplicar": 50,
+ "tope_minutos_dia": 20,
+ "existentes": [
+  {
+   "nombre": "Viralidad",
+   "archivo": "scripts/c16_viralidad.py",
+   "estado": "en seco hasta tener token"
+  },
+  {
+   "nombre": "Analitica y prevision semanal",
+   "archivo": "scripts/c16_prediccion.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Diseno: pruebas A/B",
+   "archivo": "scripts/diseno.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Gestion (operaciones y altas)",
+   "archivo": "scripts/gestion.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Mantenimiento (web y enlaces)",
+   "archivo": "scripts/mantenimiento.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Mejora diaria (planes, ciudades, mapa)",
+   "archivo": "scripts/mejora.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Premium automatico (Stripe a Premium)",
+   "archivo": "scripts/premium.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Pruebas A/B de registro",
+   "archivo": "scripts/pruebas.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Psicologia de venta",
+   "archivo": "scripts/psicologia.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Publicacion diaria para redes",
+   "archivo": "scripts/redes.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Relaciones (quien quiere quedar contigo)",
+   "archivo": "scripts/relaciones.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Soporte y solucion de problemas",
+   "archivo": "scripts/soporte.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Bot de Telegram",
+   "archivo": "scripts/telegram.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Asistente virtual (conocimiento)",
+   "archivo": "asistente/motor.py",
+   "estado": "operativo"
+  },
+  {
+   "nombre": "Director: informa a YARVIS",
+   "archivo": "yarvis/director.py",
+   "estado": "operativo"
+  }
+ ],
+ "motores": [
+  "seo_enlaces_rotos",
+  "seo_canibalizacion",
+  "seo_robots",
+  "seo_sitemap_huerfanas",
+  "seo_indexnow",
+  "seo_og",
+  "seo_enlaces_internos",
+  "web_ancho_completo",
+  "web_logo_marca",
+  "web_correo_marca",
+  "kw_huecos",
+  "kw_briefs",
+  "kw_preguntas",
+  "cro_cta_paginas",
+  "cro_embudo_pasos",
+  "cro_autoridad_enlaces",
+  "cro_precios_coherencia",
+  "cro_prueba_social",
+  "cro_titulares",
+  "cro_faq_objeciones",
+  "cro_imanes",
+  "cro_estacional",
+  "cro_paquetes",
+  "soc_calendario",
+  "soc_calidad_filtro",
+  "soc_pinterest",
+  "soc_tiktok",
+  "soc_instagram",
+  "soc_shorts",
+  "soc_ganchos",
+  "soc_hashtags",
+  "soc_utm",
+  "soc_telegram_posts",
+  "soc_foros",
+  "soc_backlinks",
+  "soc_afiliados",
+  "soc_prensa",
+  "soc_mercados",
+  "mail_bienvenida",
+  "mail_reactivacion",
+  "mail_alta_abandonada",
+  "mail_asuntos",
+  "mail_boletin_semanal",
+  "com_resenas",
+  "com_nps",
+  "com_asistente_cobertura",
+  "com_macros",
+  "datos_kpi",
+  "datos_ejecuciones",
+  "datos_presupuesto_minutos",
+  "datos_workflows_audit",
+  "datos_secretos",
+  "datos_cambios_dia",
+  "datos_idiomas",
+  "leg_frases_prohibidas",
+  "leg_paginas_legales",
+  "leg_avisos_pie",
+  "leg_fuentes",
+  "leg_enlaces_legales",
+  "tribu_ciudades_huecos",
+  "tribu_ciudad_actividad",
+  "tribu_seguridad_categorias",
+  "aprendizaje",
+  "evolucion",
+  "informe_director"
+ ]
+}

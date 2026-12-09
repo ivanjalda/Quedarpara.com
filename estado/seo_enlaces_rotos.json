@@ -1,0 +1,58 @@
+{
+ "motor": "seo_enlaces_rotos",
+ "firma": "— Mapa, Jefa de SEO local de RealTribu",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "rotos": 12,
+  "ejemplos": [
+   [
+    "en/index.html",
+    "planes/"
+   ],
+   [
+    "en/index.html",
+    "ciudades/"
+   ],
+   [
+    "en/index.html",
+    "en/legal/"
+   ],
+   [
+    "en/index.html",
+    "en/legal/privacy/"
+   ],
+   [
+    "en/index.html",
+    "en/legal/terms/"
+   ],
+   [
+    "en/index.html",
+    "en/legal/cookies/"
+   ],
+   [
+    "en/index.html",
+    "img ' + esc(p.imagen_es) + '"
+   ],
+   [
+    "en/index.html",
+    "img ' + esc(p.imagen_en) + '"
+   ],
+   [
+    "en/index.html",
+    "img ' + src + '"
+   ],
+   [
+    "index.html",
+    "img ' + esc(p.imagen_es) + '"
+   ],
+   [
+    "index.html",
+    "img ' + esc(p.imagen_en) + '"
+   ],
+   [
+    "index.html",
+    "img ' + src + '"
+   ]
+  ]
+ }
+}

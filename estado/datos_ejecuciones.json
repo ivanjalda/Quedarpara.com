@@ -1,0 +1,142 @@
+{
+ "motor": "datos_ejecuciones",
+ "firma": "— Llama, Datos y fiabilidad de RealTribu",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "flujos": {
+   "asistente.yml": {
+    "nombre": "Asistente virtual (conocimiento)",
+    "ejecuciones": 1,
+    "exitos": 1,
+    "fiabilidad": 1.0,
+    "seg_medio": 12.0,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.0
+   },
+   "c16-viralidad.yml": {
+    "nombre": "C16 viralidad diaria",
+    "ejecuciones": 2,
+    "exitos": 2,
+    "fiabilidad": 1.0,
+    "seg_medio": 12.5,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.82
+   },
+   "calidad.yml": {
+    "nombre": "Motor de calidad",
+    "ejecuciones": 1,
+    "exitos": 1,
+    "fiabilidad": 1.0,
+    "seg_medio": 31.0,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.0
+   },
+   "director-yarvis.yml": {
+    "nombre": "Director (informa a YARVIS)",
+    "ejecuciones": 6,
+    "exitos": 6,
+    "fiabilidad": 1.0,
+    "seg_medio": 15.5,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.6
+   },
+   "gestion.yml": {
+    "nombre": "Motor de gestion",
+    "ejecuciones": 9,
+    "exitos": 9,
+    "fiabilidad": 1.0,
+    "seg_medio": 21.0,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.02
+   },
+   "mantenimiento.yml": {
+    "nombre": "Motor de mantenimiento",
+    "ejecuciones": 26,
+    "exitos": 26,
+    "fiabilidad": 1.0,
+    "seg_medio": 33.7,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.5
+   },
+   "mejora.yml": {
+    "nombre": "Motor de mejora diaria",
+    "ejecuciones": 17,
+    "exitos": 16,
+    "fiabilidad": 0.94,
+    "seg_medio": 218.2,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.59
+   },
+   "premium.yml": {
+    "nombre": "Premium automatico",
+    "ejecuciones": 29,
+    "exitos": 29,
+    "fiabilidad": 1.0,
+    "seg_medio": 17.7,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.4
+   },
+   "pruebas.yml": {
+    "nombre": "Motores de diseno y psicologia",
+    "ejecuciones": 10,
+    "exitos": 10,
+    "fiabilidad": 1.0,
+    "seg_medio": 23.4,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.02
+   },
+   "relaciones.yml": {
+    "nombre": "Motor de relaciones",
+    "ejecuciones": 8,
+    "exitos": 8,
+    "fiabilidad": 1.0,
+    "seg_medio": 19.2,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.03
+   },
+   "soporte.yml": {
+    "nombre": "Motor de soporte",
+    "ejecuciones": 21,
+    "exitos": 21,
+    "fiabilidad": 1.0,
+    "seg_medio": 18.1,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.15
+   },
+   "telegram.yml": {
+    "nombre": "Motor de Telegram",
+    "ejecuciones": 22,
+    "exitos": 22,
+    "fiabilidad": 1.0,
+    "seg_medio": 18.4,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.28
+   },
+   "valoraciones.yml": {
+    "nombre": ".github/workflows/valoraciones.yml",
+    "ejecuciones": 1,
+    "exitos": 0,
+    "fiabilidad": 0.0,
+    "seg_medio": 0.0,
+    "racha_fallos": 1,
+    "ultima": "failure",
+    "ejec_por_dia": 1.0
+   }
+  },
+  "con_problemas": [
+   "valoraciones.yml"
+  ]
+ }
+}

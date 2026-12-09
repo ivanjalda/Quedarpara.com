@@ -1,0 +1,249 @@
+{
+ "motor": "tribu_ciudad_actividad",
+ "firma": "— Tribu, Especialista en quedadas de RealTribu",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "propuestas": [
+   {
+    "ciudad": "atlanta",
+    "actividad": "acampada",
+    "pagina": "/planes/acampada-en-atlanta.html",
+    "busqueda": "acampada en atlanta"
+   },
+   {
+    "ciudad": "atlanta",
+    "actividad": "afterwork",
+    "pagina": "/planes/afterwork-en-atlanta.html",
+    "busqueda": "afterwork en atlanta"
+   },
+   {
+    "ciudad": "atlanta",
+    "actividad": "ajedrez",
+    "pagina": "/planes/ajedrez-en-atlanta.html",
+    "busqueda": "ajedrez en atlanta"
+   },
+   {
+    "ciudad": "atlanta",
+    "actividad": "amanecer",
+    "pagina": "/planes/amanecer-en-atlanta.html",
+    "busqueda": "amanecer en atlanta"
+   },
+   {
+    "ciudad": "atlanta",
+    "actividad": "amigosmundo",
+    "pagina": "/planes/amigosmundo-en-atlanta.html",
+    "busqueda": "amigosmundo en atlanta"
+   },
+   {
+    "ciudad": "atlanta",
+    "actividad": "amistad",
+    "pagina": "/planes/amistad-en-atlanta.html",
+    "busqueda": "amistad en atlanta"
+   },
+   {
+    "ciudad": "austin",
+    "actividad": "acampada",
+    "pagina": "/planes/acampada-en-austin.html",
+    "busqueda": "acampada en austin"
+   },
+   {
+    "ciudad": "austin",
+    "actividad": "afterwork",
+    "pagina": "/planes/afterwork-en-austin.html",
+    "busqueda": "afterwork en austin"
+   },
+   {
+    "ciudad": "austin",
+    "actividad": "ajedrez",
+    "pagina": "/planes/ajedrez-en-austin.html",
+    "busqueda": "ajedrez en austin"
+   },
+   {
+    "ciudad": "austin",
+    "actividad": "amanecer",
+    "pagina": "/planes/amanecer-en-austin.html",
+    "busqueda": "amanecer en austin"
+   },
+   {
+    "ciudad": "austin",
+    "actividad": "amigosmundo",
+    "pagina": "/planes/amigosmundo-en-austin.html",
+    "busqueda": "amigosmundo en austin"
+   },
+   {
+    "ciudad": "austin",
+    "actividad": "amistad",
+    "pagina": "/planes/amistad-en-austin.html",
+    "busqueda": "amistad en austin"
+   },
+   {
+    "ciudad": "barcelona",
+    "actividad": "acampada",
+    "pagina": "/planes/acampada-en-barcelona.html",
+    "busqueda": "acampada en barcelona"
+   },
+   {
+    "ciudad": "barcelona",
+    "actividad": "afterwork",
+    "pagina": "/planes/afterwork-en-barcelona.html",
+    "busqueda": "afterwork en barcelona"
+   },
+   {
+    "ciudad": "barcelona",
+    "actividad": "ajedrez",
+    "pagina": "/planes/ajedrez-en-barcelona.html",
+    "busqueda": "ajedrez en barcelona"
+   },
+   {
+    "ciudad": "barcelona",
+    "actividad": "amanecer",
+    "pagina": "/planes/amanecer-en-barcelona.html",
+    "busqueda": "amanecer en barcelona"
+   },
+   {
+    "ciudad": "barcelona",
+    "actividad": "amigosmundo",
+    "pagina": "/planes/amigosmundo-en-barcelona.html",
+    "busqueda": "amigosmundo en barcelona"
+   },
+   {
+    "ciudad": "barcelona",
+    "actividad": "amistad",
+    "pagina": "/planes/amistad-en-barcelona.html",
+    "busqueda": "amistad en barcelona"
+   },
+   {
+    "ciudad": "bilbao",
+    "actividad": "acampada",
+    "pagina": "/planes/acampada-en-bilbao.html",
+    "busqueda": "acampada en bilbao"
+   },
+   {
+    "ciudad": "bilbao",
+    "actividad": "afterwork",
+    "pagina": "/planes/afterwork-en-bilbao.html",
+    "busqueda": "afterwork en bilbao"
+   },
+   {
+    "ciudad": "bilbao",
+    "actividad": "ajedrez",
+    "pagina": "/planes/ajedrez-en-bilbao.html",
+    "busqueda": "ajedrez en bilbao"
+   },
+   {
+    "ciudad": "bilbao",
+    "actividad": "amanecer",
+    "pagina": "/planes/amanecer-en-bilbao.html",
+    "busqueda": "amanecer en bilbao"
+   },
+   {
+    "ciudad": "bilbao",
+    "actividad": "amigosmundo",
+    "pagina": "/planes/amigosmundo-en-bilbao.html",
+    "busqueda": "amigosmundo en bilbao"
+   },
+   {
+    "ciudad": "bilbao",
+    "actividad": "amistad",
+    "pagina": "/planes/amistad-en-bilbao.html",
+    "busqueda": "amistad en bilbao"
+   },
+   {
+    "ciudad": "boston",
+    "actividad": "acampada",
+    "pagina": "/planes/acampada-en-boston.html",
+    "busqueda": "acampada en boston"
+   },
+   {
+    "ciudad": "boston",
+    "actividad": "afterwork",
+    "pagina": "/planes/afterwork-en-boston.html",
+    "busqueda": "afterwork en boston"
+   },
+   {
+    "ciudad": "boston",
+    "actividad": "ajedrez",
+    "pagina": "/planes/ajedrez-en-boston.html",
+    "busqueda": "ajedrez en boston"
+   },
+   {
+    "ciudad": "boston",
+    "actividad": "amanecer",
+    "pagina": "/planes/amanecer-en-boston.html",
+    "busqueda": "amanecer en boston"
+   },
+   {
+    "ciudad": "boston",
+    "actividad": "amigosmundo",
+    "pagina": "/planes/amigosmundo-en-boston.html",
+    "busqueda": "amigosmundo en boston"
+   },
+   {
+    "ciudad": "boston",
+    "actividad": "amistad",
+    "pagina": "/planes/amistad-en-boston.html",
+    "busqueda": "amistad en boston"
+   },
+   {
+    "ciudad": "chicago",
+    "actividad": "acampada",
+    "pagina": "/planes/acampada-en-chicago.html",
+    "busqueda": "acampada en chicago"
+   },
+   {
+    "ciudad": "chicago",
+    "actividad": "afterwork",
+    "pagina": "/planes/afterwork-en-chicago.html",
+    "busqueda": "afterwork en chicago"
+   },
+   {
+    "ciudad": "chicago",
+    "actividad": "ajedrez",
+    "pagina": "/planes/ajedrez-en-chicago.html",
+    "busqueda": "ajedrez en chicago"
+   },
+   {
+    "ciudad": "chicago",
+    "actividad": "amanecer",
+    "pagina": "/planes/amanecer-en-chicago.html",
+    "busqueda": "amanecer en chicago"
+   },
+   {
+    "ciudad": "chicago",
+    "actividad": "amigosmundo",
+    "pagina": "/planes/amigosmundo-en-chicago.html",
+    "busqueda": "amigosmundo en chicago"
+   },
+   {
+    "ciudad": "chicago",
+    "actividad": "amistad",
+    "pagina": "/planes/amistad-en-chicago.html",
+    "busqueda": "amistad en chicago"
+   },
+   {
+    "ciudad": "dallas",
+    "actividad": "acampada",
+    "pagina": "/planes/acampada-en-dallas.html",
+    "busqueda": "acampada en dallas"
+   },
+   {
+    "ciudad": "dallas",
+    "actividad": "afterwork",
+    "pagina": "/planes/afterwork-en-dallas.html",
+    "busqueda": "afterwork en dallas"
+   },
+   {
+    "ciudad": "dallas",
+    "actividad": "ajedrez",
+    "pagina": "/planes/ajedrez-en-dallas.html",
+    "busqueda": "ajedrez en dallas"
+   },
+   {
+    "ciudad": "dallas",
+    "actividad": "amanecer",
+    "pagina": "/planes/amanecer-en-dallas.html",
+    "busqueda": "amanecer en dallas"
+   }
+  ]
+ }
+}

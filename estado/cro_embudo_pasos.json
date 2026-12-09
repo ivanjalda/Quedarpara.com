@@ -1,0 +1,93 @@
+{
+ "motor": "cro_embudo_pasos",
+ "firma": "— Brasa, Jefe de conversion de RealTribu",
+ "fecha": "2026-12-09",
+ "resultado": {
+  "paginas_con_llamada_al_alta": 590,
+  "clics_desde_portada_al_alta": 1,
+  "paginas_alcanzables": 440,
+  "inalcanzables_desde_portada": 155,
+  "paginas_a_4_o_mas_clics": [
+   [
+    "ciudades/en/christmas-bilbao.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-dallas.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-valencia.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-orlando.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-las-vegas.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-sevilla.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-san-antonio.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-san-francisco.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-houston.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-washington-dc.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-new-york.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-malaga.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-fort-lauderdale.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-atlanta.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-denver.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-los-angeles.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-austin.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-tampa.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-boston.html",
+    4
+   ],
+   [
+    "ciudades/en/christmas-barcelona.html",
+    4
+   ]
+  ]
+ }
+}
