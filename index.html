@@ -233,6 +233,7 @@ footer a:hover{color:var(--txt)}
 .oferta{display:flex;justify-content:center;gap:10px 22px;flex-wrap:wrap;margin:18px auto 0;font-size:15px;color:#dcdcea}
 .oferta span{background:var(--bg2);border:1px solid var(--line);padding:8px 14px;border-radius:999px}
 .ctas{display:flex;justify-content:center;gap:10px;margin-top:16px;flex-wrap:wrap}
+.invita{background:var(--bg2,rgba(255,255,255,.04));border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:10px 0}
 .intenciones{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:760px;margin:14px auto 4px}
 .int{border:1px solid var(--line);border-radius:20px;padding:16px 10px;color:#fff;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;transition:transform .15s}
 .int:hover{transform:translateY(-2px)}.int b{font-size:18px}.int small{opacity:.85;font-size:12px;line-height:1.3}
@@ -473,6 +474,7 @@ footer a:hover{color:var(--txt)}
   <button class="x" onclick="cerrar('mCuenta')">✕</button>
   <h2 id="cTit">Mi cuenta</h2>
   <p class="s" id="cSub"></p>
+  <div class="invita" id="cInvita"></div>
   <div class="ctabs" id="cTabs"></div>
   <div id="cZona"></div>
   <div id="cDueno" style="display:none">
@@ -1231,10 +1233,41 @@ function guardarPerfil(){
   if (!datos.nick || !datos.ciudad) { $("pErr").textContent = T("e_nombre"); return; }
   if (!edad || edad < 18) { $("pErr").textContent = T("e_18"); return; }
   if (!planes.length) { $("pErr").textContent = T("e_plan"); return; }
-  if (!miPerfil) { datos.creado = Date.now(); registrarEvento("registro"); }
+  if (!miPerfil) {
+    datos.creado = Date.now(); registrarEvento("registro");
+    var rf = refGuardado(); if (rf && rf !== codigoInvita()) datos.ref = rf;
+  }
   db.collection("perfiles").doc(usuario.uid).set(datos, {merge: true}).then(function(){
     cerrar("mPerfil"); aviso(T("t_perfil")); cargar();
   }).catch(function(){ $("pErr").textContent = T("e_guardar"); });
+}
+
+/* ===== INVITA A UN AMIGO (enlace propio; el motor de referidos lo cuenta) ===== */
+function codigoInvita(){ return usuario ? usuario.uid.slice(0, 10) : ""; }
+function refGuardado(){
+  try { var r = JSON.parse(localStorage.getItem("qpRef") || "null"); return r && Date.now() - r.t < 30 * 864e5 ? r.c : ""; } catch(e) { return ""; }
+}
+(function(){
+  try {
+    var m = /[?&]ref=([A-Za-z0-9]{6,12})/.exec(location.search);
+    if (m) { localStorage.setItem("qpRef", JSON.stringify({c: m[1], t: Date.now()})); }
+  } catch(e) {}
+})();
+function enlaceInvita(){ return "https://realtribu.com/?ref=" + codigoInvita() + "&lang=" + LANG; }
+function pintarInvita(){
+  var box = $("cInvita"); if (!box || !usuario) return;
+  var en = LANG === "en";
+  box.innerHTML = '<b>🎁 ' + (en ? "Invite a friend" : "Invita a un amigo") + '</b><p class="s" style="margin:4px 0 8px">' +
+    (en ? "Plans are better with more people from your city. Share your link:" : "Los planes salen mejor con más gente de tu ciudad. Comparte tu enlace:") +
+    '</p><div style="display:flex;gap:8px;flex-wrap:wrap"><input readonly value="' + esc(enlaceInvita()) + '" style="flex:1;min-width:180px;background:var(--card);color:inherit;border:1px solid var(--line);border-radius:12px;padding:10px" onclick="this.select()" aria-label="' + (en ? "Your invite link" : "Tu enlace para invitar") + '">' +
+    '<button class="btn btn-main" onclick="compartirInvita()">' + (en ? "Share" : "Compartir") + '</button></div>';
+}
+function compartirInvita(){
+  var en = LANG === "en", url = enlaceInvita();
+  var txt = en ? "Join me on RealTribu to find people for plans in our city:" : "Únete a RealTribu para encontrar gente para quedar en nuestra ciudad:";
+  registrarEvento("comparte_invita");
+  if (navigator.share) { navigator.share({title: "RealTribu", text: txt, url: url}).catch(function(){}); return; }
+  try { navigator.clipboard.writeText(url).then(function(){ aviso(en ? "Link copied" : "Enlace copiado"); }); } catch(e) { aviso(url); }
 }
 
 /* ===== MI CUENTA Y PANEL DEL DUEÑO ===== */
@@ -1243,6 +1276,7 @@ function abrirCuenta(tab){
   $("cSub").textContent = (usuario.email || "") + (esDueno() ? T("c_total") : esPremium() ? T("c_pro") : T("c_free"));
   $("cPro").style.display = esPremium() ? "none" : "block";
   cTab = tab || (esDueno() ? "dueno" : "perfil");
+  pintarInvita();
   pintarCuenta();
   if (esDueno()) panelDueno();
   abrir("mCuenta");
