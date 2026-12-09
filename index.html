@@ -233,6 +233,12 @@ footer a:hover{color:var(--txt)}
 .oferta{display:flex;justify-content:center;gap:10px 22px;flex-wrap:wrap;margin:18px auto 0;font-size:15px;color:#dcdcea}
 .oferta span{background:var(--bg2);border:1px solid var(--line);padding:8px 14px;border-radius:999px}
 .ctas{display:flex;justify-content:center;gap:10px;margin-top:16px;flex-wrap:wrap}
+.intenciones{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:760px;margin:14px auto 4px}
+.int{border:1px solid var(--line);border-radius:20px;padding:16px 10px;color:#fff;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;transition:transform .15s}
+.int:hover{transform:translateY(-2px)}.int b{font-size:18px}.int small{opacity:.85;font-size:12px;line-height:1.3}
+.int-ic{font-size:30px;letter-spacing:2px;line-height:1.2}
+.int-dep{background:linear-gradient(135deg,#0f9b6e,#1b5e8c)}.int-oci{background:linear-gradient(135deg,#ff5f6d,#ff9a3c)}.int-esp{background:linear-gradient(135deg,#8e2de2,#e0306a)}
+@media(max-width:640px){.intenciones{gap:6px}.int{padding:12px 4px;border-radius:16px}.int b{font-size:15px}.int small{font-size:10.5px}.int-ic{font-size:18px;letter-spacing:0;white-space:nowrap}}
 .ctas .btn{padding:13px 26px;font-size:16px}
 .pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .paso{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:24px}
@@ -277,6 +283,11 @@ footer a:hover{color:var(--txt)}
       <input id="qTxt" data-i18n-ph="ph1" placeholder="Busca un plan: pádel, cine, cena…" oninput="pintar()">
       <input id="qCity" data-i18n-ph="ph2" placeholder="Tu ciudad" oninput="pintar()">
       <button class="btn btn-main" onclick="pintar()" data-i18n="buscar">Buscar</button>
+    </div>
+    <div class="intenciones" id="intenciones">
+      <button class="int int-dep" onclick="irIntencion('deportes')"><span class="int-ic">🏃‍♀️⚽🎾</span><b data-i18n="int_dep">Deportes</b><small data-i18n="int_dep2">Correr, pádel, gym · gratis</small></button>
+      <button class="int int-oci" onclick="irIntencion('ocio')"><span class="int-ic">🎉🍽️🎬</span><b data-i18n="int_oci">Ocio</b><small data-i18n="int_oci2">Salir, cenar, cine, viajes</small></button>
+      <button class="int int-esp" onclick="irIntencion('citas')"><span class="int-ic">💬❤️🔥</span><b data-i18n="int_esp">Especial</b><small data-i18n="int_esp2">Conocer a alguien · +18</small></button>
     </div>
     <div class="oferta">
       <span data-i18n-html="of_gratis">✅ <b>Gratis:</b> perfil, Deportes y Grupos de apoyo</span>
@@ -636,7 +647,7 @@ var I18N = {
   m_solouno:"Only one to one",
   entrar:"Log in", micuenta:"My account", h1:"What do you want<br><span>to do today?</span>",
   hero:"Go running, party, have dinner, talk or meet someone. Pick your plan and find people in your city who want exactly the same.",
-  ph1:"Search a plan: padel, cinema, dinner…", ph2:"Your city", buscar:"Search", st1:"people joined", st2:"different plans", st3:"cities",
+  ph1:"Search a plan: padel, cinema, dinner…", ph2:"Your city", buscar:"Search", int_dep:"Sports", int_dep2:"Running, padel, gym · free", int_oci:"Going out", int_oci2:"Drinks, dinner, movies, trips", int_esp:"Special", int_esp2:"Meet someone · 18+", st1:"people joined", st2:"different plans", st3:"cities",
   apoyo:"Here people meet to talk and support each other, in groups and with respect. If you are struggling, in the US call or text <b>988</b> (free, 24/7); in Spain call <b>024</b> (free, 24 h). In an emergency, call <b>911</b> in the US or <b>112</b> in Spain.",
   lock:"🔒 This section is <b style=\"color:var(--gold)\">Premium</b>. Unlock every section for €5 a month.", desbloq:"Unlock",
   planesh2:"Free to start. <span style=\"color:var(--gold)\">Premium</span> to meet without limits.", gratis:"Free",
@@ -826,6 +837,10 @@ function pintarTabs(){
   $("subs").innerHTML = subs;
   $("bnApoyo").style.display = secActual === "apoyo" ? "flex" : "none";
   $("bnLock").style.display = sec && !puedeVer(sec) ? "flex" : "none";
+}
+function irIntencion(id){
+  irA(id);
+  var g = $("tabs"); if (g && g.scrollIntoView) g.scrollIntoView({behavior: "smooth", block: "start"});
 }
 function irA(id){
   var sec = SECCIONES.filter(function(s){ return s.id === id; })[0];
