@@ -173,6 +173,36 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding:28px 0;color:var
 """
 
 
+PREF = {"es": "planes/", "en": "planes/en/"}
+
+# Direcciones antiguas o escritas sin carpeta que algunos buscadores y enlaces externos piden en la raiz
+# (p. ej. /cartas.html y /planes-para-ir-solo.html). GitHub Pages no tiene redirecciones del servidor,
+# asi que se crea una pagina minima que lleva a la pagina buena (canonical + refresco + enlace).
+GUIAS_ALIAS = {"planes-para-ir-solo": "guias/planes-para-ir-solo.html"}
+
+
+def pagina_alias(destino):
+    url = BASE + destino
+    return ('<!doctype html><html lang="es"><head><meta charset="utf-8"><title>RealTribu</title>'
+            '<meta name="robots" content="noindex,follow"><link rel="canonical" href="%s">'
+            '<meta http-equiv="refresh" content="0; url=/%s"></head><body>'
+            '<p><a href="/%s">RealTribu: %s</a></p></body></html>\n' % (e(url), e(destino), e(destino), e(url)))
+
+
+def escribir_alias(plan_ids):
+    """Crea /<plan>.html -> /planes/<plan>.html y los alias de guias. Devuelve la lista de archivos."""
+    destinos = {"%s.html" % k: "planes/%s.html" % k for k in plan_ids}
+    destinos.update({"%s.html" % k: v for k, v in GUIAS_ALIAS.items()})
+    hechos = []
+    for origen, destino in destinos.items():
+        if os.path.exists(origen) and not open(origen, encoding="utf-8").read().startswith("<!doctype html><html lang=\"es\"><head><meta charset=\"utf-8\"><title>RealTribu</title><meta name=\"robots\" content=\"noindex"):
+            continue  # nunca pisar una pagina real que ya exista en la raiz
+        with open(origen, "w", encoding="utf-8") as f:
+            f.write(pagina_alias(destino))
+        hechos.append(origen)
+    return hechos
+
+
 def rutas(pid, lang):
     """Ruta publica de una pagina de plan (pid=None para el indice)."""
     pre = "planes/" if lang == "es" else "planes/en/"
@@ -247,7 +277,7 @@ def pagina_plan(p, datos, lang):
         cuerpo.append("</div>")
     cuerpo.append('<h2>%s %s %s</h2><div class="grid">' % (t["otros"], p["sec_ic"], e(sec_nom)))
     for q in hermanos:
-        cuerpo.append('<a class="card" href="%s.html">%s %s</a>' % (q["id"], q["ic"], e(q["nom"] if lang == "es" else q["en"])))
+        cuerpo.append('<a class="card" href="/%s%s.html">%s %s</a>' % (PREF[lang], q["id"], q["ic"], e(q["nom"] if lang == "es" else q["en"])))
     cuerpo.append("</div>")
     titulo = t["titulo"] % (nl, nl)
     desc = t["desc"] % (nl, (t["descN"] % total) if total else t["desc0"])
@@ -265,8 +295,8 @@ def pagina_indice(conteo, lang):
         cuerpo.append('<h2>%s %s%s</h2><div class="grid">' % (ic, e(snom), "" if gratis else " · Premium"))
         for pid, pic, pnom in planes:
             n = conteo[pid]["total"]
-            cuerpo.append('<a class="card" href="%s.html">%s %s<small>%s</small></a>' % (
-                pid, pic, e(pnom if lang == "es" else PLANES[pid]["en"]), (t["apts"] % n) if n >= MOSTRAR_DESDE else t["primero"]))
+            cuerpo.append('<a class="card" href="/%s%s.html">%s %s<small>%s</small></a>' % (
+                PREF[lang], pid, pic, e(pnom if lang == "es" else PLANES[pid]["en"]), (t["apts"] % n) if n >= MOSTRAR_DESDE else t["primero"]))
         cuerpo.append("</div>")
     return pagina(lang, t["itit"], t["idesc"] % len(PLANES), None, "".join(cuerpo))
 
@@ -344,6 +374,7 @@ def main():
         for ruta in sorted(glob.glob(carpeta + "/**/*.html", recursive=True)):
             ruta = ruta.replace(os.sep, "/")
             urls.append(BASE + (ruta[:-len("index.html")] if ruta.endswith("index.html") else ruta))
+    archivos += escribir_alias(list(PLANES))
     with open("sitemap.xml", "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for u in urls:
