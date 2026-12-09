@@ -1,0 +1,13 @@
+{
+ "solo_inyectar": true,
+ "marca": "asistente.js",
+ "tag": "<script>window.LANG=(document.documentElement.lang||'es').slice(0,2)==='en'?'en':'es'</script><script src=\"/asistente.js\" defer></script>",
+ "excluir": [
+  "index.html",
+  "asistente.js"
+ ],
+ "cfg": {
+  "name": "Tribu",
+  "brand": "RealTribu"
+ }
+}
