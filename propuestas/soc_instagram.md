@@ -9,6 +9,14 @@
   **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
   **Texto:** Quedar para correr, salir de fiesta, cenar, ir al cine, hablar o conocer gente: 154 planes.
   **Enlace:** https://realtribu.com/planes/?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
+- [es] **Portada:** Política de privacidad
+  **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
+  **Texto:** Qué datos guardamos en RealTribu, para qué y cómo borrarlos.
+  **Enlace:** https://realtribu.com/legal/privacy/?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
+- [es] **Portada:** Condiciones de uso
+  **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
+  **Texto:** Las reglas para usar RealTribu.
+  **Enlace:** https://realtribu.com/legal/terms/?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
 - [es] **Portada:** Quedar para cena con desconocidos
   **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
   **Texto:** Encuentra gente para cena con desconocidos en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu.
@@ -29,14 +37,6 @@
   **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
   **Texto:** Encuentra gente para amigos de otros países en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu.
   **Enlace:** https://realtribu.com/planes/amigosmundo.html?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
-- [es] **Portada:** Quedar para correr
-  **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
-  **Texto:** Encuentra gente para correr en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu.
-  **Enlace:** https://realtribu.com/planes/correr.html?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
-- [es] **Portada:** Quedar para pádel
-  **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
-  **Texto:** Encuentra gente para pádel en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu.
-  **Enlace:** https://realtribu.com/planes/padel.html?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
 - [en] **Portada:** Every plan to meet people · RealTribu
   **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
   **Texto:** Meet people to go running, party, have dinner, go to the cinema, talk or date: 154 plans.

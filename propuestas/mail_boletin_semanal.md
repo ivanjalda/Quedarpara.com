@@ -8,8 +8,8 @@
 Asunto: Esta semana en RealTribu
 
 - Todos los planes para quedar · RealTribu — https://realtribu.com/planes/
-- Quedar para cena con desconocidos — https://realtribu.com/planes/desconocidos.html
-- Quedar para salir de fiesta — https://realtribu.com/planes/fiesta.html
+- Política de privacidad — https://realtribu.com/legal/privacy/
+- Condiciones de uso — https://realtribu.com/legal/terms/
 
 Cierre: enlace a https://realtribu.com
 

@@ -7,24 +7,24 @@
 
 - [es] Todos los planes para quedar · RealTribu: lo esencial en 30 segundos
 - [es] Todos los planes para quedar · RealTribu (paso a paso, sin rodeos)
-- [es] Guarda esto: Quedar para cena con desconocidos
-- [es] Antes de decidir, mira esto: Quedar para cena con desconocidos
-- [es] Lo que casi nadie te explica: Quedar para salir de fiesta
-- [es] Quedar para salir de fiesta: errores comunes y como evitarlos
-- [es] Quedar para brunch (paso a paso, sin rodeos)
-- [es] Si te pasa esto, lee: Quedar para brunch
-- [es] Antes de decidir, mira esto: Quedar para cenar
-- [es] Quedar para cenar: la version corta y clara
-- [es] Quedar para amigos de otros países: errores comunes y como evitarlos
-- [es] Quedar para amigos de otros países: lo esencial en 30 segundos
-- [es] Si te pasa esto, lee: Quedar para correr
-- [es] Guarda esto: Quedar para correr
-- [es] Quedar para pádel: la version corta y clara
-- [es] Lo que casi nadie te explica: Quedar para pádel
-- [es] Quedar para gimnasio: lo esencial en 30 segundos
-- [es] Quedar para gimnasio (paso a paso, sin rodeos)
-- [es] Guarda esto: Quedar para patinaje
-- [es] Antes de decidir, mira esto: Quedar para patinaje
+- [es] Guarda esto: Política de privacidad
+- [es] Antes de decidir, mira esto: Política de privacidad
+- [es] Lo que casi nadie te explica: Condiciones de uso
+- [es] Condiciones de uso: errores comunes y como evitarlos
+- [es] Quedar para cena con desconocidos (paso a paso, sin rodeos)
+- [es] Si te pasa esto, lee: Quedar para cena con desconocidos
+- [es] Antes de decidir, mira esto: Quedar para salir de fiesta
+- [es] Quedar para salir de fiesta: la version corta y clara
+- [es] Quedar para brunch: errores comunes y como evitarlos
+- [es] Quedar para brunch: lo esencial en 30 segundos
+- [es] Si te pasa esto, lee: Quedar para cenar
+- [es] Guarda esto: Quedar para cenar
+- [es] Quedar para amigos de otros países: la version corta y clara
+- [es] Lo que casi nadie te explica: Quedar para amigos de otros países
+- [es] Quedar para correr: lo esencial en 30 segundos
+- [es] Quedar para correr (paso a paso, sin rodeos)
+- [es] Guarda esto: Quedar para pádel
+- [es] Antes de decidir, mira esto: Quedar para pádel
 - [en] Every plan to meet people · RealTribu: the 30-second version
 - [en] Every plan to meet people · RealTribu (step by step, no fluff)
 - [en] Save this: Meet people for dinner with strangers

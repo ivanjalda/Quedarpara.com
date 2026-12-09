@@ -7,13 +7,13 @@ Confianza de los datos: **baja** (aun hay pocas ejecuciones: no tomar decisiones
 
 ## Candidatos a sustituir (10%% con menos utilidad)
 
-- **com_asistente_cobertura** (40.0 pts, 1 ejec.): utilidad baja frente al resto (40.0 puntos) → ajustar. Reemplazo sugerido: `com_respuestas_resenas` — Redacta respuestas a resenas recibidas para aprobar.
-- **cro_precios_coherencia** (40.0 pts, 1 ejec.): utilidad baja frente al resto (40.0 puntos) → ajustar. Reemplazo sugerido: `cro_prueba_ab_real` — Reparte variantes de titular y mide cual consigue mas altas con la analitica propia.
-- **datos_cambios_dia** (40.0 pts, 1 ejec.): utilidad baja frente al resto (40.0 puntos) → ajustar. Reemplazo sugerido: `datos_embudo_real` — Calcula el embudo visita-alta-premium cuando la analitica propia tenga datos.
-- **datos_idiomas** (40.0 pts, 1 ejec.): utilidad baja frente al resto (40.0 puntos) → ajustar. Reemplazo sugerido: `datos_competencia_precios` — Compara la estructura de planes con los competidores publicos.
-- **datos_kpi** (40.0 pts, 1 ejec.): utilidad baja frente al resto (40.0 puntos) → ajustar. Reemplazo sugerido: `seo_titulos_arreglo` — Reescribe y aplica titulos demasiado largos o cortos pasando la puerta de calidad.
-- **datos_presupuesto_minutos** (40.0 pts, 1 ejec.): utilidad baja frente al resto (40.0 puntos) → ajustar. Reemplazo sugerido: `seo_migas_schema` — Anade datos estructurados de migas de pan (BreadcrumbList) a las secciones con carpetas.
-- **datos_secretos** (40.0 pts, 1 ejec.): utilidad baja frente al resto (40.0 puntos) → ajustar. Reemplazo sugerido: `cumplimiento_cambios_normativa` — Vigila cambios en las normas oficiales que afectan al negocio.
+- **com_asistente_cobertura** (30.0 pts, 2 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `com_respuestas_resenas` — Redacta respuestas a resenas recibidas para aprobar.
+- **cro_precios_coherencia** (30.0 pts, 2 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `cro_prueba_ab_real` — Reparte variantes de titular y mide cual consigue mas altas con la analitica propia.
+- **datos_idiomas** (30.0 pts, 2 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `datos_embudo_real` — Calcula el embudo visita-alta-premium cuando la analitica propia tenga datos.
+- **datos_kpi** (30.0 pts, 2 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `datos_competencia_precios` — Compara la estructura de planes con los competidores publicos.
+- **datos_presupuesto_minutos** (30.0 pts, 2 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `seo_titulos_arreglo` — Reescribe y aplica titulos demasiado largos o cortos pasando la puerta de calidad.
+- **datos_secretos** (30.0 pts, 2 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `cumplimiento_cambios_normativa` — Vigila cambios en las normas oficiales que afectan al negocio.
+- **leg_frases_prohibidas** (30.0 pts, 2 ejec.): casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0) → sustituir o bajar a semanal. Reemplazo sugerido: `seo_migas_schema` — Anade datos estructurados de migas de pan (BreadcrumbList) a las secciones con carpetas.
 
 ## Motores nuevos para huecos
 

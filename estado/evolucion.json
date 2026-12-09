@@ -8,10 +8,10 @@
   "reemplazos": [
    {
     "motor": "com_asistente_cobertura",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "com_respuestas_resenas",
      "rol": "comunidad",
@@ -21,10 +21,10 @@
    },
    {
     "motor": "cro_precios_coherencia",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "cro_prueba_ab_real",
      "rol": "conversion",
@@ -33,11 +33,11 @@
     }
    },
    {
-    "motor": "datos_cambios_dia",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "motor": "datos_idiomas",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "datos_embudo_real",
      "rol": "datos",
@@ -46,11 +46,11 @@
     }
    },
    {
-    "motor": "datos_idiomas",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "motor": "datos_kpi",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "datos_competencia_precios",
      "rol": "datos",
@@ -59,11 +59,11 @@
     }
    },
    {
-    "motor": "datos_kpi",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "motor": "datos_presupuesto_minutos",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "seo_titulos_arreglo",
      "rol": "seo",
@@ -72,29 +72,29 @@
     }
    },
    {
-    "motor": "datos_presupuesto_minutos",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
-    "propuesta_reemplazo": {
-     "id": "seo_migas_schema",
-     "rol": "seo",
-     "ventas": true,
-     "desc": "Anade datos estructurados de migas de pan (BreadcrumbList) a las secciones con carpetas."
-    }
-   },
-   {
     "motor": "datos_secretos",
-    "puntos": 40.0,
-    "ejecuciones": 1,
-    "accion": "ajustar",
-    "motivo": "utilidad baja frente al resto (40.0 puntos)",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
     "propuesta_reemplazo": {
      "id": "cumplimiento_cambios_normativa",
      "rol": "cumplimiento",
      "ventas": false,
      "desc": "Vigila cambios en las normas oficiales que afectan al negocio."
+    }
+   },
+   {
+    "motor": "leg_frases_prohibidas",
+    "puntos": 30.0,
+    "ejecuciones": 2,
+    "accion": "sustituir o bajar a semanal",
+    "motivo": "casi nunca encuentra ni propone nada nuevo (productividad 0.0, novedad 0.0)",
+    "propuesta_reemplazo": {
+     "id": "seo_migas_schema",
+     "rol": "seo",
+     "ventas": true,
+     "desc": "Anade datos estructurados de migas de pan (BreadcrumbList) a las secciones con carpetas."
     }
    }
   ],

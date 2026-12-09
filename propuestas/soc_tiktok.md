@@ -9,6 +9,14 @@
   **Desarrollo:** 3 ideas clave de https://realtribu.com/planes/, una por plano.
   **Cierre:** Encuentra tu plan en realtribu.com
   **Enlace en bio/comentario:** https://realtribu.com/planes/?utm_source=tiktok&utm_medium=social&utm_campaign=guiones
+- [es] **Gancho (0-2 s):** Si te pasa esto, lee: Política de privacidad
+  **Desarrollo:** 3 ideas clave de https://realtribu.com/legal/privacy/, una por plano.
+  **Cierre:** Encuentra tu plan en realtribu.com
+  **Enlace en bio/comentario:** https://realtribu.com/legal/privacy/?utm_source=tiktok&utm_medium=social&utm_campaign=guiones
+- [es] **Gancho (0-2 s):** Lo que casi nadie te explica: Condiciones de uso
+  **Desarrollo:** 3 ideas clave de https://realtribu.com/legal/terms/, una por plano.
+  **Cierre:** Encuentra tu plan en realtribu.com
+  **Enlace en bio/comentario:** https://realtribu.com/legal/terms/?utm_source=tiktok&utm_medium=social&utm_campaign=guiones
 - [es] **Gancho (0-2 s):** Guarda esto: Quedar para cena con desconocidos
   **Desarrollo:** 3 ideas clave de https://realtribu.com/planes/desconocidos.html, una por plano.
   **Cierre:** Encuentra tu plan en realtribu.com
@@ -29,14 +37,6 @@
   **Desarrollo:** 3 ideas clave de https://realtribu.com/planes/amigosmundo.html, una por plano.
   **Cierre:** Encuentra tu plan en realtribu.com
   **Enlace en bio/comentario:** https://realtribu.com/planes/amigosmundo.html?utm_source=tiktok&utm_medium=social&utm_campaign=guiones
-- [es] **Gancho (0-2 s):** Lo que casi nadie te explica: Quedar para correr
-  **Desarrollo:** 3 ideas clave de https://realtribu.com/planes/correr.html, una por plano.
-  **Cierre:** Encuentra tu plan en realtribu.com
-  **Enlace en bio/comentario:** https://realtribu.com/planes/correr.html?utm_source=tiktok&utm_medium=social&utm_campaign=guiones
-- [es] **Gancho (0-2 s):** Guarda esto: Quedar para pádel
-  **Desarrollo:** 3 ideas clave de https://realtribu.com/planes/padel.html, una por plano.
-  **Cierre:** Encuentra tu plan en realtribu.com
-  **Enlace en bio/comentario:** https://realtribu.com/planes/padel.html?utm_source=tiktok&utm_medium=social&utm_campaign=guiones
 - [en] **Gancho (0-2 s):** Every plan to meet people · RealTribu: common mistakes and how to avoid them
   **Desarrollo:** 3 ideas clave de https://realtribu.com/planes/en/, una por plano.
   **Cierre:** Find your plan at realtribu.com

@@ -8,6 +8,12 @@
 - [es] Todos los planes para quedar · RealTribu
   Quedar para correr, salir de fiesta, cenar, ir al cine, hablar o conocer gente: 154 planes.
   https://realtribu.com/planes/?utm_source=telegram&utm_medium=social&utm_campaign=canal
+- [es] Política de privacidad
+  Qué datos guardamos en RealTribu, para qué y cómo borrarlos.
+  https://realtribu.com/legal/privacy/?utm_source=telegram&utm_medium=social&utm_campaign=canal
+- [es] Condiciones de uso
+  Las reglas para usar RealTribu.
+  https://realtribu.com/legal/terms/?utm_source=telegram&utm_medium=social&utm_campaign=canal
 - [es] Quedar para cena con desconocidos
   Encuentra gente para cena con desconocidos en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu.
   https://realtribu.com/planes/desconocidos.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
@@ -17,12 +23,6 @@
 - [es] Quedar para brunch
   Encuentra gente para brunch en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu.
   https://realtribu.com/planes/brunch.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
-- [es] Quedar para cenar
-  Encuentra gente para cenar en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu.
-  https://realtribu.com/planes/cenar.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
-- [es] Quedar para amigos de otros países
-  Encuentra gente para amigos de otros países en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu.
-  https://realtribu.com/planes/amigosmundo.html?utm_source=telegram&utm_medium=social&utm_campaign=canal
 - [en] Every plan to meet people · RealTribu
   Meet people to go running, party, have dinner, go to the cinema, talk or date: 154 plans.
   https://realtribu.com/planes/en/?utm_source=telegram&utm_medium=social&utm_campaign=canal

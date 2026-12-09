@@ -7,9 +7,9 @@
 
 1. Dia 0 — Bienvenida: que es RealTribu y el primer paso. Enlace: https://realtribu.com
 2. Dia 2 — Ayuda concreta: Todos los planes para quedar · RealTribu (https://realtribu.com/planes/)
-3. Dia 4 — Ayuda concreta: Quedar para cena con desconocidos (https://realtribu.com/planes/desconocidos.html)
-4. Dia 6 — Ayuda concreta: Quedar para salir de fiesta (https://realtribu.com/planes/fiesta.html)
-5. Dia 8 — Ayuda concreta: Quedar para brunch (https://realtribu.com/planes/brunch.html)
+3. Dia 4 — Ayuda concreta: Política de privacidad (https://realtribu.com/legal/privacy/)
+4. Dia 6 — Ayuda concreta: Condiciones de uso (https://realtribu.com/legal/terms/)
+5. Dia 8 — Ayuda concreta: Quedar para cena con desconocidos (https://realtribu.com/planes/desconocidos.html)
 5. Dia 10 — Invitacion a Premium: que incluye, [precio vigente], como cancelar. Sin presion.
 
 — Ascua, Email y retencion de RealTribu

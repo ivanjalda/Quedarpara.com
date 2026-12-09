@@ -10,6 +10,16 @@
   **Palabras clave:** planes, quedar, realtribu, correr, salir
   **Enlace:** https://realtribu.com/planes/?utm_source=pinterest&utm_medium=social&utm_campaign=pines
   **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres
+- [es] **Titulo:** Política de privacidad
+  **Descripcion:** Qué datos guardamos en RealTribu, para qué y cómo borrarlos. Encuentra tu plan en realtribu.com
+  **Palabras clave:** política, privacidad, datos, guardamos, realtribu
+  **Enlace:** https://realtribu.com/legal/privacy/?utm_source=pinterest&utm_medium=social&utm_campaign=pines
+  **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres
+- [es] **Titulo:** Condiciones de uso
+  **Descripcion:** Las reglas para usar RealTribu. Encuentra tu plan en realtribu.com
+  **Palabras clave:** condiciones, reglas, usar, realtribu
+  **Enlace:** https://realtribu.com/legal/terms/?utm_source=pinterest&utm_medium=social&utm_campaign=pines
+  **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres
 - [es] **Titulo:** Quedar para cena con desconocidos
   **Descripcion:** Encuentra gente para cena con desconocidos en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu. Encuentra tu plan en realtribu.com
   **Palabras clave:** cena, desconocidos, gente, gratis, quedar
@@ -34,16 +44,6 @@
   **Descripcion:** Encuentra gente para amigos de otros países en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu. Encuentra tu plan en realtribu.com
   **Palabras clave:** amigos, países, gente, gratis, quedar
   **Enlace:** https://realtribu.com/planes/amigosmundo.html?utm_source=pinterest&utm_medium=social&utm_campaign=pines
-  **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres
-- [es] **Titulo:** Quedar para correr
-  **Descripcion:** Encuentra gente para correr en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu. Encuentra tu plan en realtribu.com
-  **Palabras clave:** correr, gente, gratis, quedar, encuentra
-  **Enlace:** https://realtribu.com/planes/correr.html?utm_source=pinterest&utm_medium=social&utm_campaign=pines
-  **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres
-- [es] **Titulo:** Quedar para pádel
-  **Descripcion:** Encuentra gente para pádel en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu. Encuentra tu plan en realtribu.com
-  **Palabras clave:** pádel, gente, gratis, quedar, encuentra
-  **Enlace:** https://realtribu.com/planes/padel.html?utm_source=pinterest&utm_medium=social&utm_campaign=pines
   **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres
 - [en] **Titulo:** Every plan to meet people · RealTribu
   **Descripcion:** Meet people to go running, party, have dinner, go to the cinema, talk or date: 154 plans. Find your plan at realtribu.com

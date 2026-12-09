@@ -16,6 +16,26 @@
    },
    {
     "idioma": "es",
+    "pregunta": "¿Como funciona política de privacidad?",
+    "pagina": "https://realtribu.com/legal/privacy/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con política de privacidad?",
+    "pagina": "https://realtribu.com/legal/privacy/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona condiciones de uso?",
+    "pagina": "https://realtribu.com/legal/terms/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con condiciones de uso?",
+    "pagina": "https://realtribu.com/legal/terms/"
+   },
+   {
+    "idioma": "es",
     "pregunta": "¿Como funciona quedar para cena con desconocidos?",
     "pagina": "https://realtribu.com/planes/desconocidos.html"
    },
@@ -103,26 +123,6 @@
     "idioma": "es",
     "pregunta": "¿Que errores evitar con quedar para patinaje?",
     "pagina": "https://realtribu.com/planes/patinaje.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Como funciona quedar para conciertos?",
-    "pagina": "https://realtribu.com/planes/conciertos.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con quedar para conciertos?",
-    "pagina": "https://realtribu.com/planes/conciertos.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Como funciona quedar para cine?",
-    "pagina": "https://realtribu.com/planes/cine.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con quedar para cine?",
-    "pagina": "https://realtribu.com/planes/cine.html"
    },
    {
     "idioma": "en",

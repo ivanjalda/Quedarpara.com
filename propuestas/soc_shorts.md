@@ -8,6 +8,12 @@
 - [es] **Titulo:** Todos los planes para quedar · RealTribu | RealTribu
   **Descripcion:** Quedar para correr, salir de fiesta, cenar, ir al cine, hablar o conocer gente: 154 planes. https://realtribu.com/planes/?utm_source=youtube&utm_medium=social&utm_campaign=shorts
   **Formato:** short vertical de menos de 45 s con titulo claro y logo
+- [es] **Titulo:** Política de privacidad | RealTribu
+  **Descripcion:** Qué datos guardamos en RealTribu, para qué y cómo borrarlos. https://realtribu.com/legal/privacy/?utm_source=youtube&utm_medium=social&utm_campaign=shorts
+  **Formato:** short vertical de menos de 45 s con titulo claro y logo
+- [es] **Titulo:** Condiciones de uso | RealTribu
+  **Descripcion:** Las reglas para usar RealTribu. https://realtribu.com/legal/terms/?utm_source=youtube&utm_medium=social&utm_campaign=shorts
+  **Formato:** short vertical de menos de 45 s con titulo claro y logo
 - [es] **Titulo:** Quedar para cena con desconocidos | RealTribu
   **Descripcion:** Encuentra gente para cena con desconocidos en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu. https://realtribu.com/planes/desconocidos.html?utm_source=youtube&utm_medium=social&utm_campaign=shorts
   **Formato:** short vertical de menos de 45 s con titulo claro y logo
@@ -22,12 +28,6 @@
   **Formato:** short vertical de menos de 45 s con titulo claro y logo
 - [es] **Titulo:** Quedar para amigos de otros países | RealTribu
   **Descripcion:** Encuentra gente para amigos de otros países en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu. https://realtribu.com/planes/amigosmundo.html?utm_source=youtube&utm_medium=social&utm_campaign=shorts
-  **Formato:** short vertical de menos de 45 s con titulo claro y logo
-- [es] **Titulo:** Quedar para correr | RealTribu
-  **Descripcion:** Encuentra gente para correr en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu. https://realtribu.com/planes/correr.html?utm_source=youtube&utm_medium=social&utm_campaign=shorts
-  **Formato:** short vertical de menos de 45 s con titulo claro y logo
-- [es] **Titulo:** Quedar para pádel | RealTribu
-  **Descripcion:** Encuentra gente para pádel en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu. https://realtribu.com/planes/padel.html?utm_source=youtube&utm_medium=social&utm_campaign=shorts
   **Formato:** short vertical de menos de 45 s con titulo claro y logo
 - [en] **Titulo:** Every plan to meet people · RealTribu | RealTribu
   **Descripcion:** Meet people to go running, party, have dinner, go to the cinema, talk or date: 154 plans. https://realtribu.com/planes/en/?utm_source=youtube&utm_medium=social&utm_campaign=shorts

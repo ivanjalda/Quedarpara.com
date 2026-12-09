@@ -8,6 +8,12 @@
 - [es] https://realtribu.com/planes/
   - H1: Todos los planes para quedar: lo que necesitas saber | ¿Todos los planes para quedar? Empieza aqui | Todos los planes para quedar, paso a paso
   - Botones: Empieza gratis | Ver la guia
+- [es] https://realtribu.com/legal/privacy/
+  - H1: Política de privacidad: lo que necesitas saber | ¿Política de privacidad? Empieza aqui | Política de privacidad, paso a paso
+  - Botones: Empieza gratis | Ver la guia
+- [es] https://realtribu.com/legal/terms/
+  - H1: Condiciones de uso: lo que necesitas saber | ¿Condiciones de uso? Empieza aqui | Condiciones de uso, paso a paso
+  - Botones: Empieza gratis | Ver la guia
 - [es] https://realtribu.com/planes/desconocidos.html
   - H1: Quedar para cena con desconocidos: lo que necesitas saber | ¿Quedar para cena con desconocidos? Empieza aqui | Quedar para cena con desconocidos, paso a paso
   - Botones: Empieza gratis | Ver la guia
@@ -22,12 +28,6 @@
   - Botones: Empieza gratis | Ver la guia
 - [es] https://realtribu.com/planes/amigosmundo.html
   - H1: Quedar para amigos de otros países: lo que necesitas saber | ¿Quedar para amigos de otros países? Empieza aqui | Quedar para amigos de otros países, paso a paso
-  - Botones: Empieza gratis | Ver la guia
-- [es] https://realtribu.com/planes/correr.html
-  - H1: Quedar para correr: lo que necesitas saber | ¿Quedar para correr? Empieza aqui | Quedar para correr, paso a paso
-  - Botones: Empieza gratis | Ver la guia
-- [es] https://realtribu.com/planes/padel.html
-  - H1: Quedar para pádel: lo que necesitas saber | ¿Quedar para pádel? Empieza aqui | Quedar para pádel, paso a paso
   - Botones: Empieza gratis | Ver la guia
 - [en] https://realtribu.com/planes/en/
   - H1: Every plan to meet people: lo que necesitas saber | Every plan to meet people? Start here | Every plan to meet people, step by step

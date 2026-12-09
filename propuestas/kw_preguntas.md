@@ -5,6 +5,10 @@
 
 - [es] ¿Como funciona todos los planes para quedar · realtribu? → anadir a https://realtribu.com/planes/
 - [es] ¿Que errores evitar con todos los planes para quedar · realtribu? → anadir a https://realtribu.com/planes/
+- [es] ¿Como funciona política de privacidad? → anadir a https://realtribu.com/legal/privacy/
+- [es] ¿Que errores evitar con política de privacidad? → anadir a https://realtribu.com/legal/privacy/
+- [es] ¿Como funciona condiciones de uso? → anadir a https://realtribu.com/legal/terms/
+- [es] ¿Que errores evitar con condiciones de uso? → anadir a https://realtribu.com/legal/terms/
 - [es] ¿Como funciona quedar para cena con desconocidos? → anadir a https://realtribu.com/planes/desconocidos.html
 - [es] ¿Que errores evitar con quedar para cena con desconocidos? → anadir a https://realtribu.com/planes/desconocidos.html
 - [es] ¿Como funciona quedar para salir de fiesta? → anadir a https://realtribu.com/planes/fiesta.html
@@ -23,10 +27,6 @@
 - [es] ¿Que errores evitar con quedar para gimnasio? → anadir a https://realtribu.com/planes/gimnasio.html
 - [es] ¿Como funciona quedar para patinaje? → anadir a https://realtribu.com/planes/patinaje.html
 - [es] ¿Que errores evitar con quedar para patinaje? → anadir a https://realtribu.com/planes/patinaje.html
-- [es] ¿Como funciona quedar para conciertos? → anadir a https://realtribu.com/planes/conciertos.html
-- [es] ¿Que errores evitar con quedar para conciertos? → anadir a https://realtribu.com/planes/conciertos.html
-- [es] ¿Como funciona quedar para cine? → anadir a https://realtribu.com/planes/cine.html
-- [es] ¿Que errores evitar con quedar para cine? → anadir a https://realtribu.com/planes/cine.html
 - [en] How does every plan to meet people · realtribu work? → anadir a https://realtribu.com/planes/en/
 - [en] What mistakes should you avoid with every plan to meet people · realtribu? → anadir a https://realtribu.com/planes/en/
 - [en] How does meet people for dinner with strangers work? → anadir a https://realtribu.com/planes/en/desconocidos.html
