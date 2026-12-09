@@ -337,6 +337,13 @@ def main():
 
     urls = [BASE, BASE + "index.html?lang=en"] + [BASE + rutas(None, l) for l in ("es", "en")] + \
            [BASE + rutas(k, l) for l in ("es", "en") for k in PLANES]
+    # Páginas fijas que también deben estar en el mapa: aviso legal y guías/ciudades ya publicadas.
+    import glob
+    urls += [BASE + "legal/", BASE + "en/legal/"]
+    for carpeta in ("ciudades", "guias"):
+        for ruta in sorted(glob.glob(carpeta + "/**/*.html", recursive=True)):
+            ruta = ruta.replace(os.sep, "/")
+            urls.append(BASE + (ruta[:-len("index.html")] if ruta.endswith("index.html") else ruta))
     with open("sitemap.xml", "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for u in urls:
