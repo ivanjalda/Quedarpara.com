@@ -18,5 +18,15 @@
   "hora": "17",
   "pregunta": "no",
   "metricas": {}
+ },
+ {
+  "id": "2026-12-10-desconocidos",
+  "fecha": "2026-12-10",
+  "plan": "desconocidos",
+  "gancho": "empieza",
+  "formato": "video",
+  "hora": "20",
+  "pregunta": "no",
+  "metricas": {}
  }
 ]
