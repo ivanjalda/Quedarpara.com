@@ -1,0 +1,110 @@
+{
+ "fecha": "2026-12-10",
+ "experimentos": [
+  {
+   "pagina": "index.html",
+   "idioma": "es",
+   "variantes_h1": [
+    "¿Para qué quieres quedar hoy?",
+    "¿Para qué quieres quedar hoy?: empieza gratis hoy",
+    "¿Listo para quieres? Pruebalo sin coste"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "ciudades/index.html",
+   "idioma": "es",
+   "variantes_h1": [
+    "Conocer gente en tu ciudad",
+    "Conocer gente en tu ciudad: empieza gratis hoy",
+    "¿Listo para conocer? Pruebalo sin coste"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "ciudades/en/index.html",
+   "idioma": "en",
+   "variantes_h1": [
+    "Make friends in your city",
+    "Make friends in your city: start free today",
+    "Ready to make? Try it at no cost"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "planes/index.html",
+   "idioma": "es",
+   "variantes_h1": [
+    "Todos los planes para quedar",
+    "Todos los planes para quedar: empieza gratis hoy",
+    "¿Listo para planes? Pruebalo sin coste"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "planes/en/index.html",
+   "idioma": "en",
+   "variantes_h1": [
+    "Every plan to meet people",
+    "Every plan to meet people: start free today",
+    "Ready to every? Try it at no cost"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "legal/privacy/index.html",
+   "idioma": "es",
+   "variantes_h1": [
+    "Política de privacidad",
+    "Política de privacidad: empieza gratis hoy",
+    "¿Listo para política? Pruebalo sin coste"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "legal/terms/index.html",
+   "idioma": "es",
+   "variantes_h1": [
+    "Condiciones de uso",
+    "Condiciones de uso: empieza gratis hoy",
+    "¿Listo para condiciones? Pruebalo sin coste"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "planes/desconocidos.html",
+   "idioma": "es",
+   "variantes_h1": [
+    "Quedar para cena con desconocidos",
+    "Quedar para cena con desconocidos: empieza gratis hoy",
+    "¿Listo para quedar? Pruebalo sin coste"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  }
+ ],
+ "nota": "Plan de pruebas; nada se aplica sin revision. Eventos: window.c16.evento (analitica propia)."
+}

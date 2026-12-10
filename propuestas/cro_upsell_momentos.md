@@ -1,0 +1,13 @@
+# Momentos para ofrecer el plan de pago
+
+> Motor `cro_upsell_momentos` · RealTribu · 2026-12-10
+> Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
+
+| Momento | Paginas | Con oferta | Cobertura |
+|---|---|---|---|
+| Tras elegir un plan gratuito (Deportes) | 18 | 18 | 100 % |
+| Paginas de ciudad | 83 | 81 | 97 % |
+| Guias de seguridad y amistad | 10 | 8 | 80 % |
+| Planes Premium (no adultos) | 10 | 10 | 100 % |
+
+— Brasa, Jefe de conversion de RealTribu

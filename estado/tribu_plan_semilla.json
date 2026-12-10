@@ -1,0 +1,27 @@
+{
+ "motor": "tribu_plan_semilla",
+ "firma": "— Tribu, Especialista en quedadas de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "ciudades": [
+   "Madrid",
+   "Barcelona",
+   "Valencia",
+   "Sevilla",
+   "Málaga",
+   "Bilbao",
+   "Miami",
+   "Los Angeles",
+   "Chicago",
+   "Houston"
+  ],
+  "planes_gratis_usados": [
+   "correr",
+   "caminar",
+   "bici",
+   "yoga",
+   "futbol",
+   "padel"
+  ]
+ }
+}

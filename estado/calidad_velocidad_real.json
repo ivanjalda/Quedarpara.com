@@ -1,0 +1,22 @@
+{
+ "motor": "calidad_velocidad_real",
+ "firma": "— Leña, Calidad tecnica de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "paginas": {
+   "https://realtribu.com/": {
+    "fecha": "2026-12-10",
+    "error": "HTTP 429"
+   },
+   "https://realtribu.com/ciudades/": {
+    "fecha": "2026-12-10",
+    "error": "HTTP 429"
+   },
+   "https://realtribu.com/planes/": {
+    "fecha": "2026-12-10",
+    "error": "HTTP 429"
+   }
+  },
+  "bajo_70": []
+ }
+}

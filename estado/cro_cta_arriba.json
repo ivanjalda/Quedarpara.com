@@ -1,0 +1,78 @@
+{
+ "motor": "cro_cta_arriba",
+ "firma": "— Brasa, Jefe de conversion de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "revisadas": 393,
+  "sin_cta": 4,
+  "cta_tarde": 306,
+  "ejemplos_tarde": [
+   [
+    98,
+    "legal/terms/index.html"
+   ],
+   [
+    98,
+    "legal/privacy/index.html"
+   ],
+   [
+    98,
+    "en/legal/terms/index.html"
+   ],
+   [
+    98,
+    "en/legal/privacy/index.html"
+   ],
+   [
+    97,
+    "legal/cookies/index.html"
+   ],
+   [
+    97,
+    "en/legal/cookies/index.html"
+   ],
+   [
+    91,
+    "legal/index.html"
+   ],
+   [
+    91,
+    "en/legal/index.html"
+   ],
+   [
+    72,
+    "planes/en/cuidarmascotas.html"
+   ],
+   [
+    71,
+    "planes/primerizos.html"
+   ],
+   [
+    71,
+    "planes/en/primerizos.html"
+   ],
+   [
+    71,
+    "planes/en/playaperros.html"
+   ],
+   [
+    71,
+    "planes/en/perros.html"
+   ],
+   [
+    71,
+    "planes/en/ninos.html"
+   ],
+   [
+    71,
+    "planes/en/cumples.html"
+   ]
+  ],
+  "ejemplos_sin": [
+   "ciudades/en/index.html",
+   "ciudades/index.html",
+   "guias/en/index.html",
+   "guias/index.html"
+  ]
+ }
+}

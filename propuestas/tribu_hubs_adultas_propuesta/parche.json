@@ -1,0 +1,466 @@
+{
+ "fecha": "2026-12-10",
+ "regla": "quitar de portadas y centros los enlaces a categorias para adultos; la seccion sigue existiendo y accesible desde su propia pagina",
+ "archivos": [
+  {
+   "archivo": "ciudades/atlanta.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/austin.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/barcelona.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/bilbao.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/boston.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/chicago.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/dallas.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/denver.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/en/atlanta.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/austin.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/barcelona.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/bilbao.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/boston.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/chicago.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/dallas.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/denver.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/fort-lauderdale.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/houston.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/las-vegas.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/los-angeles.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/madrid.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/malaga.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/miami.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/new-york.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/orlando.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/philadelphia.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/phoenix.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/san-antonio.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/san-diego.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/san-francisco.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/seattle.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/sevilla.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/tampa.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/valencia.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/en/washington-dc.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../../planes/en/cita.html\">Date<small>Dating 18+</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "ciudades/fort-lauderdale.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/houston.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/las-vegas.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/los-angeles.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/madrid.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/malaga.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/miami.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/new-york.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/orlando.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/philadelphia.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/phoenix.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/san-antonio.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/san-diego.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/san-francisco.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/seattle.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/sevilla.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/tampa.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/valencia.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "ciudades/washington-dc.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"../planes/cita.html\">Cita<small>Citas +18</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": [
+    "citas"
+   ]
+  },
+  {
+   "archivo": "planes/en/index.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"/planes/en/banonocturno.html\">🌊 Night swim<small>Join free</small></a>",
+    "<a class=\"card\" href=\"/planes/en/cita.html\">🌹 Date<small>Join free</small></a>",
+    "<a class=\"card\" href=\"/planes/en/citasgrupo.html\">🥂 Group dates<small>Join free</small></a>",
+    "<a class=\"card\" href=\"/planes/en/speeddating.html\">⏱️ Speed dating<small>Join free</small></a>",
+    "<a class=\"card\" href=\"/planes/en/trios.html\">💋 Threesomes<small>Join free</small></a>",
+    "<a class=\"card\" href=\"/planes/en/swinger.html\">💞 Swinging<small>Join free</small></a>",
+    "<a class=\"card\" href=\"/planes/en/sexogrupo.html\">🔥 Group sex<small>Join free</small></a>",
+    "<a class=\"card\" href=\"/planes/en/liberal.html\">🥂 Swinger parties<small>Join free</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  },
+  {
+   "archivo": "planes/index.html",
+   "quitar_enlaces": [
+    "<a class=\"card\" href=\"/planes/banonocturno.html\">🌊 Baño nocturno<small>Únete gratis</small></a>",
+    "<a class=\"card\" href=\"/planes/cita.html\">🌹 Cita<small>Únete gratis</small></a>",
+    "<a class=\"card\" href=\"/planes/citasgrupo.html\">🥂 Citas en grupo<small>Únete gratis</small></a>",
+    "<a class=\"card\" href=\"/planes/speeddating.html\">⏱️ Speed dating<small>Únete gratis</small></a>",
+    "<a class=\"card\" href=\"/planes/trios.html\">💋 Tríos<small>Únete gratis</small></a>",
+    "<a class=\"card\" href=\"/planes/swinger.html\">💞 Intercambio de parejas<small>Únete gratis</small></a>",
+    "<a class=\"card\" href=\"/planes/sexogrupo.html\">🔥 Sexo en grupo<small>Únete gratis</small></a>",
+    "<a class=\"card\" href=\"/planes/liberal.html\">🥂 Fiestas liberales<small>Únete gratis</small></a>"
+   ],
+   "palabras_en_titulo_o_descripcion": []
+  }
+ ]
+}

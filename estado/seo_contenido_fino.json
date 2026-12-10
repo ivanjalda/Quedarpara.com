@@ -1,0 +1,95 @@
+{
+ "motor": "seo_contenido_fino",
+ "firma": "— Mapa, Jefa de SEO local de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "finas": 313,
+  "por_carpeta": {
+   "guias": 2,
+   "planes": 255,
+   "ciudades": 56
+  },
+  "peores": [
+   [
+    "guias/index.html",
+    139
+   ],
+   [
+    "guias/en/index.html",
+    144
+   ],
+   [
+    "planes/en/parque.html",
+    144
+   ],
+   [
+    "ciudades/index.html",
+    146
+   ],
+   [
+    "planes/cumples.html",
+    147
+   ],
+   [
+    "planes/meditacion.html",
+    147
+   ],
+   [
+    "planes/parque.html",
+    147
+   ],
+   [
+    "planes/primerizos.html",
+    147
+   ],
+   [
+    "ciudades/en/index.html",
+    148
+   ],
+   [
+    "planes/en/cuidarmascotas.html",
+    149
+   ],
+   [
+    "planes/en/cumples.html",
+    149
+   ],
+   [
+    "planes/en/gatos.html",
+    149
+   ],
+   [
+    "planes/en/meditacion.html",
+    149
+   ],
+   [
+    "planes/en/perros.html",
+    149
+   ],
+   [
+    "planes/en/playaperros.html",
+    149
+   ],
+   [
+    "planes/en/primerizos.html",
+    149
+   ],
+   [
+    "planes/perros.html",
+    150
+   ],
+   [
+    "planes/mindfulness.html",
+    152
+   ],
+   [
+    "planes/ninos.html",
+    152
+   ],
+   [
+    "planes/en/crucero.html",
+    154
+   ]
+  ]
+ }
+}

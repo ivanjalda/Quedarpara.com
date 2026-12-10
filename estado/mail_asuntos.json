@@ -1,9 +1,13 @@
 {
  "motor": "mail_asuntos",
  "firma": "— Ascua, Email y retencion de RealTribu",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
   "asuntos": [
+   {
+    "idioma": "es",
+    "asunto": "Conocer gente en tu ciudad: lo que debes saber"
+   },
    {
     "idioma": "es",
     "asunto": "Todos los planes para quedar · RealTribu: lo que debes saber"
@@ -41,8 +45,8 @@
     "asunto": "Quedar para correr: lo que debes saber"
    },
    {
-    "idioma": "es",
-    "asunto": "Quedar para pádel: lo que debes saber"
+    "idioma": "en",
+    "asunto": "Meet new people in your city: what you need to know"
    },
    {
     "idioma": "en",
@@ -79,10 +83,6 @@
    {
     "idioma": "en",
     "asunto": "Meet people for gym: what you need to know"
-   },
-   {
-    "idioma": "en",
-    "asunto": "Meet people for skating: what you need to know"
    }
   ]
  }

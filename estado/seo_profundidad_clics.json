@@ -1,0 +1,16 @@
+{
+ "motor": "seo_profundidad_clics",
+ "firma": "— Mapa, Jefa de SEO local de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "distribucion": {
+   "0": 2,
+   "1": 7,
+   "2": 192,
+   "3": 239
+  },
+  "mas_de_3_clics": 0,
+  "sin_camino": 0,
+  "ejemplos": []
+ }
+}

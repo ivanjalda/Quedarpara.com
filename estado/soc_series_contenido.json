@@ -1,0 +1,33 @@
+{
+ "motor": "soc_series_contenido",
+ "firma": "— Humo, Redes sociales de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "series": [
+   {
+    "serie": "Serie «Planes»",
+    "dia": "lunes",
+    "formato": "video vertical 20 s",
+    "origen": "280 paginas en /planes/",
+    "pagina_ejemplo": "planes/acampada.html",
+    "gancho": "Quedar para acampada: lo esencial en 30 segundos"
+   },
+   {
+    "serie": "Serie «Ciudades»",
+    "dia": "miercoles",
+    "formato": "carrusel 6 laminas",
+    "origen": "81 paginas en /ciudades/",
+    "pagina_ejemplo": "ciudades/en/atlanta.html",
+    "gancho": "Guarda esto: Make friends in Atlanta"
+   },
+   {
+    "serie": "Serie «Guias»",
+    "dia": "viernes",
+    "formato": "pin vertical",
+    "origen": "8 paginas en /guias/",
+    "pagina_ejemplo": "guias/amigos-ciudad-nueva.html",
+    "gancho": "Lo que casi nadie te explica: Cómo hacer amigos en una ciudad nueva"
+   }
+  ]
+ }
+}

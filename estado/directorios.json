@@ -1,0 +1,39 @@
+{
+ "directorios": {
+  "Product Hunt": {
+   "estado": "pendiente",
+   "url": "https://www.producthunt.com/",
+   "nota": "lanzamiento gratuito; preparar imagenes y primer comentario"
+  },
+  "AlternativeTo": {
+   "estado": "pendiente",
+   "url": "https://alternativeto.net/",
+   "nota": "alta gratuita como alternativa a Meetup y Bumble BFF"
+  },
+  "SaaSHub": {
+   "estado": "pendiente",
+   "url": "https://www.saashub.com/",
+   "nota": "alta gratuita"
+  },
+  "BetaList": {
+   "estado": "pendiente",
+   "url": "https://betalist.com/",
+   "nota": "revisar si la alta basica es gratuita"
+  },
+  "Indie Hackers": {
+   "estado": "pendiente",
+   "url": "https://www.indiehackers.com/",
+   "nota": "ficha de producto gratuita"
+  },
+  "Crunchbase": {
+   "estado": "pendiente",
+   "url": "https://www.crunchbase.com/",
+   "nota": "perfil de empresa gratuito"
+  },
+  "Reddit r/makefriends": {
+   "estado": "pendiente",
+   "url": "https://www.reddit.com/r/makefriends/",
+   "nota": "leer las normas antes; solo aportar, sin enlaces de promocion en el primer mensaje"
+  }
+ }
+}

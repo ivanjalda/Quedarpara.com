@@ -1,0 +1,214 @@
+{
+ "piezas": {
+  "instagram|es|https://realtribu.com/ciudades/": {
+   "primera_vez": "2026-12-10",
+   "canal": "instagram",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/ciudades/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Conocer gente en tu ciudad: lo esencial en 30 segundos"
+  },
+  "tiktok|en|https://realtribu.com/planes/en/": {
+   "primera_vez": "2026-12-10",
+   "canal": "tiktok",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Every plan to meet people · RealTribu: the 30-second version"
+  },
+  "pinterest|es|https://realtribu.com/planes/cenar.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "pinterest",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/cenar.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Lo que casi nadie te explica: Quedar para cenar"
+  },
+  "facebook|en|https://realtribu.com/planes/en/padel.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "facebook",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/padel.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "What most people never explain: Meet people for padel"
+  },
+  "youtube_shorts|es|https://realtribu.com/planes/cine.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/cine.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Antes de decidir, mira esto: Quedar para cine"
+  },
+  "telegram|en|https://realtribu.com/planes/en/tandem.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/tandem.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Before you decide, check this: Meet people for online language tandem"
+  },
+  "instagram|es|https://realtribu.com/planes/playa.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "instagram",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/playa.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Si te pasa esto, lee: Quedar para día de playa"
+  },
+  "tiktok|en|https://realtribu.com/ciudades/en/las-vegas.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "tiktok",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/las-vegas.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "If this is you, read: Meet people in Las Vegas"
+  },
+  "pinterest|es|https://realtribu.com/planes/voley.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "pinterest",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/voley.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Quedar para vóley playa: lo esencial en 30 segundos"
+  },
+  "facebook|en|https://realtribu.com/ciudades/en/austin.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "facebook",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/austin.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Meet people in Austin: the 30-second version"
+  },
+  "youtube_shorts|es|https://realtribu.com/planes/pilates.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/pilates.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Lo que casi nadie te explica: Quedar para pilates"
+  },
+  "telegram|en|https://realtribu.com/ciudades/en/philadelphia.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/philadelphia.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "What most people never explain: Meet people in Philadelphia"
+  },
+  "instagram|es|https://realtribu.com/legal/privacy/": {
+   "primera_vez": "2026-12-10",
+   "canal": "instagram",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/legal/privacy/?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Antes de decidir, mira esto: Política de privacidad"
+  },
+  "tiktok|en|https://realtribu.com/planes/en/fiesta.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "tiktok",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/fiesta.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Before you decide, check this: Meet people for partying"
+  },
+  "pinterest|es|https://realtribu.com/planes/correr.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "pinterest",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/correr.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Si te pasa esto, lee: Quedar para correr"
+  },
+  "facebook|en|https://realtribu.com/planes/en/patinaje.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "facebook",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/patinaje.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "If this is you, read: Meet people for skating"
+  },
+  "youtube_shorts|es|https://realtribu.com/planes/conocer.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/conocer.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Quedar para conocer gente: lo esencial en 30 segundos"
+  },
+  "telegram|en|https://realtribu.com/planes/en/soledad.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/soledad.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Meet people for loneliness: the 30-second version"
+  },
+  "instagram|es|https://realtribu.com/planes/yoga.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "instagram",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/yoga.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Lo que casi nadie te explica: Quedar para yoga al aire libre"
+  },
+  "tiktok|en|https://realtribu.com/ciudades/en/san-antonio.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "tiktok",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/san-antonio.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "What most people never explain: Meet people in San Antonio"
+  },
+  "pinterest|es|https://realtribu.com/planes/boxeo.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "pinterest",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/boxeo.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Antes de decidir, mira esto: Quedar para boxeo"
+  },
+  "facebook|en|https://realtribu.com/ciudades/en/chicago.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "facebook",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/chicago.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Before you decide, check this: Meet people in Chicago"
+  },
+  "youtube_shorts|es|https://realtribu.com/planes/tenis.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/tenis.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Si te pasa esto, lee: Quedar para tenis"
+  },
+  "telegram|en|https://realtribu.com/ciudades/en/seattle.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/seattle.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "If this is you, read: Meet people in Seattle"
+  },
+  "instagram|es|https://realtribu.com/planes/desconocidos.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "instagram",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/desconocidos.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Quedar para cena con desconocidos: lo esencial en 30 segundos"
+  },
+  "tiktok|en|https://realtribu.com/planes/en/cenar.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "tiktok",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/cenar.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Meet people for dinner: the 30-second version"
+  },
+  "pinterest|es|https://realtribu.com/planes/gimnasio.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "pinterest",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/gimnasio.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Lo que casi nadie te explica: Quedar para gimnasio"
+  },
+  "facebook|en|https://realtribu.com/planes/en/cine.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "facebook",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/cine.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "What most people never explain: Meet people for cinema"
+  },
+  "youtube_shorts|es|https://realtribu.com/planes/tandem.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/tandem.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Antes de decidir, mira esto: Quedar para tándem de idiomas online"
+  },
+  "telegram|en|https://realtribu.com/ciudades/en/san-diego.html": {
+   "primera_vez": "2026-12-10",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/san-diego.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Before you decide, check this: Meet people in San Diego"
+  }
+ }
+}

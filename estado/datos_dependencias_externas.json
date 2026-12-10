@@ -1,0 +1,25 @@
+{
+ "motor": "datos_dependencias_externas",
+ "firma": "— Guardia, Seguridad y legal de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "servidores": 2,
+  "sensibles": [
+   "fonts.googleapis.com"
+  ],
+  "lista": [
+   [
+    "fonts.googleapis.com",
+    "fuentes",
+    2,
+    "link"
+   ],
+   [
+    "www.gstatic.com",
+    "otro",
+    2,
+    "script"
+   ]
+  ]
+ }
+}

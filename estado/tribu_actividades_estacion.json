@@ -1,0 +1,24 @@
+{
+ "motor": "tribu_actividades_estacion",
+ "firma": "— Tribu, Especialista en quedadas de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "meses": [
+   [
+    12,
+    "nieve, esqui, patinaje, cenar, cine, juegosmesa",
+    "brunch, senderismo, acampada, barbacoa, nadar, correr, bici"
+   ],
+   [
+    1,
+    "nieve, esqui, patinaje, cenar, correr, caminar, yoga",
+    "acampada, barbacoa, playa, surf, nadar, bici"
+   ],
+   [
+    2,
+    "nieve, esqui, patinaje, erasmus, cine, juegosmesa",
+    "acampada, barbacoa, playa, surf, nadar"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "motor": "tribu_ciudades_duplicado",
+ "firma": "— Mapa, Jefa de SEO local de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "ciudades": 27,
+  "parecido_medio": 0.9,
+  "parejas_sobre_90": 117
+ }
+}

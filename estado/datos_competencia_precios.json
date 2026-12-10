@@ -1,0 +1,36 @@
+{
+ "motor": "datos_competencia_precios",
+ "firma": "— Llama, Datos y fiabilidad de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "fecha": "2026-12-10",
+  "resultados": [
+   {
+    "competidor": "Meetup",
+    "url": "https://www.meetup.com/meetup-pro/",
+    "estado": "leido",
+    "precios": [
+     "€150.00"
+    ]
+   },
+   {
+    "competidor": "Bumble BFF",
+    "url": "https://bumble.com/bff",
+    "estado": "HTTP 426",
+    "precios": []
+   },
+   {
+    "competidor": "Timeleft",
+    "url": "https://timeleft.com/",
+    "estado": "leido",
+    "precios": []
+   },
+   {
+    "competidor": "Eventbrite",
+    "url": "https://www.eventbrite.com/",
+    "estado": "leido",
+    "precios": []
+   }
+  ]
+ }
+}

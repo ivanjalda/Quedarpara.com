@@ -1,6 +1,6 @@
 # Briefs de paginas nuevas
 
-> Motor `kw_briefs` · RealTribu · 2026-12-09
+> Motor `kw_briefs` · RealTribu · 2026-12-10
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)
@@ -9,14 +9,14 @@
 - URL propuesta: `/quedar-con-gente-nueva-en-mi-ciudad`
 - H1: Quedar con gente nueva en mi ciudad
 - H2: que es y para quien · pasos · errores comunes · preguntas frecuentes · siguientes pasos
-- Enlaces internos: https://realtribu.com/planes/, https://realtribu.com/planes/desconocidos.html, https://realtribu.com/planes/fiesta.html
+- Enlaces internos: https://realtribu.com/ciudades/, https://realtribu.com/planes/, https://realtribu.com/planes/desconocidos.html
 - Llamada a la accion: Encuentra tu plan en realtribu.com
 
 ## hacer amigos despues de los 30 (es)
 - URL propuesta: `/hacer-amigos-despues-de-los-30`
 - H1: Hacer amigos despues de los 30
 - H2: que es y para quien · pasos · errores comunes · preguntas frecuentes · siguientes pasos
-- Enlaces internos: https://realtribu.com/planes/amigosmundo.html, https://realtribu.com/ciudades/los-angeles.html, https://realtribu.com/ciudades/las-vegas.html
+- Enlaces internos: https://realtribu.com/planes/amigosmundo.html, https://realtribu.com/ciudades/los-angeles.html, https://realtribu.com/ciudades/san-diego.html
 - Llamada a la accion: Encuentra tu plan en realtribu.com
 
 ## quedadas para correr (es)
@@ -37,7 +37,7 @@
 - URL propuesta: `/conocer-gente-nueva-en-erasmus`
 - H1: Conocer gente nueva en erasmus
 - H2: que es y para quien · pasos · errores comunes · preguntas frecuentes · siguientes pasos
-- Enlaces internos: https://realtribu.com/planes/conocer.html, https://realtribu.com/ciudades/, https://realtribu.com/ciudades/los-angeles.html
+- Enlaces internos: https://realtribu.com/ciudades/, https://realtribu.com/planes/conocer.html, https://realtribu.com/ciudades/los-angeles.html
 - Llamada a la accion: Encuentra tu plan en realtribu.com
 
 — Plan, Editor de planes y ciudades de RealTribu

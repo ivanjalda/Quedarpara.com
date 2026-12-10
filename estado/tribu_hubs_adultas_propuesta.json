@@ -1,0 +1,24 @@
+{
+ "motor": "tribu_hubs_adultas_propuesta",
+ "firma": "— Guardia, Seguridad y legal de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "hubs_afectados": 56,
+  "por_tipo": {
+   "ciudades": 54,
+   "planes": 2
+  },
+  "ejemplos": [
+   "ciudades/atlanta.html",
+   "ciudades/austin.html",
+   "ciudades/barcelona.html",
+   "ciudades/bilbao.html",
+   "ciudades/boston.html",
+   "ciudades/chicago.html",
+   "ciudades/dallas.html",
+   "ciudades/denver.html",
+   "ciudades/en/atlanta.html",
+   "ciudades/en/austin.html"
+  ]
+ }
+}

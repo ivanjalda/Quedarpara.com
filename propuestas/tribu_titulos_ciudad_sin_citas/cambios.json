@@ -1,0 +1,194 @@
+{
+ "fecha": "2026-12-10",
+ "cambios": [
+  {
+   "archivo": "ciudades/atlanta.html",
+   "titulo_actual": "Conocer gente en Atlanta: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Atlanta: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Atlanta: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Atlanta: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/austin.html",
+   "titulo_actual": "Conocer gente en Austin: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Austin: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Austin: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Austin: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/barcelona.html",
+   "titulo_actual": "Conocer gente en Barcelona: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Barcelona: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Barcelona: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Barcelona: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/bilbao.html",
+   "titulo_actual": "Conocer gente en Bilbao: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Bilbao: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Bilbao: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Bilbao: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/boston.html",
+   "titulo_actual": "Conocer gente en Boston: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Boston: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Boston: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Boston: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/chicago.html",
+   "titulo_actual": "Conocer gente en Chicago: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Chicago: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Chicago: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Chicago: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/dallas.html",
+   "titulo_actual": "Conocer gente en Dallas: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Dallas: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Dallas: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Dallas: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/denver.html",
+   "titulo_actual": "Conocer gente en Denver: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Denver: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Denver: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Denver: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/fort-lauderdale.html",
+   "titulo_actual": "Conocer gente en Fort Lauderdale | RealTribu",
+   "titulo_propuesto": "Conocer gente en Fort Lauderdale | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Fort Lauderdale: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Fort Lauderdale: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/houston.html",
+   "titulo_actual": "Conocer gente en Houston: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Houston: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Houston: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Houston: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/las-vegas.html",
+   "titulo_actual": "Conocer gente en Las Vegas: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Las Vegas: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Las Vegas: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Las Vegas: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/los-angeles.html",
+   "titulo_actual": "Conocer gente en Los Angeles: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Los Angeles: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Los Angeles: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Los Angeles: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/madrid.html",
+   "titulo_actual": "Conocer gente en Madrid: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Madrid: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Madrid: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Madrid: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/malaga.html",
+   "titulo_actual": "Conocer gente en Málaga: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Málaga: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Málaga: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Málaga: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/miami.html",
+   "titulo_actual": "Conocer gente en Miami: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Miami: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Miami: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Miami: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/new-york.html",
+   "titulo_actual": "Conocer gente en New York: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en New York: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en New York: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en New York: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/orlando.html",
+   "titulo_actual": "Conocer gente en Orlando: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Orlando: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Orlando: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Orlando: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/philadelphia.html",
+   "titulo_actual": "Conocer gente en Philadelphia: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Philadelphia: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Philadelphia: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Philadelphia: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/phoenix.html",
+   "titulo_actual": "Conocer gente en Phoenix: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Phoenix: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Phoenix: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Phoenix: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/san-antonio.html",
+   "titulo_actual": "Conocer gente en San Antonio: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en San Antonio: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en San Antonio: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en San Antonio: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/san-diego.html",
+   "titulo_actual": "Conocer gente en San Diego: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en San Diego: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en San Diego: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en San Diego: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/san-francisco.html",
+   "titulo_actual": "Conocer gente en San Francisco | RealTribu",
+   "titulo_propuesto": "Conocer gente en San Francisco | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en San Francisco: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en San Francisco: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/seattle.html",
+   "titulo_actual": "Conocer gente en Seattle: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Seattle: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Seattle: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Seattle: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/sevilla.html",
+   "titulo_actual": "Conocer gente en Sevilla: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Sevilla: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Sevilla: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Sevilla: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/tampa.html",
+   "titulo_actual": "Conocer gente en Tampa: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Tampa: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Tampa: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Tampa: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/valencia.html",
+   "titulo_actual": "Conocer gente en Valencia: amigos, planes y citas | RealTribu",
+   "titulo_propuesto": "Conocer gente en Valencia: amigos y planes | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Valencia: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Valencia: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  },
+  {
+   "archivo": "ciudades/washington-dc.html",
+   "titulo_actual": "Conocer gente en Washington DC | RealTribu",
+   "titulo_propuesto": "Conocer gente en Washington DC | RealTribu",
+   "descripcion_actual": "Haz amigos y conoce gente nueva en Washington DC: deporte, cenas, fiesta, intercambio de idiomas o citas. Elige tu plan y queda hoy. Gratis.",
+   "descripcion_propuesta": "Haz amigos y conoce gente nueva en Washington DC: deporte, cenas, fiesta, intercambio de idiomas. Elige tu plan y queda hoy. Gratis."
+  }
+ ]
+}

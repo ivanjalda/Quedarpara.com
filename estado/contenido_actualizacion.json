@@ -1,0 +1,50 @@
+{
+ "motor": "contenido_actualizacion",
+ "firma": "— Plan, Editor de planes y ciudades de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "revisadas": 10,
+  "mas_antiguas": [
+   [
+    "legal/privacy/index.html",
+    1
+   ],
+   [
+    "en/legal/privacy/index.html",
+    1
+   ],
+   [
+    "legal/terms/index.html",
+    1
+   ],
+   [
+    "en/legal/terms/index.html",
+    1
+   ],
+   [
+    "legal/cookies/index.html",
+    1
+   ],
+   [
+    "en/legal/cookies/index.html",
+    1
+   ],
+   [
+    "guias/amigos-ciudad-nueva.html",
+    1
+   ],
+   [
+    "legal/index.html",
+    1
+   ],
+   [
+    "guias/en/how-to-make-friends-in-a-new-city.html",
+    1
+   ],
+   [
+    "en/legal/index.html",
+    1
+   ]
+  ]
+ }
+}

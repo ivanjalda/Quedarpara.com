@@ -1,0 +1,12 @@
+{
+ "motor": "calidad_enlaces_externos",
+ "firma": "— Leña, Calidad tecnica de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "dominios": {
+   "t.me": 2
+  },
+  "http": 0,
+  "sin_noopener": 0
+ }
+}

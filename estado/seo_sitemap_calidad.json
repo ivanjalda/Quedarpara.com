@@ -1,0 +1,16 @@
+{
+ "motor": "seo_sitemap_calidad",
+ "firma": "— Mapa, Jefa de SEO local de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "archivos": [
+   "sitemap-en.xml",
+   "sitemap.xml"
+  ],
+  "urls": 444,
+  "no_existen": 0,
+  "noindex_o_alias": 0,
+  "repetidas": 3,
+  "viejas": 0
+ }
+}

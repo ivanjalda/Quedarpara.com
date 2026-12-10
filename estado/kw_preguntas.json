@@ -1,9 +1,19 @@
 {
  "motor": "kw_preguntas",
  "firma": "— Mapa, Jefa de SEO local de RealTribu",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
   "preguntas": [
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona conocer gente en tu ciudad?",
+    "pagina": "https://realtribu.com/ciudades/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con conocer gente en tu ciudad?",
+    "pagina": "https://realtribu.com/ciudades/"
+   },
    {
     "idioma": "es",
     "pregunta": "¿Como funciona todos los planes para quedar · realtribu?",
@@ -115,14 +125,14 @@
     "pagina": "https://realtribu.com/planes/gimnasio.html"
    },
    {
-    "idioma": "es",
-    "pregunta": "¿Como funciona quedar para patinaje?",
-    "pagina": "https://realtribu.com/planes/patinaje.html"
+    "idioma": "en",
+    "pregunta": "How does meet new people in your city work?",
+    "pagina": "https://realtribu.com/ciudades/en/"
    },
    {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con quedar para patinaje?",
-    "pagina": "https://realtribu.com/planes/patinaje.html"
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet new people in your city?",
+    "pagina": "https://realtribu.com/ciudades/en/"
    },
    {
     "idioma": "en",
@@ -233,16 +243,6 @@
     "idioma": "en",
     "pregunta": "What mistakes should you avoid with meet people for concerts?",
     "pagina": "https://realtribu.com/planes/en/conciertos.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "How does meet people for cinema work?",
-    "pagina": "https://realtribu.com/planes/en/cine.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "What mistakes should you avoid with meet people for cinema?",
-    "pagina": "https://realtribu.com/planes/en/cine.html"
    }
   ]
  }

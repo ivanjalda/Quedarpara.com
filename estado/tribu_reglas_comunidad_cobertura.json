@@ -1,0 +1,52 @@
+{
+ "motor": "tribu_reglas_comunidad_cobertura",
+ "firma": "— Guardia, Seguridad y legal de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "matriz": [
+   [
+    "guia de seguridad",
+    "si",
+    "si",
+    "si",
+    "si",
+    "NO"
+   ],
+   [
+    "terminos",
+    "si",
+    "si",
+    "si",
+    "si",
+    "NO"
+   ],
+   [
+    "portada",
+    "si",
+    "si",
+    "si",
+    "si",
+    "si"
+   ],
+   [
+    "faq de ciudad",
+    "NO",
+    "NO",
+    "si",
+    "si",
+    "si"
+   ]
+  ],
+  "faltan_en_guia_o_terminos": [
+   [
+    "guia de seguridad",
+    "ubicacion no exacta"
+   ],
+   [
+    "terminos",
+    "ubicacion no exacta"
+   ]
+  ],
+  "paginas_adultas_sin_aviso_18": []
+ }
+}

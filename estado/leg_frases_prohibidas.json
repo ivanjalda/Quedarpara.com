@@ -1,7 +1,7 @@
 {
  "motor": "leg_frases_prohibidas",
  "firma": "— Guardia, Seguridad y legal de RealTribu",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "resultado": {
   "hallazgos": [],
   "regla": "(?<!no )(?<!not )garantiz(amos|ado)\\s+(que\\s+)?(encuentres|pareja|amigos|ligar)|guaranteed\\s+(date|partner|match|hookup|friends)|ligar\\s+(seguro|garantizado)|100\\s?%\\s+(verificad|seguro)"

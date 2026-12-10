@@ -1,0 +1,22 @@
+{
+ "motor": "datos_dns_correo",
+ "firma": "— Guardia, Seguridad y legal de RealTribu",
+ "fecha": "2026-12-10",
+ "resultado": {
+  "dominio": "realtribu.com",
+  "comprobaciones": {
+   "SPF": true,
+   "SPF incluye Brevo": false,
+   "DMARC": false,
+   "DKIM (mail._domainkey)": false,
+   "Codigo de Brevo": false,
+   "MX (recibe correo)": true
+  },
+  "faltan": [
+   "SPF incluye Brevo",
+   "DMARC",
+   "DKIM (mail._domainkey)",
+   "Codigo de Brevo"
+  ]
+ }
+}
