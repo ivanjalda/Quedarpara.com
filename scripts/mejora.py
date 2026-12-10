@@ -163,6 +163,8 @@ h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text
 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:30px 0}
 .num{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:20px}
 .num b{display:block;font-size:34px}.num span{color:var(--mut)}
+.cta1{margin-top:22px}
+@media(max-width:600px){.hero{padding:36px 0 24px}.hero .ic{font-size:48px}.nums{grid-template-columns:repeat(3,1fr);gap:8px;margin:22px 0}.num{padding:12px 10px;border-radius:14px}.num b{font-size:20px;line-height:1.2}.num span{font-size:12px}}
 h2{font-size:26px;margin:34px 0 14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
 .card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:10px;align-items:center;font-weight:600}
@@ -260,11 +262,13 @@ def pagina_plan(p, datos, lang):
     frase = (t["hay"] % (total, t["ap1"] if total == 1 else t["apN"], e(nl))) if total else t["vivo"] % e(nl)
     cuerpo = ['<section class="hero"><div class="ic">%s</div><h1>%s</h1>' % (p["ic"], t["h1"] % e(nl)),
               '<p class="lead">%s</p>' % (t["lead"] % (e(nl), t["gratis"] if p["gratis"] else t["pro"])),
+              # El botón va en la primera pantalla del móvil (antes quedaba debajo de las 3 cifras)
+              '<p class="cta1"><a class="btn" href="%s">%s %s</a></p>' % (entrar, t["quiero"], e(nl)),
               '<div class="nums"><div class="num"><b>%d</b><span>%s</span></div>' % (len(PLANES), t["planes_n"]),
               '<div class="num"><b>50+</b><span>%s</span></div>' % t["paises_n"],
               '<div class="num"><b>%s %s</b><span>%s</span></div></div>' % (p["sec_ic"], e(sec_nom), t["sec"]),
-              '<p class="lead">%s</p><p class="lead" style="margin-top:8px">%s</p><p style="margin-top:22px"><a class="btn" href="%s">%s %s</a></p></section>'
-              % (frase, t["modos"], entrar, t["quiero"], e(nl))]
+              '<p class="lead">%s</p><p class="lead" style="margin-top:8px">%s</p></section>'
+              % (frase, t["modos"])]
     if p["sec"] == "apoyo":
         cuerpo.append('<div class="aviso">%s</div>' % t["apoyo"])
     if p["sec"] == "citas":
