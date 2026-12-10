@@ -68,7 +68,12 @@ def inlinks(ctx):
 
 def evitar(ctx, p):
     pat = ctx.cfg.get("evitar_en_redes")
-    return bool(pat and (re.search(pat, p.ruta, re.I) or re.search(pat, p.titulo or "", re.I)))
+    if not pat:
+        return False
+    if re.search(pat, p.ruta, re.I) or re.search(pat, p.titulo or "", re.I):
+        return True
+    pal = ctx.cfg.get("adultas_palabras")  # regla del dueno: ni siquiera paginas cuyo titulo o descripcion hablan de citas
+    return bool(pal and re.search(pal, " ".join([p.titulo or "", p.desc or ""]), re.I))
 
 
 def temas(ctx, n=12, lang=None, para_redes=False):

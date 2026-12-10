@@ -338,6 +338,9 @@ def seo_enlaces_internos(ctx):
         if tiene_marca(html, "rel"):
             return None
         pool = [q for q in por_lang.get(p.lang, []) if q.ruta != p.ruta and q.ruta not in g.get(p.ruta, ())]
+        _ev = ctx.cfg.get("evitar_en_redes")
+        if _ev:  # regla del dueno: nunca enlazar categorias para adultos desde bloques automaticos
+            pool = [q for q in pool if not re.search(_ev, q.ruta, re.I)]
         pool = [(len(claves[p.ruta] & claves[q.ruta]), inl.get(q.ruta, 0), q) for q in pool]
         pool = [x for x in pool if x[0] >= 1]
         pool.sort(key=lambda x: (-x[0], -x[1], x[2].ruta))

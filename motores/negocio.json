@@ -438,8 +438,294 @@
   "tribu_ciudades_huecos",
   "tribu_ciudad_actividad",
   "tribu_seguridad_categorias",
+  "seo_contenido_fino",
+  "seo_titulos_arreglo",
+  "seo_migas_schema",
+  "seo_descripciones_ajuste",
+  "seo_paginas_pais_ciudad",
+  "seo_hreflang_pares",
+  "seo_sitemap_calidad",
+  "seo_profundidad_clics",
+  "seo_meta_duplicadas",
+  "seo_intencion_busqueda",
+  "seo_keywords_compradoras",
+  "seo_comparativas",
+  "contenido_actualizacion",
+  "idiomas_nuevos",
+  "calidad_json_ld_validez",
+  "calidad_contraste",
+  "calidad_a11y_basica",
+  "calidad_enlaces_externos",
+  "cro_prueba_ab_real",
+  "cro_popup_salida",
+  "cro_cta_arriba",
+  "cro_friccion_checkout",
+  "cro_garantias_confianza",
+  "cro_landings_canal",
+  "cro_upsell_momentos",
+  "cro_boton_microcopy",
+  "cro_formularios_friccion",
+  "soc_mejor_hora",
+  "soc_reciclaje_contenido",
+  "soc_videos_cortos_guion_largo",
+  "soc_series_contenido",
+  "soc_ugc_ideas",
+  "soc_bio_enlaces",
+  "soc_pinterest_tableros",
+  "soc_youtube_seo",
+  "mail_segmentos",
+  "mail_pruebas_asunto",
+  "mail_onboarding_7dias",
+  "mail_estacional_campanas",
+  "mail_borradores_calidad",
+  "captacion_directorios",
+  "captacion_colaboradores",
+  "captacion_podcasts",
+  "captacion_embed_insignias",
+  "com_respuestas_resenas",
+  "datos_embudo_real",
+  "datos_competencia_precios",
+  "datos_vivo_status",
+  "datos_dns_correo",
+  "datos_dependencias_externas",
+  "datos_tendencia_kpi",
+  "datos_alertas_caida",
+  "calidad_velocidad_real",
+  "cumplimiento_cambios_normativa",
+  "leg_cookies_consentimiento",
+  "tribu_hubs_adultas_propuesta",
+  "tribu_guardia_adultas_total",
+  "tribu_titulos_ciudad_sin_citas",
+  "tribu_cross_sell_ciudad_plan",
+  "tribu_plan_semilla",
+  "tribu_embajadores_ciudad",
+  "tribu_nichos_alianzas",
+  "tribu_actividades_estacion",
+  "tribu_reglas_comunidad_cobertura",
+  "tribu_confianza_seguridad_pagina",
+  "tribu_ciudades_duplicado",
+  "tribu_premium_claridad",
+  "tribu_telegram_ciudades",
+  "tribu_rompehielos",
+  "tribu_invitar_amigos",
   "aprendizaje",
   "evolucion",
   "informe_director"
- ]
+ ],
+ "titular": "Community16 LLC",
+ "direccion_legal": "500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA",
+ "generadas": [
+  "planes/",
+  "ciudades/"
+ ],
+ "cta_url": {
+  "es": "https://realtribu.com/",
+  "en": "https://realtribu.com/?lang=en"
+ },
+ "precio_propio": "Premium 5 €/mes; gratis: perfil, Deportes, Grupos de apoyo, chat privado y avisos en Telegram",
+ "iman": {
+  "es": "Guia gratuita: como hacer tu primera quedada con seguridad y hacer amigos en una ciudad nueva.",
+  "en": "Free guide: how to go to your first meetup safely and make friends in a new city."
+ },
+ "insignia": {
+  "es": "Miembro de RealTribu",
+  "en": "RealTribu member"
+ },
+ "zonas": {
+  "es": [
+   "Madrid",
+   1
+  ],
+  "en": [
+   "Nueva York",
+   -5
+  ]
+ },
+ "idiomas_prioridad": [
+  "es",
+  "en"
+ ],
+ "mercados_paises": [
+  {
+   "nombre": "Mexico",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Espana",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Argentina",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Colombia",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Chile",
+   "idioma": "es"
+  },
+  {
+   "nombre": "Peru",
+   "idioma": "es"
+  },
+  {
+   "nombre": "United States",
+   "idioma": "en"
+  },
+  {
+   "nombre": "United Kingdom",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Canada",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Australia",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Ireland",
+   "idioma": "en"
+  }
+ ],
+ "ventajas_reales": {
+  "es": [
+   "154 planes en 14 secciones",
+   "Presente en mas de 50 paises",
+   "Avisos por Telegram",
+   "Perfil gratis; Deportes y Grupos de apoyo gratis"
+  ],
+  "en": [
+   "154 plans in 14 sections",
+   "Available in 50+ countries",
+   "Telegram alerts",
+   "Free profile; Sports and Support groups are free"
+  ]
+ },
+ "competidores": [
+  {
+   "nombre": "Meetup",
+   "url": "https://www.meetup.com/",
+   "precios": "https://www.meetup.com/pro/"
+  },
+  {
+   "nombre": "Bumble BFF",
+   "url": "https://bumble.com/bff"
+  },
+  {
+   "nombre": "Timeleft",
+   "url": "https://timeleft.com/"
+  },
+  {
+   "nombre": "Eventbrite",
+   "url": "https://www.eventbrite.com/"
+  }
+ ],
+ "upsell": [
+  {
+   "momento": "Tras elegir un plan gratuito (Deportes)",
+   "donde": "^planes/(en/)?(correr|gimnasio|bici|padel|tenis|futbol|baloncesto|yoga)",
+   "es": "Te gusta este plan: Premium (5 €/mes) abre mas secciones y mas ciudades.",
+   "en": "Like this plan? Premium (€5/month) opens more sections and cities."
+  },
+  {
+   "momento": "Paginas de ciudad",
+   "donde": "^ciudades/",
+   "es": "Activa los avisos de Telegram de tu ciudad y no te pierdas ninguna quedada.",
+   "en": "Turn on Telegram alerts for your city and never miss a meetup."
+  },
+  {
+   "momento": "Guias de seguridad y amistad",
+   "donde": "^guias/",
+   "es": "Ya sabes como quedar con seguridad: entra gratis y encuentra tu primer plan.",
+   "en": "Now you know how to meet safely: join free and find your first plan."
+  },
+  {
+   "momento": "Planes Premium (no adultos)",
+   "donde": "^planes/(en/)?(senderismo|cafe|cenar|idiomas|tandem)",
+   "es": "Este plan es Premium (5 €/mes, cancelas cuando quieras); Deportes sigue siendo gratis.",
+   "en": "This plan is Premium (€5/month, cancel anytime); Sports stays free."
+  }
+ ],
+ "directorios": [
+  {
+   "nombre": "Product Hunt",
+   "url": "https://www.producthunt.com/",
+   "nota": "lanzamiento gratuito; preparar imagenes y primer comentario"
+  },
+  {
+   "nombre": "AlternativeTo",
+   "url": "https://alternativeto.net/",
+   "nota": "alta gratuita como alternativa a Meetup y Bumble BFF"
+  },
+  {
+   "nombre": "SaaSHub",
+   "url": "https://www.saashub.com/",
+   "nota": "alta gratuita"
+  },
+  {
+   "nombre": "BetaList",
+   "url": "https://betalist.com/",
+   "nota": "revisar si la alta basica es gratuita"
+  },
+  {
+   "nombre": "Indie Hackers",
+   "url": "https://www.indiehackers.com/",
+   "nota": "ficha de producto gratuita"
+  },
+  {
+   "nombre": "Crunchbase",
+   "url": "https://www.crunchbase.com/",
+   "nota": "perfil de empresa gratuito"
+  },
+  {
+   "nombre": "Reddit r/makefriends",
+   "url": "https://www.reddit.com/r/makefriends/",
+   "nota": "leer las normas antes; solo aportar, sin enlaces de promocion en el primer mensaje"
+  }
+ ],
+ "normativa": [
+  {
+   "nombre": "FTC: COPPA (menores de 13)",
+   "url": "https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions"
+  },
+  {
+   "nombre": "FTC: guias de testimonios y resenas",
+   "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking"
+  },
+  {
+   "nombre": "FTC: CAN-SPAM (correo comercial)",
+   "url": "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business"
+  },
+  {
+   "nombre": "FTC: estafas romanticas (informacion al consumidor)",
+   "url": "https://consumer.ftc.gov/articles/what-know-about-romance-scams"
+  },
+  {
+   "nombre": "FTC: regla de suscripciones y cancelacion",
+   "url": "https://www.ftc.gov/business-guidance/resources/click-cancel-ftcs-amended-negative-option-rule-what-it-means-your-business"
+  }
+ ],
+ "resenas_casos": {
+  "Queja de seguridad en una quedada": "Agradecer el aviso, pedir los datos por correo o por el bot, bloquear a la persona si procede y recordar la guia de seguridad; nunca discutir en publico.",
+  "Duda sobre el precio de Premium": "Explicar que Premium cuesta 5 €/mes, que Deportes y Grupos de apoyo son gratis y que se cancela cuando se quiera.",
+  "Nadie en mi ciudad": "Agradecer, ofrecer unirse a la lista de la ciudad y a los avisos de Telegram, y proponer una quedada semilla de deporte."
+ },
+ "ugc": {
+  "etiqueta": "#QuedoConRealTribu",
+  "ideas": [
+   "Foto de tu quedada de deporte o de cafe en un lugar publico (sin menores)",
+   "Cuenta como encontraste tu primer plan en tu ciudad",
+   "Tu consejo para una primera quedada segura"
+  ],
+  "reglas": [
+   "Solo se republica con permiso escrito de la persona.",
+   "Solo planes de las secciones habituales (deporte, cafe, idiomas, naturaleza); nada de categorias para adultos.",
+   "Nada con menores identificables ni datos personales; la plataforma es solo para mayores de 18."
+  ]
+ },
+ "adultas_palabras": "\\b(citas?|dating|swinger|tr[ií]os?|threesomes?|sexo|sex|liberal(?:es)?|ligar|hookups?|speed dating|ban[oñ]o nocturno|\\+18)\\b"
 }
