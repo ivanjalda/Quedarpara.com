@@ -3,7 +3,7 @@
  "repo": "Quedarpara.com",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-09T20:43:18+00:00",
+ "actualizado": "2026-12-10T09:29:51+00:00",
  "dominio": "realtribu.com",
  "web": {
   "responde": true,
@@ -74,14 +74,49 @@
   ]
  },
  "ejecuciones": {
-  "motores80.yml": {
+  "premium.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T19:58:52Z",
+   "fecha": "2026-12-10T06:59:17Z",
+   "fallos_recientes": 0
+  },
+  "soporte.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T06:53:21Z",
+   "fallos_recientes": 0
+  },
+  "relaciones.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T06:49:14Z",
+   "fallos_recientes": 0
+  },
+  "telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T05:07:18Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T03:40:58Z",
+   "fallos_recientes": 0
+  },
+  "gestion.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T21:44:40Z",
    "fallos_recientes": 0
   },
   "mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T18:53:13Z",
+   "fecha": "2026-12-09T20:52:57Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T20:43:26Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T19:58:52Z",
    "fallos_recientes": 0
   },
   "pruebas.yml": {
@@ -99,45 +134,10 @@
    "fecha": "2026-12-09T17:10:48Z",
    "fallos_recientes": 0
   },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T17:00:53Z",
-   "fallos_recientes": 0
-  },
-  "soporte.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T16:39:41Z",
-   "fallos_recientes": 0
-  },
-  "telegram.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T14:18:43Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T11:59:47Z",
-   "fallos_recientes": 0
-  },
   "valoraciones.yml": {
    "resultado": "failure",
    "fecha": "2026-12-09T06:50:11Z",
    "fallos_recientes": 1
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T03:42:50Z",
-   "fallos_recientes": 0
-  },
-  "relaciones.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T02:33:45Z",
-   "fallos_recientes": 0
-  },
-  "gestion.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T19:05:58Z",
-   "fallos_recientes": 0
   },
   "calidad.yml": {
    "resultado": "success",
