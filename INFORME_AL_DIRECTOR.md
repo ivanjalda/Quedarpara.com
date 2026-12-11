@@ -1,8 +1,8 @@
 # Informe diario al Director — RealTribu
 
-**Fecha:** 2026-12-10 · **De:** equipo Fogata · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
+**Fecha:** 2026-12-11 · **De:** equipo Fogata · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
 
-**Motores:** 135 en el marco nuevo (98 de ventas y captacion) + 15 scripts existentes = **150** · ejecutados hoy: 115, con fallo: 0
+**Motores:** 135 en el marco nuevo (98 de ventas y captacion) + 15 scripts existentes = **150** · ejecutados hoy: 104, con fallo: 0
 
 ## 1. Ventas y clientes nuevos
 - paginas publicadas: **595**
@@ -16,12 +16,8 @@
 5. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
-- Archivos cambiados: **128**; revertidos por la puerta de calidad: **0**
-  - leg_enlaces_legales: 10
-  - seo_enlaces_internos: 1
-  - seo_migas_schema: 71
+- Archivos cambiados: **1**; revertidos por la puerta de calidad: **0**
   - seo_robots: 1
-  - tribu_cross_sell_ciudad_plan: 54
 - Precios, pagos, Stripe, descuentos, correos a clientes y publicaciones en redes: **no se tocan**; solo propuestas.
 
 ## 4. Propuestas y borradores pendientes de revision (100)
@@ -34,8 +30,8 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 - Anadir al menos una clave de IA gratuita como secreto del repositorio (GEMINI_API_KEY, GROQ_API_KEY u OPENROUTER_API_KEY): hasta entonces los borradores usan plantillas propias.
 
 ## 6. Salud de los motores
-- Ejecutados hoy: **115**, con fallo: **0**
-- Tiempo total: 8 s · IA usada: ninguna (plantillas propias)
-- Aprendizaje: 132 motores puntuados, confianza baja; menos utiles: com_asistente_cobertura, cro_precios_coherencia, datos_idiomas, datos_secretos, leg_frases_prohibidas, leg_fuentes
+- Ejecutados hoy: **104**, con fallo: **0**
+- Tiempo total: 9 s · IA usada: ninguna (plantillas propias)
+- Aprendizaje: 132 motores puntuados, confianza baja; menos utiles: calidad_contraste, calidad_enlaces_externos, calidad_json_ld_validez, com_asistente_cobertura, cro_formularios_friccion, cro_precios_coherencia
 
 — Fogata, equipo de RealTribu · reporta a ALTAIR

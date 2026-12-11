@@ -1,7 +1,7 @@
 {
  "motor": "soc_hashtags",
  "firma": "— Humo, Redes sociales de RealTribu",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "hashtags": {
    "es": [
@@ -24,18 +24,18 @@
    "en": [
     "#people",
     "#plans",
-    "#friends",
-    "#dates",
     "#realtribu",
     "#create",
     "#profile",
+    "#friends",
+    "#dates",
     "#language",
+    "#dinner",
     "#sports",
     "#dinners",
     "#nightlife",
     "#exchange",
     "#today",
-    "#dinner",
     "#miami"
    ]
   }

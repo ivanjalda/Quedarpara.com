@@ -1,10 +1,14 @@
 {
  "motor": "contenido_actualizacion",
  "firma": "— Plan, Editor de planes y ciudades de RealTribu",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "revisadas": 10,
   "mas_antiguas": [
+   [
+    "legal/index.html",
+    2
+   ],
    [
     "legal/privacy/index.html",
     1
@@ -31,10 +35,6 @@
    ],
    [
     "guias/amigos-ciudad-nueva.html",
-    1
-   ],
-   [
-    "legal/index.html",
     1
    ],
    [

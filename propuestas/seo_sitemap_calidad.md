@@ -1,6 +1,6 @@
 # Mapas del sitio: calidad
 
-> Motor `seo_sitemap_calidad` · RealTribu · 2026-12-10
+> Motor `seo_sitemap_calidad` · RealTribu · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Archivos: sitemap-en.xml, sitemap.xml

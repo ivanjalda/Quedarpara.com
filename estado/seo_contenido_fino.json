@@ -1,26 +1,22 @@
 {
  "motor": "seo_contenido_fino",
  "firma": "— Mapa, Jefa de SEO local de RealTribu",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "finas": 313,
   "por_carpeta": {
-   "guias": 2,
    "planes": 255,
+   "guias": 2,
    "ciudades": 56
   },
   "peores": [
    [
-    "guias/index.html",
-    139
-   ],
-   [
-    "guias/en/index.html",
-    144
-   ],
-   [
     "planes/en/parque.html",
     144
+   ],
+   [
+    "guias/index.html",
+    145
    ],
    [
     "ciudades/index.html",
@@ -73,6 +69,10 @@
    [
     "planes/en/primerizos.html",
     149
+   ],
+   [
+    "guias/en/index.html",
+    150
    ],
    [
     "planes/perros.html",

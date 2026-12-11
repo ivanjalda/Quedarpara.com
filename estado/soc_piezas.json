@@ -209,6 +209,104 @@
    "idioma": "en",
    "enlace": "https://realtribu.com/ciudades/en/san-diego.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
    "gancho": "Before you decide, check this: Meet people in San Diego"
+  },
+  "instagram|es|https://realtribu.com/planes/baloncesto.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "instagram",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/baloncesto.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Si te pasa esto, lee: Quedar para baloncesto"
+  },
+  "tiktok|en|https://realtribu.com/planes/en/surf.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "tiktok",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/surf.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "If this is you, read: Meet people for surfing"
+  },
+  "pinterest|es|https://realtribu.com/planes/playa.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "pinterest",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/playa.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Quedar para día de playa: lo esencial en 30 segundos"
+  },
+  "facebook|en|https://realtribu.com/ciudades/en/new-york.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "facebook",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/new-york.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Meet people in New York: the 30-second version"
+  },
+  "youtube_shorts|es|https://realtribu.com/planes/bici.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/bici.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Lo que casi nadie te explica: Quedar para rutas en bici"
+  },
+  "facebook|en|https://realtribu.com/planes/en/gimnasio.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "facebook",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/gimnasio.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "If this is you, read: Meet people for gym"
+  },
+  "instagram|es|https://realtribu.com/planes/voley.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "instagram",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/voley.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Lo que casi nadie te explica: Quedar para vóley playa"
+  },
+  "tiktok|en|https://realtribu.com/planes/en/tenis.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "tiktok",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/tenis.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "What most people never explain: Meet people for tennis"
+  },
+  "pinterest|es|https://realtribu.com/planes/esqui.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "pinterest",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/esqui.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Antes de decidir, mira esto: Quedar para esquí y snow"
+  },
+  "facebook|en|https://realtribu.com/ciudades/en/san-antonio.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "facebook",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/san-antonio.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Before you decide, check this: Meet people in San Antonio"
+  },
+  "youtube_shorts|es|https://realtribu.com/planes/artesmarciales.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/artesmarciales.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Si te pasa esto, lee: Quedar para artes marciales"
+  },
+  "telegram|en|https://realtribu.com/ciudades/en/austin.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/austin.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "If this is you, read: Meet people in Austin"
+  },
+  "pinterest|es|https://realtribu.com/planes/padel.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "pinterest",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/padel.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Lo que casi nadie te explica: Quedar para pádel"
+  },
+  "telegram|en|https://realtribu.com/planes/en/yoga.html": {
+   "primera_vez": "2026-12-11",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/yoga.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Before you decide, check this: Meet people for outdoor yoga"
   }
  }
 }

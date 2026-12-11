@@ -1,6 +1,6 @@
 # Podcasts: ficha de invitado y angulos
 
-> Motor `captacion_podcasts` · RealTribu · 2026-12-10
+> Motor `captacion_podcasts` · RealTribu · 2026-12-11
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)

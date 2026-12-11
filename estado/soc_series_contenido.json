@@ -1,7 +1,7 @@
 {
  "motor": "soc_series_contenido",
  "firma": "— Humo, Redes sociales de RealTribu",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "series": [
    {
@@ -24,7 +24,7 @@
     "serie": "Serie «Guias»",
     "dia": "viernes",
     "formato": "pin vertical",
-    "origen": "8 paginas en /guias/",
+    "origen": "9 paginas en /guias/",
     "pagina_ejemplo": "guias/amigos-ciudad-nueva.html",
     "gancho": "Lo que casi nadie te explica: Cómo hacer amigos en una ciudad nueva"
    }

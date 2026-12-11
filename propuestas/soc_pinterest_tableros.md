@@ -1,6 +1,6 @@
 # Tableros de Pinterest
 
-> Motor `soc_pinterest_tableros` · RealTribu · 2026-12-10
+> Motor `soc_pinterest_tableros` · RealTribu · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Seccion | Idioma | Paginas | Palabras clave del tablero |
@@ -9,8 +9,8 @@
 | planes | en | 138 | people, meet, find, city, realtribu, cinema |
 | ciudades | en | 54 | realtribu, meet, people, christmas, year, friends |
 | ciudades | es | 27 | navidad, nochevieja, realtribu, gente, quedar, atlanta |
+| guias | en | 5 | realtribu, friends, make, meet, people, first |
 | guias | es | 4 | realtribu, hacer, amigos, nueva, gente, cómo |
-| guias | en | 4 | realtribu, friends, first, meetup, someone, safety |
 
 Pines enriquecidos: 0 paginas sin og:title/description/image completos (se necesitan para que Pinterest muestre titulo y descripcion).
 

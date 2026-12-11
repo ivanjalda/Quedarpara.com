@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "experimentos": [
   {
    "pagina": "index.html",
@@ -41,12 +41,12 @@
    "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
   },
   {
-   "pagina": "planes/index.html",
-   "idioma": "es",
+   "pagina": "planes/en/index.html",
+   "idioma": "en",
    "variantes_h1": [
-    "Todos los planes para quedar",
-    "Todos los planes para quedar: empieza gratis hoy",
-    "¿Listo para planes? Pruebalo sin coste"
+    "Every plan to meet people",
+    "Every plan to meet people: start free today",
+    "Ready to every? Try it at no cost"
    ],
    "metrica": "clic_premium + registro",
    "reparto": "50/50 por hash del visitante anonimo",
@@ -54,12 +54,12 @@
    "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
   },
   {
-   "pagina": "planes/en/index.html",
-   "idioma": "en",
+   "pagina": "planes/index.html",
+   "idioma": "es",
    "variantes_h1": [
-    "Every plan to meet people",
-    "Every plan to meet people: start free today",
-    "Ready to every? Try it at no cost"
+    "Todos los planes para quedar",
+    "Todos los planes para quedar: empieza gratis hoy",
+    "¿Listo para planes? Pruebalo sin coste"
    ],
    "metrica": "clic_premium + registro",
    "reparto": "50/50 por hash del visitante anonimo",
@@ -93,12 +93,12 @@
    "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
   },
   {
-   "pagina": "planes/desconocidos.html",
-   "idioma": "es",
+   "pagina": "planes/en/desconocidos.html",
+   "idioma": "en",
    "variantes_h1": [
-    "Quedar para cena con desconocidos",
-    "Quedar para cena con desconocidos: empieza gratis hoy",
-    "¿Listo para quedar? Pruebalo sin coste"
+    "Meet people for dinner with strangers",
+    "Meet people for dinner with strangers: start free today",
+    "Ready to meet? Try it at no cost"
    ],
    "metrica": "clic_premium + registro",
    "reparto": "50/50 por hash del visitante anonimo",

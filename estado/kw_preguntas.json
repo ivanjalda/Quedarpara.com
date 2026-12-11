@@ -1,7 +1,7 @@
 {
  "motor": "kw_preguntas",
  "firma": "— Mapa, Jefa de SEO local de RealTribu",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "preguntas": [
    {
@@ -106,6 +106,16 @@
    },
    {
     "idioma": "es",
+    "pregunta": "¿Como funciona quedar para patinaje?",
+    "pagina": "https://realtribu.com/planes/patinaje.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para patinaje?",
+    "pagina": "https://realtribu.com/planes/patinaje.html"
+   },
+   {
+    "idioma": "es",
     "pregunta": "¿Como funciona quedar para pádel?",
     "pagina": "https://realtribu.com/planes/padel.html"
    },
@@ -113,16 +123,6 @@
     "idioma": "es",
     "pregunta": "¿Que errores evitar con quedar para pádel?",
     "pagina": "https://realtribu.com/planes/padel.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Como funciona quedar para gimnasio?",
-    "pagina": "https://realtribu.com/planes/gimnasio.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con quedar para gimnasio?",
-    "pagina": "https://realtribu.com/planes/gimnasio.html"
    },
    {
     "idioma": "en",
@@ -206,6 +206,16 @@
    },
    {
     "idioma": "en",
+    "pregunta": "How does meet people for skating work?",
+    "pagina": "https://realtribu.com/planes/en/patinaje.html"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with meet people for skating?",
+    "pagina": "https://realtribu.com/planes/en/patinaje.html"
+   },
+   {
+    "idioma": "en",
     "pregunta": "How does meet people for padel work?",
     "pagina": "https://realtribu.com/planes/en/padel.html"
    },
@@ -223,16 +233,6 @@
     "idioma": "en",
     "pregunta": "What mistakes should you avoid with meet people for gym?",
     "pagina": "https://realtribu.com/planes/en/gimnasio.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "How does meet people for skating work?",
-    "pagina": "https://realtribu.com/planes/en/patinaje.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "What mistakes should you avoid with meet people for skating?",
-    "pagina": "https://realtribu.com/planes/en/patinaje.html"
    },
    {
     "idioma": "en",

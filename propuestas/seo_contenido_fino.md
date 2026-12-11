@@ -1,15 +1,14 @@
 # Paginas con poco contenido
 
-> Motor `seo_contenido_fino` · RealTribu · 2026-12-10
+> Motor `seo_contenido_fino` · RealTribu · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas con menos de 200 palabras: 313 de 440. Por carpeta: {'planes': 255, 'ciudades': 56, 'guias': 2}.
 
 | Pagina | Palabras | Titulo |
 |---|---|---|
-| guias/index.html | 139 | Guías para hacer amigos y quedar / RealTribu |
-| guias/en/index.html | 144 | Guides to make friends and meet people / RealTribu |
 | planes/en/parque.html | 144 | Meet people for playground / Find people for playground in y |
+| guias/index.html | 145 | Guías para hacer amigos y quedar / RealTribu |
 | ciudades/index.html | 146 | Conocer gente en tu ciudad / RealTribu |
 | planes/cumples.html | 147 | Quedar para cumpleaños infantiles / Gente para cumpleaños in |
 | planes/meditacion.html | 147 | Quedar para meditación / Gente para meditación en tu ciudad  |
@@ -23,6 +22,7 @@ Paginas con menos de 200 palabras: 313 de 440. Por carpeta: {'planes': 255, 'ciu
 | planes/en/perros.html | 149 | Meet people for dog walking / Find people for dog walking in |
 | planes/en/playaperros.html | 149 | Meet people for dog beach / Find people for dog beach in you |
 | planes/en/primerizos.html | 149 | Meet people for new parents / Find people for new parents in |
+| guias/en/index.html | 150 | Guides to make friends and meet people / RealTribu |
 | planes/perros.html | 150 | Quedar para pasear perros / Gente para pasear perros en tu c |
 | planes/mindfulness.html | 152 | Quedar para paseo consciente / Gente para paseo consciente e |
 | planes/ninos.html | 152 | Quedar para planes con niños / Gente para planes con niños e |

@@ -1,122 +1,122 @@
 {
  "motor": "cro_autoridad_enlaces",
  "firma": "— Brasa, Jefe de conversion de RealTribu",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "top": [
    [
     "index.html",
-    21.68
+    21.74
    ],
    [
     "planes/index.html",
-    14.37
+    14.71
    ],
    [
     "ciudades/index.html",
-    12.07
+    12.11
    ],
    [
     "legal/privacy/index.html",
-    8.02
+    8.63
    ],
    [
     "legal/terms/index.html",
-    8.02
+    8.63
    ],
    [
     "planes/en/index.html",
-    7.99
+    8.61
    ],
    [
     "ciudades/en/index.html",
-    7.89
+    8.04
    ],
    [
     "legal/index.html",
-    6.13
+    6.34
    ],
    [
     "legal/cookies/index.html",
-    6.06
+    6.27
    ],
    [
     "guias/index.html",
-    3.15
-   ],
-   [
-    "planes/brunch.html",
-    2.05
-   ],
-   [
-    "planes/cenar.html",
-    2.05
+    3.01
    ],
    [
     "en/legal/privacy/index.html",
-    2.04
+    2.16
    ],
    [
     "en/legal/terms/index.html",
-    2.04
-   ],
-   [
-    "planes/desconocidos.html",
-    1.93
-   ],
-   [
-    "planes/fiesta.html",
-    1.93
-   ],
-   [
-    "planes/amigosmundo.html",
-    1.85
-   ],
-   [
-    "planes/correr.html",
-    1.83
-   ],
-   [
-    "planes/en/brunch.html",
-    1.8
-   ],
-   [
-    "en/legal/cookies/index.html",
-    1.8
-   ],
-   [
-    "planes/en/cenar.html",
-    1.8
-   ],
-   [
-    "planes/padel.html",
-    1.76
-   ],
-   [
-    "planes/cafe.html",
-    1.75
-   ],
-   [
-    "en/legal/index.html",
-    1.73
+    2.16
    ],
    [
     "planes/en/fiesta.html",
+    2.0
+   ],
+   [
+    "planes/en/desconocidos.html",
+    1.94
+   ],
+   [
+    "planes/brunch.html",
+    1.91
+   ],
+   [
+    "planes/cenar.html",
+    1.91
+   ],
+   [
+    "en/legal/cookies/index.html",
+    1.87
+   ],
+   [
+    "planes/fiesta.html",
+    1.81
+   ],
+   [
+    "en/legal/index.html",
+    1.8
+   ],
+   [
+    "planes/desconocidos.html",
+    1.78
+   ],
+   [
+    "planes/correr.html",
+    1.75
+   ],
+   [
+    "planes/amigosmundo.html",
+    1.74
+   ],
+   [
+    "planes/en/brunch.html",
     1.71
+   ],
+   [
+    "planes/en/cenar.html",
+    1.71
+   ],
+   [
+    "planes/padel.html",
+    1.7
    ]
   ],
   "con_autoridad_sin_cta": [
    [
     "ciudades/index.html",
-    12.07
+    12.11
    ],
    [
     "ciudades/en/index.html",
-    7.89
+    8.04
    ],
    [
     "guias/index.html",
-    3.15
+    3.01
    ]
   ]
  }

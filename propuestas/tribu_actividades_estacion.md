@@ -1,6 +1,6 @@
 # Planes de temporada por hemisferio
 
-> Motor `tribu_actividades_estacion` · RealTribu · 2026-12-10
+> Motor `tribu_actividades_estacion` · RealTribu · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Mes | Planes a empujar (hemisferio norte) | Planes a empujar (hemisferio sur) |

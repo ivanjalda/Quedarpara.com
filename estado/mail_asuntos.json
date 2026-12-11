@@ -1,7 +1,7 @@
 {
  "motor": "mail_asuntos",
  "firma": "— Ascua, Email y retencion de RealTribu",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "asuntos": [
    {
@@ -78,11 +78,11 @@
    },
    {
     "idioma": "en",
-    "asunto": "Meet people for padel: what you need to know"
+    "asunto": "Meet people for skating: what you need to know"
    },
    {
     "idioma": "en",
-    "asunto": "Meet people for gym: what you need to know"
+    "asunto": "Meet people for padel: what you need to know"
    }
   ]
  }

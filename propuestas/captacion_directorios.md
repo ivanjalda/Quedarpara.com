@@ -1,6 +1,6 @@
 # Directorios gratuitos: seguimiento y ficha
 
-> Motor `captacion_directorios` · RealTribu · 2026-12-10
+> Motor `captacion_directorios` · RealTribu · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Estado: 7 pendientes de 7. Para marcar uno como hecho, cambiar su estado a «enviado» o «publicado» en `estado/directorios.json`.

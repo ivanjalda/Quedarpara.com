@@ -1,21 +1,11 @@
 {
  "motor": "leg_paginas_legales",
  "firma": "— Guardia, Seguridad y legal de RealTribu",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "resultado": {
   "paginas_legales_que_faltan": [],
-  "paginas_sin_enlace_legal": 320,
+  "paginas_sin_enlace_legal": 310,
   "ejemplos": [
-   "guias/amigos-ciudad-nueva.html",
-   "guias/amigos-despues-de-los-30.html",
-   "guias/en/first-meetup-safety-tips.html",
-   "guias/en/how-to-make-friends-in-a-new-city.html",
-   "guias/en/index.html",
-   "guias/en/making-friends-after-30.html",
-   "guias/en/things-to-do-alone-and-meet-people.html",
-   "guias/index.html",
-   "guias/planes-para-ir-solo.html",
-   "guias/primera-quedada-segura.html",
    "planes/acampada.html",
    "planes/afterwork.html",
    "planes/ajedrez.html",
@@ -30,7 +20,17 @@
    "planes/bailar.html",
    "planes/baloncesto.html",
    "planes/banonocturno.html",
-   "planes/barbacoa.html"
+   "planes/barbacoa.html",
+   "planes/barranquismo.html",
+   "planes/bici.html",
+   "planes/billar.html",
+   "planes/bolera.html",
+   "planes/boxeo.html",
+   "planes/brunch.html",
+   "planes/buceo.html",
+   "planes/cafe.html",
+   "planes/caminar.html",
+   "planes/cartas.html"
   ]
  }
 }

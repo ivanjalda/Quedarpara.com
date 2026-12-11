@@ -1,6 +1,6 @@
 # Llamada a la accion demasiado abajo
 
-> Motor `cro_cta_arriba` · RealTribu · 2026-12-10
+> Motor `cro_cta_arriba` · RealTribu · 2026-12-11
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas revisadas: 393. Sin llamada a la accion: 4. Con la primera llamada pasado el 35 %: 306.
@@ -21,18 +21,18 @@ Por plantilla (carpeta): demasiado abajo {'planes': 290, 'guias': 8, 'legal': 4,
 | 71 | planes/primerizos.html |
 | 71 | planes/en/primerizos.html |
 | 71 | planes/en/playaperros.html |
-| 71 | planes/en/perros.html |
 | 71 | planes/en/ninos.html |
 | 71 | planes/en/cumples.html |
 | 71 | planes/cumples.html |
 | 71 | planes/cuidarmascotas.html |
 | 70 | planes/playaperros.html |
-| 70 | planes/perros.html |
 | 70 | planes/parque.html |
 | 70 | planes/ninos.html |
 | 70 | planes/gatos.html |
+| 70 | planes/en/perros.html |
 | 70 | planes/en/parque.html |
 | 70 | planes/en/gatos.html |
+| 69 | planes/perros.html |
 | 69 | planes/en/dejarfumar.html |
 | 69 | planes/dejarfumar.html |
 | 68 | planes/mindfulness.html |
