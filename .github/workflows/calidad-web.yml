@@ -1,0 +1,32 @@
+name: Motores de velocidad y accesibilidad
+
+# Cada dia: revisa peso e imagenes de todas las paginas y que se puedan usar con lector de pantalla y teclado.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["index.html", "planes/**", "ciudades/**"]
+  schedule:
+    - cron: "41 5 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: calidad-web-realtribu
+  cancel-in-progress: true
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Motor de velocidad
+        run: PYTHONPATH=scripts python3 -u scripts/velocidad.py
+      - name: Motor de accesibilidad
+        run: PYTHONPATH=scripts python3 -u scripts/accesibilidad.py
