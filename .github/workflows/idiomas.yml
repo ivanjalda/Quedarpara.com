@@ -1,0 +1,26 @@
+name: Motor de idiomas ES/EN
+
+# Cada dia y tras cada cambio de la portada: ningun texto sin traducir ni paginas sin su otro idioma.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["index.html", "asistente.js", "planes/**", "ciudades/**"]
+  schedule:
+    - cron: "37 6 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Revisar idiomas
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+        run: PYTHONPATH=scripts python3 -u scripts/idiomas.py
