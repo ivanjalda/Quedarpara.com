@@ -1,0 +1,24 @@
+name: Motor de consumo de Firebase
+
+# Cada dia: espacio y escrituras frente a los limites del plan gratis; aviso solo al pasar del 70 %.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "53 4 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Medir consumo
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: PYTHONPATH=scripts python3 -u scripts/cuota.py
