@@ -1,6 +1,6 @@
 # Tendencia de indicadores
 
-> Motor `datos_tendencia_kpi` · RealTribu · 2026-12-11
+> Motor `datos_tendencia_kpi` · RealTribu · 2026-12-12
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Indicador | Hoy | Cambio 7 dias | Cambio 30 dias |

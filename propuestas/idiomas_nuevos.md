@@ -1,6 +1,6 @@
 # Siguiente idioma a anadir
 
-> Motor `idiomas_nuevos` · RealTribu · 2026-12-10
+> Motor `idiomas_nuevos` · RealTribu · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas actuales por idioma: {'es': 220, 'en': 220}. Paridad ES/EN: 100 %.

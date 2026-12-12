@@ -1,6 +1,6 @@
 # Seguridad visible en planes y ciudades
 
-> Motor `tribu_confianza_seguridad_pagina` · RealTribu · 2026-12-11
+> Motor `tribu_confianza_seguridad_pagina` · RealTribu · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Planes y ciudades revisados: 317. Enlazan la guia de seguridad: 0 (0 %). No la enlazan: 317.

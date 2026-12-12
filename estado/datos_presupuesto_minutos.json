@@ -1,14 +1,14 @@
 {
  "motor": "datos_presupuesto_minutos",
  "firma": "— Llama, Datos y fiabilidad de RealTribu",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
-  "minutos_dia_estimados": 12.5,
+  "minutos_dia_estimados": 12.2,
   "tope": 20,
   "mas_caros": [
    [
     "mejora.yml",
-    5.7
+    5.5
    ],
    [
     "mantenimiento.yml",
@@ -16,18 +16,18 @@
    ],
    [
     "motores80.yml",
-    0.8
+    0.9
    ],
    [
     "premium.yml",
-    0.7
-   ],
-   [
-    "telegram.yml",
-    0.7
+    0.6
    ],
    [
     "soporte.yml",
+    0.6
+   ],
+   [
+    "telegram.yml",
     0.6
    ],
    [

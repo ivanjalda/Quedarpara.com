@@ -1,12 +1,12 @@
 {
  "motor": "soc_calendario",
  "firma": "— Humo, Redes sociales de RealTribu",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "resultado": {
   "entradas": 30,
   "calendario": [
    {
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-13",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Conocer gente en tu ciudad",
@@ -17,7 +17,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-13",
+    "fecha": "2026-12-14",
     "canal": "tiktok",
     "idioma": "en",
     "tema": "Every plan to meet people · RealTribu",
@@ -28,7 +28,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-15",
     "canal": "pinterest",
     "idioma": "es",
     "tema": "Quedar para cenar",
@@ -39,7 +39,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-16",
     "canal": "facebook",
     "idioma": "en",
     "tema": "Meet people for skating",
@@ -50,7 +50,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-16",
+    "fecha": "2026-12-17",
     "canal": "youtube_shorts",
     "idioma": "es",
     "tema": "Quedar para cine",
@@ -61,7 +61,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "canal": "telegram",
     "idioma": "en",
     "tema": "Meet people for online language tandem",
@@ -72,7 +72,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Quedar para baloncesto",
@@ -83,7 +83,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-19",
+    "fecha": "2026-12-20",
     "canal": "tiktok",
     "idioma": "en",
     "tema": "Meet people for surfing",
@@ -94,7 +94,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-21",
     "canal": "pinterest",
     "idioma": "es",
     "tema": "Quedar para día de playa",
@@ -105,7 +105,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-22",
     "canal": "facebook",
     "idioma": "en",
     "tema": "Meet people in New York: friends, plans & dates",
@@ -116,7 +116,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-22",
+    "fecha": "2026-12-23",
     "canal": "youtube_shorts",
     "idioma": "es",
     "tema": "Quedar para rutas en bici",
@@ -127,7 +127,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "canal": "telegram",
     "idioma": "en",
     "tema": "Meet people in Seattle: friends, plans & dates",
@@ -138,7 +138,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-25",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Política de privacidad",
@@ -149,7 +149,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-25",
+    "fecha": "2026-12-26",
     "canal": "tiktok",
     "idioma": "en",
     "tema": "Meet people for partying",
@@ -160,7 +160,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-26",
+    "fecha": "2026-12-27",
     "canal": "pinterest",
     "idioma": "es",
     "tema": "Quedar para correr",
@@ -171,7 +171,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-27",
+    "fecha": "2026-12-28",
     "canal": "facebook",
     "idioma": "en",
     "tema": "Meet people for gym",
@@ -182,7 +182,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-28",
+    "fecha": "2026-12-29",
     "canal": "youtube_shorts",
     "idioma": "es",
     "tema": "Quedar para conocer gente",
@@ -193,7 +193,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "canal": "telegram",
     "idioma": "en",
     "tema": "Meet people for loneliness",
@@ -204,7 +204,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Quedar para vóley playa",
@@ -215,18 +215,18 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2026-12-31",
+    "fecha": "2027-01-01",
     "canal": "tiktok",
     "idioma": "en",
     "tema": "Meet people for tennis",
     "gancho": "What most people never explain: Meet people for tennis",
     "formato": "video vertical 9:16 de 15-30 s: gancho en los 2 primeros segundos, subtitulos, imagenes reales y logo en una esquina",
-    "enlace": "https://realtribu.com/planes/en/tenis.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
+    "enlace": "https://realtribu.com/planes/en/tenis.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202701",
     "visual": "foto de aspecto real con el logo de RealTribu; sin renders planos ni recortes con borde",
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-01",
+    "fecha": "2027-01-02",
     "canal": "pinterest",
     "idioma": "es",
     "tema": "Quedar para esquí y snow",
@@ -237,7 +237,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-02",
+    "fecha": "2027-01-03",
     "canal": "facebook",
     "idioma": "en",
     "tema": "Meet people in San Antonio: friends, plans & dates",
@@ -248,7 +248,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-03",
+    "fecha": "2027-01-04",
     "canal": "youtube_shorts",
     "idioma": "es",
     "tema": "Quedar para artes marciales",
@@ -259,7 +259,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-04",
+    "fecha": "2027-01-05",
     "canal": "telegram",
     "idioma": "en",
     "tema": "Meet people in Austin: friends, plans & dates",
@@ -270,7 +270,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-05",
+    "fecha": "2027-01-06",
     "canal": "instagram",
     "idioma": "es",
     "tema": "Quedar para cena con desconocidos",
@@ -281,7 +281,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-06",
+    "fecha": "2027-01-07",
     "canal": "tiktok",
     "idioma": "en",
     "tema": "Meet people for dinner",
@@ -292,7 +292,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-07",
+    "fecha": "2027-01-08",
     "canal": "pinterest",
     "idioma": "es",
     "tema": "Quedar para pádel",
@@ -303,7 +303,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-08",
+    "fecha": "2027-01-09",
     "canal": "facebook",
     "idioma": "en",
     "tema": "Meet people for cinema",
@@ -314,7 +314,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-09",
+    "fecha": "2027-01-10",
     "canal": "youtube_shorts",
     "idioma": "es",
     "tema": "Quedar para tándem de idiomas online",
@@ -325,7 +325,7 @@
     "estado": "borrador"
    },
    {
-    "fecha": "2027-01-10",
+    "fecha": "2027-01-11",
     "canal": "telegram",
     "idioma": "en",
     "tema": "Meet people for outdoor yoga",

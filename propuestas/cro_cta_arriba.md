@@ -1,6 +1,6 @@
 # Llamada a la accion demasiado abajo
 
-> Motor `cro_cta_arriba` · RealTribu · 2026-12-11
+> Motor `cro_cta_arriba` · RealTribu · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas revisadas: 393. Sin llamada a la accion: 4. Con la primera llamada pasado el 35 %: 306.

@@ -1,6 +1,6 @@
 # Titulos de ciudad sin la palabra «citas»
 
-> Motor `tribu_titulos_ciudad_sin_citas` · RealTribu · 2026-12-11
+> Motor `tribu_titulos_ciudad_sin_citas` · RealTribu · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas de ciudad con palabras de citas en titulo o descripcion: 27. Cambios listos (sin aplicar) en `propuestas/tribu_titulos_ciudad_sin_citas/cambios.json`.

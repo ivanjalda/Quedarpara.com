@@ -1,6 +1,6 @@
 # Gratis y Premium: claridad por plan
 
-> Motor `tribu_premium_claridad` · RealTribu · 2026-12-11
+> Motor `tribu_premium_claridad` · RealTribu · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Secciones: 2 gratis, 12 premium (una de ellas para adultos, no se promociona). Paginas de plan Premium revisadas: 220.

@@ -1,6 +1,6 @@
 # Parecido entre paginas de ciudad
 
-> Motor `tribu_ciudades_duplicado` · RealTribu · 2026-12-11
+> Motor `tribu_ciudades_duplicado` · RealTribu · 2026-12-12
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Ciudades comparadas: 27. Parecido medio (tras cambiar el nombre): 82 %. Parejas por encima del 90 %: 4.
