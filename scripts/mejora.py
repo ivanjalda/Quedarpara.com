@@ -450,7 +450,21 @@ def main():
     for x in reco:
         print("Mejora recomendada:", x)
 
-    publicado = subir("Mejora diaria %s: páginas ES/EN, mapa web y publicación del día" % HOY, archivos)
+    # MOTOR DE CALIDAD: nada se publica sin pasar la revision (si falla, la web sigue con la ultima version buena)
+    try:
+        import revisor
+        fallos = revisor.revisar([a for a in archivos if a.endswith(".html")])
+        revisor.informar(fallos, "mejora diaria")
+    except Exception as ex:
+        fallos = []
+        print("Aviso: revisión no disponible:", ex)
+    if fallos:
+        print("Revisión antes de publicar: %d fallos; hoy no se publica." % len(fallos))
+        for x in fallos[:20]:
+            print(" -", x)
+        publicado = False
+    else:
+        publicado = subir("Mejora diaria %s: páginas ES/EN, mapa web y publicación del día" % HOY, archivos)
     print("Cambios publicados en la web." if publicado else "Sin cambios que publicar.")
     bing = 0
     if publicado:
