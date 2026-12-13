@@ -1,28 +1,28 @@
 {
  "motor": "datos_ejecuciones",
  "firma": "— Llama, Datos y fiabilidad de RealTribu",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "resultado": {
   "flujos": {
    "asistente.yml": {
     "nombre": "Asistente virtual (conocimiento)",
-    "ejecuciones": 3,
-    "exitos": 3,
-    "fiabilidad": 1.0,
-    "seg_medio": 15.0,
-    "racha_fallos": 0,
-    "ultima": "success",
-    "ejec_por_dia": 1.35
-   },
-   "c16-viralidad.yml": {
-    "nombre": "C16 viralidad diaria",
     "ejecuciones": 4,
     "exitos": 4,
     "fiabilidad": 1.0,
-    "seg_medio": 14.5,
+    "seg_medio": 14.8,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.24
+    "ejec_por_dia": 1.27
+   },
+   "c16-viralidad.yml": {
+    "nombre": "C16 viralidad diaria",
+    "ejecuciones": 5,
+    "exitos": 5,
+    "fiabilidad": 1.0,
+    "seg_medio": 13.8,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 1.2
    },
    "calidad.yml": {
     "nombre": "Motor de calidad",
@@ -36,53 +36,53 @@
    },
    "director-yarvis.yml": {
     "nombre": "Director (informa a YARVIS)",
-    "ejecuciones": 10,
-    "exitos": 10,
+    "ejecuciones": 11,
+    "exitos": 11,
     "fiabilidad": 1.0,
-    "seg_medio": 15.8,
+    "seg_medio": 15.4,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.95
+    "ejec_por_dia": 1.91
    },
    "gestion.yml": {
     "nombre": "Motor de gestion",
-    "ejecuciones": 12,
-    "exitos": 12,
+    "ejecuciones": 13,
+    "exitos": 13,
     "fiabilidad": 1.0,
-    "seg_medio": 20.1,
+    "seg_medio": 19.8,
     "racha_fallos": 0,
     "ultima": "success",
     "ejec_por_dia": 1.0
    },
    "mantenimiento.yml": {
     "nombre": "Motor de mantenimiento",
-    "ejecuciones": 29,
-    "exitos": 29,
+    "ejecuciones": 30,
+    "exitos": 30,
     "fiabilidad": 1.0,
-    "seg_medio": 32.8,
+    "seg_medio": 32.7,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.34
+    "ejec_por_dia": 2.17
    },
    "mejora.yml": {
     "nombre": "Motor de mejora diaria",
-    "ejecuciones": 20,
-    "exitos": 19,
+    "ejecuciones": 21,
+    "exitos": 20,
     "fiabilidad": 0.95,
-    "seg_medio": 210.1,
+    "seg_medio": 208.0,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.56
+    "ejec_por_dia": 1.53
    },
    "motores80.yml": {
     "nombre": "Motores del equipo (una vuelta diaria, en paralelo)",
-    "ejecuciones": 3,
-    "exitos": 3,
+    "ejecuciones": 4,
+    "exitos": 4,
     "fiabilidad": 1.0,
-    "seg_medio": 24.7,
+    "seg_medio": 22.2,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.12
+    "ejec_por_dia": 1.66
    },
    "premium.yml": {
     "nombre": "Premium automatico",
@@ -92,47 +92,47 @@
     "seg_medio": 17.3,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.2
+    "ejec_por_dia": 2.1
    },
    "pruebas.yml": {
     "nombre": "Motores de diseno y psicologia",
-    "ejecuciones": 12,
-    "exitos": 12,
+    "ejecuciones": 13,
+    "exitos": 13,
     "fiabilidad": 1.0,
-    "seg_medio": 23.4,
+    "seg_medio": 24.2,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 1.0
+    "ejec_por_dia": 1.01
    },
    "relaciones.yml": {
     "nombre": "Motor de relaciones",
-    "ejecuciones": 10,
-    "exitos": 10,
+    "ejecuciones": 11,
+    "exitos": 11,
     "fiabilidad": 1.0,
-    "seg_medio": 18.6,
+    "seg_medio": 18.0,
     "racha_fallos": 0,
     "ultima": "success",
     "ejec_por_dia": 1.0
    },
    "soporte.yml": {
     "nombre": "Motor de soporte",
-    "ejecuciones": 24,
-    "exitos": 24,
-    "fiabilidad": 1.0,
-    "seg_medio": 18.0,
-    "racha_fallos": 0,
-    "ultima": "success",
-    "ejec_por_dia": 2.06
-   },
-   "telegram.yml": {
-    "nombre": "Motor de Telegram",
     "ejecuciones": 26,
     "exitos": 26,
     "fiabilidad": 1.0,
-    "seg_medio": 18.1,
+    "seg_medio": 17.8,
     "racha_fallos": 0,
     "ultima": "success",
-    "ejec_por_dia": 2.13
+    "ejec_por_dia": 1.99
+   },
+   "telegram.yml": {
+    "nombre": "Motor de Telegram",
+    "ejecuciones": 27,
+    "exitos": 27,
+    "fiabilidad": 1.0,
+    "seg_medio": 17.9,
+    "racha_fallos": 0,
+    "ultima": "success",
+    "ejec_por_dia": 2.1
    },
    "valoraciones.yml": {
     "nombre": ".github/workflows/valoraciones.yml",

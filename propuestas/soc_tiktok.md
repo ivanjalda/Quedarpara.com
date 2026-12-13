@@ -1,10 +1,14 @@
 # Guiones de TikTok (borradores)
 
-> Motor `soc_tiktok` · RealTribu · 2026-12-09
+> Motor `soc_tiktok` · RealTribu · 2026-12-13
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)
 
+- [es] **Gancho (0-2 s):** Lo que casi nadie te explica: Conocer gente en tu ciudad
+  **Desarrollo:** 3 ideas clave de https://realtribu.com/ciudades/, una por plano.
+  **Cierre:** Encuentra tu plan en realtribu.com
+  **Enlace en bio/comentario:** https://realtribu.com/ciudades/?utm_source=tiktok&utm_medium=social&utm_campaign=guiones
 - [es] **Gancho (0-2 s):** Todos los planes para quedar · RealTribu: lo esencial en 30 segundos
   **Desarrollo:** 3 ideas clave de https://realtribu.com/planes/, una por plano.
   **Cierre:** Encuentra tu plan en realtribu.com
@@ -33,10 +37,10 @@
   **Desarrollo:** 3 ideas clave de https://realtribu.com/planes/cenar.html, una por plano.
   **Cierre:** Encuentra tu plan en realtribu.com
   **Enlace en bio/comentario:** https://realtribu.com/planes/cenar.html?utm_source=tiktok&utm_medium=social&utm_campaign=guiones
-- [es] **Gancho (0-2 s):** Lo que casi nadie te explica: Quedar para amigos de otros países
-  **Desarrollo:** 3 ideas clave de https://realtribu.com/planes/amigosmundo.html, una por plano.
-  **Cierre:** Encuentra tu plan en realtribu.com
-  **Enlace en bio/comentario:** https://realtribu.com/planes/amigosmundo.html?utm_source=tiktok&utm_medium=social&utm_campaign=guiones
+- [en] **Gancho (0-2 s):** Before you decide, check this: Meet new people in your city
+  **Desarrollo:** 3 ideas clave de https://realtribu.com/ciudades/en/, una por plano.
+  **Cierre:** Find your plan at realtribu.com
+  **Enlace en bio/comentario:** https://realtribu.com/ciudades/en/?utm_source=tiktok&utm_medium=social&utm_campaign=guiones
 - [en] **Gancho (0-2 s):** Every plan to meet people · RealTribu: common mistakes and how to avoid them
   **Desarrollo:** 3 ideas clave de https://realtribu.com/planes/en/, una por plano.
   **Cierre:** Find your plan at realtribu.com
@@ -65,9 +69,5 @@
   **Desarrollo:** 3 ideas clave de https://realtribu.com/planes/en/correr.html, una por plano.
   **Cierre:** Find your plan at realtribu.com
   **Enlace en bio/comentario:** https://realtribu.com/planes/en/correr.html?utm_source=tiktok&utm_medium=social&utm_campaign=guiones
-- [en] **Gancho (0-2 s):** Meet people for padel: common mistakes and how to avoid them
-  **Desarrollo:** 3 ideas clave de https://realtribu.com/planes/en/padel.html, una por plano.
-  **Cierre:** Find your plan at realtribu.com
-  **Enlace en bio/comentario:** https://realtribu.com/planes/en/padel.html?utm_source=tiktok&utm_medium=social&utm_campaign=guiones
 
 — Humo, Redes sociales de RealTribu
