@@ -3,7 +3,7 @@
  "repo": "Quedarpara.com",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-13T05:55:40+00:00",
+ "actualizado": "2026-12-13T21:22:15+00:00",
  "dominio": "realtribu.com",
  "web": {
   "responde": true,
@@ -74,79 +74,68 @@
   ]
  },
  "ejecuciones": {
-  "motores80.yml": {
+  "asistente.yml": {
    "resultado": "success",
-   "fecha": "2026-12-13T04:44:06Z",
+   "fecha": "2026-12-13T20:18:49Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T19:53:50Z",
+   "fallos_recientes": 0
+  },
+  "pruebas.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T19:28:14Z",
+   "fallos_recientes": 0
+  },
+  "c16-viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T19:22:53Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T13:54:22Z",
    "fallos_recientes": 0
   },
   "premium.yml": {
    "resultado": "success",
-   "fecha": "2026-12-13T00:16:33Z",
+   "fecha": "2026-12-13T13:38:01Z",
    "fallos_recientes": 0
   },
   "soporte.yml": {
    "resultado": "success",
-   "fecha": "2026-12-13T00:07:04Z",
+   "fecha": "2026-12-13T13:26:51Z",
+   "fallos_recientes": 0
+  },
+  "telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T07:56:34Z",
+   "fallos_recientes": 0
+  },
+  "relaciones.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T06:51:27Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T05:55:46Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T04:44:06Z",
    "fallos_recientes": 0
   },
   "gestion.yml": {
    "resultado": "success",
    "fecha": "2026-12-12T22:44:26Z",
    "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T22:44:23Z",
-   "fallos_recientes": 0
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T21:00:14Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T20:40:21Z",
-   "fallos_recientes": 0
-  },
-  "pruebas.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T20:02:25Z",
-   "fallos_recientes": 0
-  },
-  "c16-viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T19:57:44Z",
-   "fallos_recientes": 0
-  },
-  "telegram.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T18:59:34Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T14:43:28Z",
-   "fallos_recientes": 0
-  },
-  "relaciones.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T08:44:32Z",
-   "fallos_recientes": 0
-  },
-  "valoraciones.yml": {
-   "resultado": "failure",
-   "fecha": "2026-12-09T06:50:11Z",
-   "fallos_recientes": 1
   }
  },
- "problemas": [
-  {
-   "gravedad": "alto",
-   "codigo": "fallo_valoraciones.yml",
-   "texto": "La última ejecución de valoraciones.yml falló"
-  }
- ],
+ "problemas": [],
  "pendientes": [
   {
    "codigo": "tiktok",
