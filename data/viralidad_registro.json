@@ -48,5 +48,15 @@
   "hora": "17",
   "pregunta": "no",
   "metricas": {}
+ },
+ {
+  "id": "2026-12-13-picnic",
+  "fecha": "2026-12-13",
+  "plan": "picnic",
+  "gancho": "empieza",
+  "formato": "video",
+  "hora": "20",
+  "pregunta": "no",
+  "metricas": {}
  }
 ]
