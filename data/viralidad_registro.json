@@ -58,5 +58,15 @@
   "hora": "20",
   "pregunta": "no",
   "metricas": {}
+ },
+ {
+  "id": "2026-12-14-futbolin",
+  "fecha": "2026-12-14",
+  "plan": "futbolin",
+  "gancho": "pregunta",
+  "formato": "video",
+  "hora": "14",
+  "pregunta": "si",
+  "metricas": {}
  }
 ]
