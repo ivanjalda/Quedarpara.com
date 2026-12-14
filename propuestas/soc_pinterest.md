@@ -1,10 +1,15 @@
 # Pines de Pinterest (borradores)
 
-> Motor `soc_pinterest` · RealTribu · 2026-12-09
+> Motor `soc_pinterest` · RealTribu · 2026-12-14
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)
 
+- [es] **Titulo:** Conocer gente en tu ciudad
+  **Descripcion:** Haz amigos y conoce gente nueva en Miami, Nueva York, Los Ángeles, Madrid, Barcelona y más ciudades. Encuentra tu plan en realtribu.com
+  **Palabras clave:** gente, nueva, conocer, ciudad, amigos
+  **Enlace:** https://realtribu.com/ciudades/?utm_source=pinterest&utm_medium=social&utm_campaign=pines
+  **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres
 - [es] **Titulo:** Todos los planes para quedar · RealTribu
   **Descripcion:** Quedar para correr, salir de fiesta, cenar, ir al cine, hablar o conocer gente: 154 planes. Encuentra tu plan en realtribu.com
   **Palabras clave:** planes, quedar, realtribu, correr, salir
@@ -40,10 +45,10 @@
   **Palabras clave:** cenar, gente, gratis, quedar, encuentra
   **Enlace:** https://realtribu.com/planes/cenar.html?utm_source=pinterest&utm_medium=social&utm_campaign=pines
   **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres
-- [es] **Titulo:** Quedar para amigos de otros países
-  **Descripcion:** Encuentra gente para amigos de otros países en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu. Encuentra tu plan en realtribu.com
-  **Palabras clave:** amigos, países, gente, gratis, quedar
-  **Enlace:** https://realtribu.com/planes/amigosmundo.html?utm_source=pinterest&utm_medium=social&utm_campaign=pines
+- [en] **Titulo:** Meet new people in your city
+  **Descripcion:** Make friends and meet new people in Miami, New York, Los Angeles, Chicago, Madrid, Barcelona and more cities. Find your plan at realtribu.com
+  **Palabras clave:** meet, people, city, make, friends
+  **Enlace:** https://realtribu.com/ciudades/en/?utm_source=pinterest&utm_medium=social&utm_campaign=pines
   **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres
 - [en] **Titulo:** Every plan to meet people · RealTribu
   **Descripcion:** Meet people to go running, party, have dinner, go to the cinema, talk or date: 154 plans. Find your plan at realtribu.com
@@ -79,11 +84,6 @@
   **Descripcion:** Find people for running in your city. Real people, real plans. Free. Create your free profile on RealTribu. Find your plan at realtribu.com
   **Palabras clave:** people, running, real, free, meet
   **Enlace:** https://realtribu.com/planes/en/correr.html?utm_source=pinterest&utm_medium=social&utm_campaign=pines
-  **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres
-- [en] **Titulo:** Meet people for padel
-  **Descripcion:** Find people for padel in your city. Real people, real plans. Free. Create your free profile on RealTribu. Find your plan at realtribu.com
-  **Palabras clave:** people, padel, real, free, meet
-  **Enlace:** https://realtribu.com/planes/en/padel.html?utm_source=pinterest&utm_medium=social&utm_campaign=pines
   **Imagen:** pin vertical 1000x1500, foto de aspecto real (nada de render plano ni recorte con borde feo) y logo de la marca; titulo hasta 100 caracteres
 
 — Humo, Redes sociales de RealTribu

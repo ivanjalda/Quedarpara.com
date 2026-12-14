@@ -1,10 +1,14 @@
 # Carruseles de Instagram y Facebook (borradores)
 
-> Motor `soc_instagram` · RealTribu · 2026-12-09
+> Motor `soc_instagram` · RealTribu · 2026-12-14
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)
 
+- [es] **Portada:** Conocer gente en tu ciudad
+  **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
+  **Texto:** Haz amigos y conoce gente nueva en Miami, Nueva York, Los Ángeles, Madrid, Barcelona y más ciudades.
+  **Enlace:** https://realtribu.com/ciudades/?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
 - [es] **Portada:** Todos los planes para quedar · RealTribu
   **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
   **Texto:** Quedar para correr, salir de fiesta, cenar, ir al cine, hablar o conocer gente: 154 planes.
@@ -33,10 +37,10 @@
   **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
   **Texto:** Encuentra gente para cenar en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu.
   **Enlace:** https://realtribu.com/planes/cenar.html?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
-- [es] **Portada:** Quedar para amigos de otros países
+- [en] **Portada:** Meet new people in your city
   **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
-  **Texto:** Encuentra gente para amigos de otros países en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu.
-  **Enlace:** https://realtribu.com/planes/amigosmundo.html?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
+  **Texto:** Make friends and meet new people in Miami, New York, Los Angeles, Chicago, Madrid, Barcelona and more cities.
+  **Enlace:** https://realtribu.com/ciudades/en/?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
 - [en] **Portada:** Every plan to meet people · RealTribu
   **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
   **Texto:** Meet people to go running, party, have dinner, go to the cinema, talk or date: 154 plans.
@@ -65,9 +69,5 @@
   **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
   **Texto:** Find people for running in your city. Real people, real plans. Free. Create your free profile on RealTribu.
   **Enlace:** https://realtribu.com/planes/en/correr.html?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
-- [en] **Portada:** Meet people for padel
-  **Laminas:** 1 problema · 2-4 pasos · 5 resumen · 6 llamada a la accion
-  **Texto:** Find people for padel in your city. Real people, real plans. Free. Create your free profile on RealTribu.
-  **Enlace:** https://realtribu.com/planes/en/padel.html?utm_source=instagram&utm_medium=social&utm_campaign=carruseles
 
 — Humo, Redes sociales de RealTribu

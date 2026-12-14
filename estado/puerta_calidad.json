@@ -1,6 +1,8 @@
 {
- "fecha": "2026-12-13",
- "cambios_aceptados": 0,
+ "fecha": "2026-12-14",
+ "cambios_aceptados": 1,
  "rechazados": [],
- "archivos": []
+ "archivos": [
+  "robots.txt"
+ ]
 }
