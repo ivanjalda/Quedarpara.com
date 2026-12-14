@@ -3,7 +3,7 @@
  "repo": "Quedarpara.com",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-13T21:22:15+00:00",
+ "actualizado": "2026-12-14T13:54:57+00:00",
  "dominio": "realtribu.com",
  "web": {
   "responde": true,
@@ -74,6 +74,46 @@
   ]
  },
  "ejecuciones": {
+  "telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-14T10:58:59Z",
+   "fallos_recientes": 0
+  },
+  "relaciones.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-14T07:02:28Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-14T05:55:09Z",
+   "fallos_recientes": 0
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-14T05:09:33Z",
+   "fallos_recientes": 0
+  },
+  "soporte.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-14T05:04:39Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-14T03:53:47Z",
+   "fallos_recientes": 0
+  },
+  "gestion.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T22:18:27Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-13T21:22:20Z",
+   "fallos_recientes": 0
+  },
   "asistente.yml": {
    "resultado": "success",
    "fecha": "2026-12-13T20:18:49Z",
@@ -92,46 +132,6 @@
   "c16-viralidad.yml": {
    "resultado": "success",
    "fecha": "2026-12-13T19:22:53Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T13:54:22Z",
-   "fallos_recientes": 0
-  },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T13:38:01Z",
-   "fallos_recientes": 0
-  },
-  "soporte.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T13:26:51Z",
-   "fallos_recientes": 0
-  },
-  "telegram.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T07:56:34Z",
-   "fallos_recientes": 0
-  },
-  "relaciones.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T06:51:27Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T05:55:46Z",
-   "fallos_recientes": 0
-  },
-  "motores80.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-13T04:44:06Z",
-   "fallos_recientes": 0
-  },
-  "gestion.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-12T22:44:26Z",
    "fallos_recientes": 0
   }
  },
