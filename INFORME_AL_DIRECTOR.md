@@ -1,6 +1,6 @@
 # Informe diario al Director — RealTribu
 
-**Fecha:** 2026-12-14 · **De:** equipo Fogata · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
+**Fecha:** 2026-12-15 · **De:** equipo Fogata · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
 
 **Motores:** 135 en el marco nuevo (98 de ventas y captacion) + 15 scripts existentes = **150** · ejecutados hoy: 104, con fallo: 0
 
@@ -31,7 +31,7 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 
 ## 6. Salud de los motores
 - Ejecutados hoy: **104**, con fallo: **0**
-- Tiempo total: 9 s · IA usada: ninguna (plantillas propias)
+- Tiempo total: 10 s · IA usada: ninguna (plantillas propias)
 - Aprendizaje: 132 motores puntuados, confianza baja; menos utiles: calidad_contraste, calidad_enlaces_externos, calidad_json_ld_validez, calidad_velocidad_real, com_asistente_cobertura, cro_formularios_friccion
 
 — Fogata, equipo de RealTribu · reporta a ALTAIR

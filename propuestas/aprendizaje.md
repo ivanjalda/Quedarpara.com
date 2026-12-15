@@ -1,6 +1,6 @@
 # Aprendizaje: utilidad de cada motor
 
-> Motor `aprendizaje` · RealTribu · 2026-12-14
+> Motor `aprendizaje` · RealTribu · 2026-12-15
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Ranking de utilidad de los motores (ultimas 30 ejecuciones). Confianza global: **baja**.
@@ -8,29 +8,29 @@ Ranking de utilidad de los motores (ultimas 30 ejecuciones). Confianza global: *
 | Motor | Rol | Puntos | Ejec. | Fiab. | Product. | Novedad | Impacto |
 |---|---|---|---|---|---|---|---|
 | mail_onboarding_7dias | email | 90.0 | 1 | 1.0 | 1.0 | 0.5 | 1.0 |
-| leg_paginas_legales | cumplimiento | 90.0 | 7 | 1.0 | 1.0 | 0.5 | 1.0 |
-| leg_enlaces_legales | cumplimiento | 90.0 | 7 | 1.0 | 1.0 | 0.5 | 1.0 |
-| contenido_actualizacion | contenido | 87.5 | 5 | 1.0 | 1.0 | 1.0 | 0.5 |
-| tribu_cross_sell_ciudad_plan | negocio | 85.0 | 5 | 1.0 | 1.0 | 0.25 | 1.0 |
-| tribu_ciudades_duplicado | seo | 85.0 | 5 | 1.0 | 1.0 | 0.25 | 1.0 |
-| seo_migas_schema | seo | 85.0 | 5 | 1.0 | 1.0 | 0.25 | 1.0 |
-| web_logo_marca | calidad | 80.0 | 7 | 1.0 | 1.0 | 0.0 | 1.0 |
-| web_ancho_completo | calidad | 80.0 | 7 | 1.0 | 1.0 | 0.0 | 1.0 |
-| tribu_titulos_ciudad_sin_citas | seo | 80.0 | 5 | 1.0 | 1.0 | 0.0 | 1.0 |
+| leg_paginas_legales | cumplimiento | 88.6 | 8 | 1.0 | 1.0 | 0.43 | 1.0 |
+| leg_enlaces_legales | cumplimiento | 88.6 | 8 | 1.0 | 1.0 | 0.43 | 1.0 |
+| tribu_cross_sell_ciudad_plan | negocio | 84.0 | 6 | 1.0 | 1.0 | 0.2 | 1.0 |
+| seo_migas_schema | seo | 84.0 | 6 | 1.0 | 1.0 | 0.2 | 1.0 |
+| tribu_ciudades_duplicado | seo | 83.5 | 6 | 1.0 | 1.0 | 0.2 | 0.98 |
+| contenido_actualizacion | contenido | 83.5 | 6 | 1.0 | 1.0 | 0.8 | 0.5 |
+| web_logo_marca | calidad | 80.0 | 8 | 1.0 | 1.0 | 0.0 | 1.0 |
+| web_ancho_completo | calidad | 80.0 | 8 | 1.0 | 1.0 | 0.0 | 1.0 |
+| tribu_titulos_ciudad_sin_citas | seo | 80.0 | 6 | 1.0 | 1.0 | 0.0 | 1.0 |
 | ... | | | | | | | |
-| calidad_contraste | calidad | 30.0 | 5 | 1.0 | 0.0 | 0.0 | 0.0 |
-| calidad_enlaces_externos | calidad | 30.0 | 5 | 1.0 | 0.0 | 0.0 | 0.0 |
-| calidad_json_ld_validez | calidad | 30.0 | 5 | 1.0 | 0.0 | 0.0 | 0.0 |
+| calidad_contraste | calidad | 30.0 | 6 | 1.0 | 0.0 | 0.0 | 0.0 |
+| calidad_enlaces_externos | calidad | 30.0 | 6 | 1.0 | 0.0 | 0.0 | 0.0 |
+| calidad_json_ld_validez | calidad | 30.0 | 6 | 1.0 | 0.0 | 0.0 | 0.0 |
 | calidad_velocidad_real | calidad | 30.0 | 2 | 1.0 | 0.0 | 0.0 | 0.0 |
-| com_asistente_cobertura | comunidad | 30.0 | 7 | 1.0 | 0.0 | 0.0 | 0.0 |
-| cro_formularios_friccion | conversion | 30.0 | 5 | 1.0 | 0.0 | 0.0 | 0.0 |
-| cro_precios_coherencia | conversion | 30.0 | 7 | 1.0 | 0.0 | 0.0 | 0.0 |
-| cro_upsell_momentos | conversion | 30.0 | 5 | 1.0 | 0.0 | 0.0 | 0.0 |
-| datos_alertas_caida | datos | 30.0 | 5 | 1.0 | 0.0 | 0.0 | 0.0 |
-| datos_idiomas | datos | 30.0 | 7 | 1.0 | 0.0 | 0.0 | 0.0 |
-| datos_secretos | cumplimiento | 30.0 | 7 | 1.0 | 0.0 | 0.0 | 0.0 |
-| leg_cookies_consentimiento | cumplimiento | 30.0 | 5 | 1.0 | 0.0 | 0.0 | 0.0 |
-| leg_frases_prohibidas | cumplimiento | 30.0 | 7 | 1.0 | 0.0 | 0.0 | 0.0 |
-| leg_fuentes | cumplimiento | 30.0 | 7 | 1.0 | 0.0 | 0.0 | 0.0 |
+| com_asistente_cobertura | comunidad | 30.0 | 8 | 1.0 | 0.0 | 0.0 | 0.0 |
+| cro_formularios_friccion | conversion | 30.0 | 6 | 1.0 | 0.0 | 0.0 | 0.0 |
+| cro_precios_coherencia | conversion | 30.0 | 8 | 1.0 | 0.0 | 0.0 | 0.0 |
+| cro_upsell_momentos | conversion | 30.0 | 6 | 1.0 | 0.0 | 0.0 | 0.0 |
+| datos_alertas_caida | datos | 30.0 | 6 | 1.0 | 0.0 | 0.0 | 0.0 |
+| datos_idiomas | datos | 30.0 | 8 | 1.0 | 0.0 | 0.0 | 0.0 |
+| datos_secretos | cumplimiento | 30.0 | 8 | 1.0 | 0.0 | 0.0 | 0.0 |
+| leg_cookies_consentimiento | cumplimiento | 30.0 | 6 | 1.0 | 0.0 | 0.0 | 0.0 |
+| leg_frases_prohibidas | cumplimiento | 30.0 | 8 | 1.0 | 0.0 | 0.0 | 0.0 |
+| leg_fuentes | cumplimiento | 30.0 | 8 | 1.0 | 0.0 | 0.0 | 0.0 |
 
 — Cenizas, Aprendizaje y evolucion de RealTribu

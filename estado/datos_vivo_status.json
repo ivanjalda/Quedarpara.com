@@ -1,11 +1,11 @@
 {
  "motor": "datos_vivo_status",
  "firma": "— Llama, Datos y fiabilidad de RealTribu",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "resultado": {
   "revisadas": 17,
   "fallan": [],
   "lentas": [],
-  "media_ms": 84
+  "media_ms": 75
  }
 }

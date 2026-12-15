@@ -1,10 +1,13 @@
 # Variantes de titulares y botones para pruebas A/B
 
-> Motor `cro_titulares` · RealTribu · 2026-12-09
+> Motor `cro_titulares` · RealTribu · 2026-12-15
 > Estado: **borrador** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 **Origen:** plantilla propia con datos reales de la web (sin IA hoy)
 
+- [es] https://realtribu.com/ciudades/
+  - H1: Conocer gente en tu ciudad: lo que necesitas saber | ¿Conocer gente en tu ciudad? Empieza aqui | Conocer gente en tu ciudad, paso a paso
+  - Botones: Empieza gratis | Ver la guia
 - [es] https://realtribu.com/planes/
   - H1: Todos los planes para quedar: lo que necesitas saber | ¿Todos los planes para quedar? Empieza aqui | Todos los planes para quedar, paso a paso
   - Botones: Empieza gratis | Ver la guia
@@ -26,9 +29,9 @@
 - [es] https://realtribu.com/planes/cenar.html
   - H1: Quedar para cenar: lo que necesitas saber | ¿Quedar para cenar? Empieza aqui | Quedar para cenar, paso a paso
   - Botones: Empieza gratis | Ver la guia
-- [es] https://realtribu.com/planes/amigosmundo.html
-  - H1: Quedar para amigos de otros países: lo que necesitas saber | ¿Quedar para amigos de otros países? Empieza aqui | Quedar para amigos de otros países, paso a paso
-  - Botones: Empieza gratis | Ver la guia
+- [en] https://realtribu.com/ciudades/en/
+  - H1: Make friends in your city: lo que necesitas saber | Make friends in your city? Start here | Make friends in your city, step by step
+  - Botones: Start free | See the guide
 - [en] https://realtribu.com/planes/en/
   - H1: Every plan to meet people: lo que necesitas saber | Every plan to meet people? Start here | Every plan to meet people, step by step
   - Botones: Start free | See the guide
@@ -49,9 +52,6 @@
   - Botones: Start free | See the guide
 - [en] https://realtribu.com/planes/en/correr.html
   - H1: Meet people for running: lo que necesitas saber | Meet people for running? Start here | Meet people for running, step by step
-  - Botones: Start free | See the guide
-- [en] https://realtribu.com/planes/en/padel.html
-  - H1: Meet people for padel: lo que necesitas saber | Meet people for padel? Start here | Meet people for padel, step by step
   - Botones: Start free | See the guide
 
 — Brasa, Jefe de conversion de RealTribu
