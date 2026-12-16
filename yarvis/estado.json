@@ -3,7 +3,7 @@
  "repo": "Quedarpara.com",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-16T05:53:11+00:00",
+ "actualizado": "2026-12-16T17:04:23+00:00",
  "dominio": "realtribu.com",
  "web": {
   "responde": true,
@@ -77,9 +77,59 @@
   ]
  },
  "ejecuciones": {
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T16:17:30Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T15:57:32Z",
+   "fallos_recientes": 0
+  },
+  "pruebas.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T15:36:41Z",
+   "fallos_recientes": 0
+  },
+  "c16-viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T15:33:18Z",
+   "fallos_recientes": 0
+  },
   "telegram.yml": {
    "resultado": "success",
-   "fecha": "2026-12-16T03:53:18Z",
+   "fecha": "2026-12-16T15:03:58Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T11:56:18Z",
+   "fallos_recientes": 0
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T08:06:10Z",
+   "fallos_recientes": 0
+  },
+  "soporte.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T08:03:46Z",
+   "fallos_recientes": 0
+  },
+  "relaciones.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T08:01:32Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T06:01:42Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T05:53:18Z",
    "fallos_recientes": 0
   },
   "gestion.yml": {
@@ -87,59 +137,9 @@
    "fecha": "2026-12-16T02:39:52Z",
    "fallos_recientes": 0
   },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T01:29:57Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T01:04:37Z",
-   "fallos_recientes": 0
-  },
-  "pruebas.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T00:42:08Z",
-   "fallos_recientes": 0
-  },
-  "c16-viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T00:37:47Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T23:50:33Z",
-   "fallos_recientes": 0
-  },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T16:52:43Z",
-   "fallos_recientes": 0
-  },
-  "soporte.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T16:48:35Z",
-   "fallos_recientes": 0
-  },
   "c16-seo-diario.yml": {
    "resultado": "success",
    "fecha": "2026-12-15T15:34:24Z",
-   "fallos_recientes": 0
-  },
-  "relaciones.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T13:17:45Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T11:58:36Z",
-   "fallos_recientes": 0
-  },
-  "motores80.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T10:11:33Z",
    "fallos_recientes": 0
   },
   "c16-prediccion.yml": {
