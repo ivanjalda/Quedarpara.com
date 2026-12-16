@@ -29,7 +29,7 @@
   "es": "Encuentra tu plan en realtribu.com",
   "en": "Find your plan at realtribu.com"
  },
- "cta_destinos": "premium|planes/|unirme|join|registr|signup|cuenta",
+ "cta_destinos": "premium|planes/|#plan-|unirme|join|registr|signup|cuenta",
  "canales": [
   "instagram",
   "tiktok",
