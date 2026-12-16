@@ -1,6 +1,3 @@
 User-agent: *
-Disallow: /estado/
-Disallow: /propuestas/
-Disallow: /motores/
 Allow: /
 Sitemap: https://realtribu.com/sitemap.xml
