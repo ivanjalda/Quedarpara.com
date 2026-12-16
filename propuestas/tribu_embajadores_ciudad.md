@@ -1,6 +1,6 @@
 # Programa de embajadores por ciudad
 
-> Motor `tribu_embajadores_ciudad` · RealTribu · 2026-12-15
+> Motor `tribu_embajadores_ciudad` · RealTribu · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 ## Perfil

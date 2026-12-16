@@ -1,7 +1,7 @@
 {
  "motor": "tribu_reglas_comunidad_cobertura",
  "firma": "— Guardia, Seguridad y legal de RealTribu",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "resultado": {
   "matriz": [
    [
@@ -10,7 +10,7 @@
     "si",
     "si",
     "si",
-    "NO"
+    "si"
    ],
    [
     "terminos",
@@ -38,10 +38,6 @@
    ]
   ],
   "faltan_en_guia_o_terminos": [
-   [
-    "guia de seguridad",
-    "ubicacion no exacta"
-   ],
    [
     "terminos",
     "ubicacion no exacta"

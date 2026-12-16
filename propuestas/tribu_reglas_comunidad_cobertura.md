@@ -1,11 +1,11 @@
 # Reglas de seguridad y comunidad: cobertura
 
-> Motor `tribu_reglas_comunidad_cobertura` · RealTribu · 2026-12-15
+> Motor `tribu_reglas_comunidad_cobertura` · RealTribu · 2026-12-16
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Lugar | lugar publico | avisar a alguien | denuncia o bloqueo | mayores de 18 | ubicacion no exacta |
 |---|---|---|---|---|---|
-| guia de seguridad | si | si | si | si | NO |
+| guia de seguridad | si | si | si | si | si |
 | terminos | si | si | si | si | NO |
 | portada | si | si | si | si | si |
 | faq de ciudad | NO | NO | si | si | si |

@@ -1,22 +1,23 @@
 # Paginas a actualizar primero
 
-> Motor `contenido_actualizacion` · RealTribu · 2026-12-15
+> Motor `contenido_actualizacion` · RealTribu · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas escritas a mano ordenadas por dias sin cambios (fuente: historial git):
 
 | Dias | Pagina | Palabras | Titulo |
 |---|---|---|---|
-| 4 | legal/privacy/index.html | 394 | Política de privacidad / RealTribu |
-| 4 | en/legal/privacy/index.html | 393 | Privacy policy / RealTribu |
-| 4 | legal/terms/index.html | 359 | Condiciones de uso / RealTribu |
-| 4 | en/legal/terms/index.html | 336 | Terms of use / RealTribu |
-| 4 | legal/cookies/index.html | 316 | Política de cookies / RealTribu |
-| 4 | en/legal/cookies/index.html | 296 | Cookie policy / RealTribu |
-| 4 | guias/amigos-ciudad-nueva.html | 295 | Cómo hacer amigos en una ciudad nueva: guía práctica /  |
-| 4 | guias/en/how-to-make-friends-in-a-new-city.html | 279 | How to make friends in a new city: a practical guide /  |
-| 4 | legal/index.html | 278 | Aviso legal, privacidad y normas / RealTribu |
-| 4 | en/legal/index.html | 271 | Legal notice, privacy and rules / RealTribu |
+| 3 | legal/terms/index.html | 359 | Condiciones de uso / RealTribu |
+| 3 | en/legal/terms/index.html | 336 | Terms of use / RealTribu |
+| 3 | legal/cookies/index.html | 316 | Política de cookies / RealTribu |
+| 3 | en/legal/cookies/index.html | 296 | Cookie policy / RealTribu |
+| 3 | guias/amigos-ciudad-nueva.html | 295 | Cómo hacer amigos en una ciudad nueva: guía práctica /  |
+| 3 | guias/en/how-to-make-friends-in-a-new-city.html | 279 | How to make friends in a new city: a practical guide /  |
+| 3 | legal/index.html | 278 | Aviso legal, privacidad y normas / RealTribu |
+| 3 | en/legal/index.html | 271 | Legal notice, privacy and rules / RealTribu |
+| 1 | en/legal/privacy/index.html | 431 | Privacy policy / RealTribu |
+| 1 | legal/privacy/index.html | 431 | Política de privacidad / RealTribu |
+| 1 | guias/primera-quedada-segura.html | 253 | Primera quedada con gente nueva: consejos / RealTribu |
 
 ## Brief de actualizacion (para cada una)
 - Comprobar cifras, enlaces y capturas; anadir 1 dato nuevo de este mes (fuente publica o dato propio).
