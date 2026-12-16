@@ -39,6 +39,20 @@ def secciones(ctx):
         return out
 
 
+def nombres_en_planes(ctx):
+    """{slug_plan: nombre en ingles} leido de planes/en/index.html, para que las paginas en ingles no enseñen nombres en español."""
+    with _C:
+        c = getattr(ctx, "_tribu_sec_en", None)
+        if c is not None:
+            return c
+        h = leer_texto("planes/en/index.html") or ""
+        out = {}
+        for href, txt in re.findall(r'(?is)<a class="card" href="/planes/en/([a-z0-9-]+)\.html">(.*?)</a>', h):
+            out[href] = limpia(re.sub(r"<small>.*", "", txt, flags=re.S)).strip()
+        ctx._tribu_sec_en = out
+        return out
+
+
 def ciudades(ctx):
     """{slug: {"nombre": Madrid, "es": ruta, "en": ruta, "navidad": ruta}} de las paginas de ciudad."""
     with _C:
@@ -203,7 +217,8 @@ def tribu_cross_sell_ciudad_plan(ctx):
             sel = rot(cm.group(1), pool, 6)
             if len(sel) < 4:
                 return None
-            li = "".join('<a class="card" href="/%s">%s</a>' % ("planes/en/%s.html" % s if en else "planes/%s.html" % s, esc(sec[s]["nombre"])) for s in sel)
+            n_en = nombres_en_planes(ctx) if en else {}
+            li = "".join('<a class="card" href="/%s">%s</a>' % ("planes/en/%s.html" % s if en else "planes/%s.html" % s, esc(n_en.get(s) or sec[s]["nombre"])) for s in sel)
             tit = ("Popular plans in %s" % ciu.get(cm.group(1), {}).get("nombre", "")) if en else ("Planes populares en %s" % ciu.get(cm.group(1), {}).get("nombre", ""))
         b = bloque_marcado("xsell", '<section style="width:100%%;margin:28px 0"><h2>%s</h2><div class="grid">%s</div></section>' % (esc(tit), li))
         return insertar_antes(html, "</main>", b)
