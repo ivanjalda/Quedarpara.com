@@ -10,9 +10,9 @@
 
 ## 2. Cinco acciones principales para ALTAIR
 1. Dar de alta en «Product Hunt» _(motor captacion_directorios)_
-2. Poner la llamada a la accion en ciudades/index.html (mucha autoridad) _(motor cro_autoridad_enlaces)_
+2. Poner la llamada a la accion en guias/index.html (mucha autoridad) _(motor cro_autoridad_enlaces)_
 3. Subir la llamada a la accion en la plantilla «planes» (290 paginas) _(motor cro_cta_arriba)_
-4. Anadir llamada a la accion en ciudades/index.html _(motor cro_cta_paginas)_
+4. Anadir llamada a la accion en guias/index.html _(motor cro_cta_paginas)_
 5. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
@@ -31,7 +31,7 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 
 ## 6. Salud de los motores
 - Ejecutados hoy: **105**, con fallo: **0**
-- Tiempo total: 9 s · IA usada: ninguna (plantillas propias)
-- Aprendizaje: 132 motores puntuados, confianza baja; menos utiles: calidad_contraste, calidad_enlaces_externos, calidad_json_ld_validez, calidad_velocidad_real, com_asistente_cobertura, cro_formularios_friccion
+- Tiempo total: 12 s · IA usada: ninguna (plantillas propias)
+- Aprendizaje: 132 motores puntuados, confianza media; menos utiles: calidad_contraste, calidad_enlaces_externos, calidad_json_ld_validez, calidad_velocidad_real, com_asistente_cobertura, cro_formularios_friccion
 
 — Fogata, equipo de RealTribu · reporta a ALTAIR

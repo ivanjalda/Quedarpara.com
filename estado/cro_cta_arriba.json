@@ -4,7 +4,7 @@
  "fecha": "2026-12-16",
  "resultado": {
   "revisadas": 393,
-  "sin_cta": 4,
+  "sin_cta": 2,
   "cta_tarde": 306,
   "ejemplos_tarde": [
    [
@@ -69,8 +69,6 @@
    ]
   ],
   "ejemplos_sin": [
-   "ciudades/en/index.html",
-   "ciudades/index.html",
    "guias/en/index.html",
    "guias/index.html"
   ]

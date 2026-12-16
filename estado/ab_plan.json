@@ -67,37 +67,37 @@
    "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
   },
   {
-   "pagina": "legal/privacy/index.html",
-   "idioma": "es",
-   "variantes_h1": [
-    "Política de privacidad",
-    "Política de privacidad: empieza gratis hoy",
-    "¿Listo para política? Pruebalo sin coste"
-   ],
-   "metrica": "clic_premium + registro",
-   "reparto": "50/50 por hash del visitante anonimo",
-   "duracion_min_dias": 14,
-   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
-  },
-  {
-   "pagina": "legal/terms/index.html",
-   "idioma": "es",
-   "variantes_h1": [
-    "Condiciones de uso",
-    "Condiciones de uso: empieza gratis hoy",
-    "¿Listo para condiciones? Pruebalo sin coste"
-   ],
-   "metrica": "clic_premium + registro",
-   "reparto": "50/50 por hash del visitante anonimo",
-   "duracion_min_dias": 14,
-   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
-  },
-  {
    "pagina": "planes/en/desconocidos.html",
    "idioma": "en",
    "variantes_h1": [
     "Meet people for dinner with strangers",
     "Meet people for dinner with strangers: start free today",
+    "Ready to meet? Try it at no cost"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "planes/desconocidos.html",
+   "idioma": "es",
+   "variantes_h1": [
+    "Quedar para cena con desconocidos",
+    "Quedar para cena con desconocidos: empieza gratis hoy",
+    "¿Listo para quedar? Pruebalo sin coste"
+   ],
+   "metrica": "clic_premium + registro",
+   "reparto": "50/50 por hash del visitante anonimo",
+   "duracion_min_dias": 14,
+   "decision": "elegir la variante con mas clics_premium/visitas si hay al menos 100 clics en total y la diferencia supera el 20 %"
+  },
+  {
+   "pagina": "planes/en/fiesta.html",
+   "idioma": "en",
+   "variantes_h1": [
+    "Meet people for partying",
+    "Meet people for partying: start free today",
     "Ready to meet? Try it at no cost"
    ],
    "metrica": "clic_premium + registro",

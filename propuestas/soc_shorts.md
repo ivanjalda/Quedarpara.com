@@ -11,12 +11,6 @@
 - [es] **Titulo:** Todos los planes para quedar · RealTribu | RealTribu
   **Descripcion:** Quedar para correr, salir de fiesta, cenar, ir al cine, hablar o conocer gente: 154 planes. https://realtribu.com/planes/?utm_source=youtube&utm_medium=social&utm_campaign=shorts
   **Formato:** short vertical de menos de 45 s con titulo claro y logo
-- [es] **Titulo:** Política de privacidad | RealTribu
-  **Descripcion:** Qué datos guardamos en RealTribu, para qué y cómo borrarlos. https://realtribu.com/legal/privacy/?utm_source=youtube&utm_medium=social&utm_campaign=shorts
-  **Formato:** short vertical de menos de 45 s con titulo claro y logo
-- [es] **Titulo:** Condiciones de uso | RealTribu
-  **Descripcion:** Las reglas para usar RealTribu. https://realtribu.com/legal/terms/?utm_source=youtube&utm_medium=social&utm_campaign=shorts
-  **Formato:** short vertical de menos de 45 s con titulo claro y logo
 - [es] **Titulo:** Quedar para cena con desconocidos | RealTribu
   **Descripcion:** Encuentra gente para cena con desconocidos en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu. https://realtribu.com/planes/desconocidos.html?utm_source=youtube&utm_medium=social&utm_campaign=shorts
   **Formato:** short vertical de menos de 45 s con titulo claro y logo
@@ -28,6 +22,12 @@
   **Formato:** short vertical de menos de 45 s con titulo claro y logo
 - [es] **Titulo:** Quedar para cenar | RealTribu
   **Descripcion:** Encuentra gente para cenar en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu. https://realtribu.com/planes/cenar.html?utm_source=youtube&utm_medium=social&utm_campaign=shorts
+  **Formato:** short vertical de menos de 45 s con titulo claro y logo
+- [es] **Titulo:** Quedar para amigos de otros países | RealTribu
+  **Descripcion:** Encuentra gente para amigos de otros países en tu ciudad. Gente real, planes reales. Gratis. Crea tu perfil gratis en RealTribu. https://realtribu.com/planes/amigosmundo.html?utm_source=youtube&utm_medium=social&utm_campaign=shorts
+  **Formato:** short vertical de menos de 45 s con titulo claro y logo
+- [es] **Titulo:** Política de privacidad | RealTribu
+  **Descripcion:** Qué datos guardamos en RealTribu, para qué y cómo borrarlos. https://realtribu.com/legal/privacy/?utm_source=youtube&utm_medium=social&utm_campaign=shorts
   **Formato:** short vertical de menos de 45 s con titulo claro y logo
 - [en] **Titulo:** Meet new people in your city | RealTribu
   **Descripcion:** Make friends and meet new people in Miami, New York, Los Angeles, Chicago, Madrid, Barcelona and more cities. https://realtribu.com/ciudades/en/?utm_source=youtube&utm_medium=social&utm_campaign=shorts
@@ -50,8 +50,8 @@
 - [en] **Titulo:** Meet people for friends from other countries | RealTribu
   **Descripcion:** Find people for friends from other countries in your city. Real people, real plans. Free. Create your free profile on RealTribu. https://realtribu.com/planes/en/amigosmundo.html?utm_source=youtube&utm_medium=social&utm_campaign=shorts
   **Formato:** short vertical de menos de 45 s con titulo claro y logo
-- [en] **Titulo:** Meet people for running | RealTribu
-  **Descripcion:** Find people for running in your city. Real people, real plans. Free. Create your free profile on RealTribu. https://realtribu.com/planes/en/correr.html?utm_source=youtube&utm_medium=social&utm_campaign=shorts
+- [en] **Titulo:** Privacy policy | RealTribu
+  **Descripcion:** What data RealTribu keeps, why, and how to delete it. https://realtribu.com/en/legal/privacy/?utm_source=youtube&utm_medium=social&utm_campaign=shorts
   **Formato:** short vertical de menos de 45 s con titulo claro y logo
 
 — Humo, Redes sociales de RealTribu

@@ -6,7 +6,7 @@
 | Momento | Paginas | Con oferta | Cobertura |
 |---|---|---|---|
 | Tras elegir un plan gratuito (Deportes) | 18 | 18 | 100 % |
-| Paginas de ciudad | 83 | 81 | 97 % |
+| Paginas de ciudad | 83 | 83 | 100 % |
 | Guias de seguridad y amistad | 10 | 8 | 80 % |
 | Planes Premium (no adultos) | 10 | 10 | 100 % |
 

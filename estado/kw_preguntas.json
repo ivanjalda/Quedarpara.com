@@ -26,26 +26,6 @@
    },
    {
     "idioma": "es",
-    "pregunta": "¿Como funciona política de privacidad?",
-    "pagina": "https://realtribu.com/legal/privacy/"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con política de privacidad?",
-    "pagina": "https://realtribu.com/legal/privacy/"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Como funciona condiciones de uso?",
-    "pagina": "https://realtribu.com/legal/terms/"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con condiciones de uso?",
-    "pagina": "https://realtribu.com/legal/terms/"
-   },
-   {
-    "idioma": "es",
     "pregunta": "¿Como funciona quedar para cena con desconocidos?",
     "pagina": "https://realtribu.com/planes/desconocidos.html"
    },
@@ -93,6 +73,26 @@
     "idioma": "es",
     "pregunta": "¿Que errores evitar con quedar para amigos de otros países?",
     "pagina": "https://realtribu.com/planes/amigosmundo.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona política de privacidad?",
+    "pagina": "https://realtribu.com/legal/privacy/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con política de privacidad?",
+    "pagina": "https://realtribu.com/legal/privacy/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona condiciones de uso?",
+    "pagina": "https://realtribu.com/legal/terms/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con condiciones de uso?",
+    "pagina": "https://realtribu.com/legal/terms/"
    },
    {
     "idioma": "es",
@@ -196,6 +196,26 @@
    },
    {
     "idioma": "en",
+    "pregunta": "How does privacy policy work?",
+    "pagina": "https://realtribu.com/en/legal/privacy/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with privacy policy?",
+    "pagina": "https://realtribu.com/en/legal/privacy/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "How does terms of use work?",
+    "pagina": "https://realtribu.com/en/legal/terms/"
+   },
+   {
+    "idioma": "en",
+    "pregunta": "What mistakes should you avoid with terms of use?",
+    "pagina": "https://realtribu.com/en/legal/terms/"
+   },
+   {
+    "idioma": "en",
     "pregunta": "How does meet people for running work?",
     "pagina": "https://realtribu.com/planes/en/correr.html"
    },
@@ -223,26 +243,6 @@
     "idioma": "en",
     "pregunta": "What mistakes should you avoid with meet people for padel?",
     "pagina": "https://realtribu.com/planes/en/padel.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "How does meet people for gym work?",
-    "pagina": "https://realtribu.com/planes/en/gimnasio.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "What mistakes should you avoid with meet people for gym?",
-    "pagina": "https://realtribu.com/planes/en/gimnasio.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "How does meet people for concerts work?",
-    "pagina": "https://realtribu.com/planes/en/conciertos.html"
-   },
-   {
-    "idioma": "en",
-    "pregunta": "What mistakes should you avoid with meet people for concerts?",
-    "pagina": "https://realtribu.com/planes/en/conciertos.html"
    }
   ]
  }

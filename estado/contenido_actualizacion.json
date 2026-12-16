@@ -6,38 +6,6 @@
   "revisadas": 11,
   "mas_antiguas": [
    [
-    "legal/terms/index.html",
-    3
-   ],
-   [
-    "en/legal/terms/index.html",
-    3
-   ],
-   [
-    "legal/cookies/index.html",
-    3
-   ],
-   [
-    "en/legal/cookies/index.html",
-    3
-   ],
-   [
-    "guias/amigos-ciudad-nueva.html",
-    3
-   ],
-   [
-    "guias/en/how-to-make-friends-in-a-new-city.html",
-    3
-   ],
-   [
-    "legal/index.html",
-    3
-   ],
-   [
-    "en/legal/index.html",
-    3
-   ],
-   [
     "en/legal/privacy/index.html",
     1
    ],
@@ -46,8 +14,40 @@
     1
    ],
    [
-    "guias/primera-quedada-segura.html",
+    "legal/terms/index.html",
     1
+   ],
+   [
+    "en/legal/terms/index.html",
+    1
+   ],
+   [
+    "legal/cookies/index.html",
+    1
+   ],
+   [
+    "en/legal/cookies/index.html",
+    1
+   ],
+   [
+    "legal/index.html",
+    1
+   ],
+   [
+    "en/legal/index.html",
+    1
+   ],
+   [
+    "guias/amigos-ciudad-nueva.html",
+    0
+   ],
+   [
+    "guias/en/how-to-make-friends-in-a-new-city.html",
+    0
+   ],
+   [
+    "guias/primera-quedada-segura.html",
+    0
    ]
   ]
  }

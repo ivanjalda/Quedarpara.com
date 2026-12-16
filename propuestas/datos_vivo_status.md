@@ -6,21 +6,21 @@
 | URL | Codigo | ms | KB |
 |---|---|---|---|
 | https://realtribu.com/ | 200 | 216 | 151 |
-| https://realtribu.com/en/ | 200 | 172 | 140 |
-| https://realtribu.com/ciudades/ | 200 | 203 | 7 |
-| https://realtribu.com/planes/ | 200 | 162 | 22 |
-| https://realtribu.com/legal/privacy/ | 200 | 132 | 8 |
-| https://realtribu.com/legal/terms/ | 200 | 126 | 8 |
-| https://realtribu.com/planes/desconocidos.html | 200 | 135 | 7 |
-| https://realtribu.com/planes/fiesta.html | 200 | 100 | 7 |
-| https://realtribu.com/planes/brunch.html | 200 | 180 | 7 |
-| https://realtribu.com/planes/cenar.html | 200 | 107 | 7 |
-| https://realtribu.com/planes/amigosmundo.html | 200 | 119 | 7 |
-| https://realtribu.com/planes/correr.html | 200 | 116 | 7 |
-| https://realtribu.com/planes/patinaje.html | 200 | 110 | 7 |
-| https://realtribu.com/planes/padel.html | 200 | 141 | 7 |
-| https://realtribu.com/planes/gimnasio.html | 200 | 115 | 7 |
-| https://realtribu.com/planes/conciertos.html | 200 | 111 | 7 |
-| https://realtribu.com/?lang=en | 200 | 16 | 151 |
+| https://realtribu.com/en/ | 200 | 165 | 140 |
+| https://realtribu.com/ciudades/ | 200 | 157 | 8 |
+| https://realtribu.com/planes/ | 200 | 146 | 22 |
+| https://realtribu.com/planes/desconocidos.html | 200 | 127 | 8 |
+| https://realtribu.com/planes/fiesta.html | 200 | 117 | 7 |
+| https://realtribu.com/planes/brunch.html | 200 | 133 | 7 |
+| https://realtribu.com/planes/cenar.html | 200 | 119 | 7 |
+| https://realtribu.com/planes/amigosmundo.html | 200 | 148 | 7 |
+| https://realtribu.com/legal/privacy/ | 200 | 146 | 8 |
+| https://realtribu.com/legal/terms/ | 200 | 137 | 8 |
+| https://realtribu.com/planes/correr.html | 200 | 124 | 7 |
+| https://realtribu.com/planes/patinaje.html | 200 | 111 | 7 |
+| https://realtribu.com/planes/padel.html | 200 | 105 | 7 |
+| https://realtribu.com/planes/gimnasio.html | 200 | 260 | 7 |
+| https://realtribu.com/planes/conciertos.html | 200 | 105 | 7 |
+| https://realtribu.com/?lang=en | 200 | 47 | 151 |
 
 — Llama, Datos y fiabilidad de RealTribu

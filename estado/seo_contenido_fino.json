@@ -19,10 +19,6 @@
     145
    ],
    [
-    "ciudades/index.html",
-    146
-   ],
-   [
     "planes/cumples.html",
     147
    ],
@@ -37,10 +33,6 @@
    [
     "planes/primerizos.html",
     147
-   ],
-   [
-    "ciudades/en/index.html",
-    148
    ],
    [
     "planes/en/cuidarmascotas.html",
@@ -88,6 +80,14 @@
    ],
    [
     "planes/en/crucero.html",
+    154
+   ],
+   [
+    "planes/en/mindfulness.html",
+    154
+   ],
+   [
+    "planes/en/mochilero.html",
     154
    ]
   ]

@@ -6,117 +6,109 @@
   "top": [
    [
     "index.html",
-    21.74
+    21.28
    ],
    [
     "planes/index.html",
-    14.71
+    14.11
    ],
    [
     "ciudades/index.html",
-    12.11
-   ],
-   [
-    "legal/privacy/index.html",
-    8.63
-   ],
-   [
-    "legal/terms/index.html",
-    8.63
+    11.92
    ],
    [
     "planes/en/index.html",
-    8.61
+    9.22
    ],
    [
     "ciudades/en/index.html",
-    8.04
+    8.18
+   ],
+   [
+    "legal/privacy/index.html",
+    7.36
+   ],
+   [
+    "legal/terms/index.html",
+    7.36
    ],
    [
     "legal/index.html",
-    6.34
+    5.9
    ],
    [
     "legal/cookies/index.html",
-    6.27
-   ],
-   [
-    "guias/index.html",
-    3.01
+    5.84
    ],
    [
     "en/legal/privacy/index.html",
-    2.16
+    3.3
    ],
    [
     "en/legal/terms/index.html",
-    2.16
+    3.3
    ],
    [
-    "planes/en/fiesta.html",
-    2.0
-   ],
-   [
-    "planes/en/desconocidos.html",
-    1.94
-   ],
-   [
-    "planes/brunch.html",
-    1.91
-   ],
-   [
-    "planes/cenar.html",
-    1.91
+    "guias/index.html",
+    2.95
    ],
    [
     "en/legal/cookies/index.html",
-    1.87
+    2.17
    ],
    [
-    "planes/fiesta.html",
-    1.81
+    "planes/en/fiesta.html",
+    2.14
    ],
    [
     "en/legal/index.html",
+    2.11
+   ],
+   [
+    "planes/en/desconocidos.html",
+    2.08
+   ],
+   [
+    "planes/brunch.html",
+    1.9
+   ],
+   [
+    "planes/cenar.html",
+    1.89
+   ],
+   [
+    "planes/fiesta.html",
     1.8
    ],
    [
     "planes/desconocidos.html",
-    1.78
+    1.77
    ],
    [
     "planes/correr.html",
-    1.75
-   ],
-   [
-    "planes/amigosmundo.html",
-    1.74
+    1.73
    ],
    [
     "planes/en/brunch.html",
-    1.71
+    1.73
    ],
    [
     "planes/en/cenar.html",
-    1.71
+    1.72
+   ],
+   [
+    "planes/amigosmundo.html",
+    1.72
    ],
    [
     "planes/padel.html",
-    1.7
+    1.68
    ]
   ],
   "con_autoridad_sin_cta": [
    [
-    "ciudades/index.html",
-    12.11
-   ],
-   [
-    "ciudades/en/index.html",
-    8.04
-   ],
-   [
     "guias/index.html",
-    3.01
+    2.95
    ]
   ]
  }

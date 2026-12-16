@@ -307,6 +307,62 @@
    "idioma": "en",
    "enlace": "https://realtribu.com/planes/en/yoga.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202701",
    "gancho": "Before you decide, check this: Meet people for outdoor yoga"
+  },
+  "pinterest|es|https://realtribu.com/legal/privacy/": {
+   "primera_vez": "2026-12-16",
+   "canal": "pinterest",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/legal/privacy/?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Lo que casi nadie te explica: Política de privacidad"
+  },
+  "facebook|en|https://realtribu.com/en/legal/terms/": {
+   "primera_vez": "2026-12-16",
+   "canal": "facebook",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/en/legal/terms/?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "What most people never explain: Terms of use"
+  },
+  "telegram|en|https://realtribu.com/planes/en/senderismo.html": {
+   "primera_vez": "2026-12-16",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/senderismo.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Before you decide, check this: Meet people for hiking"
+  },
+  "tiktok|en|https://realtribu.com/planes/en/voley.html": {
+   "primera_vez": "2026-12-16",
+   "canal": "tiktok",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/planes/en/voley.html?utm_source=tiktok&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "If this is you, read: Meet people for beach volleyball"
+  },
+  "facebook|en|https://realtribu.com/ciudades/en/miami.html": {
+   "primera_vez": "2026-12-16",
+   "canal": "facebook",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/miami.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Meet people in Miami: the 30-second version"
+  },
+  "telegram|en|https://realtribu.com/ciudades/en/phoenix.html": {
+   "primera_vez": "2026-12-16",
+   "canal": "telegram",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/phoenix.html?utm_source=telegram&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "What most people never explain: Meet people in Phoenix"
+  },
+  "facebook|en|https://realtribu.com/ciudades/en/las-vegas.html": {
+   "primera_vez": "2026-12-16",
+   "canal": "facebook",
+   "idioma": "en",
+   "enlace": "https://realtribu.com/ciudades/en/las-vegas.html?utm_source=facebook&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Before you decide, check this: Meet people in Las Vegas"
+  },
+  "instagram|es|https://realtribu.com/planes/brunch.html": {
+   "primera_vez": "2026-12-16",
+   "canal": "instagram",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/brunch.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Quedar para brunch: lo esencial en 30 segundos"
   }
  }
 }

@@ -3,9 +3,9 @@
 > Motor `cro_cta_arriba` · RealTribu · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas revisadas: 393. Sin llamada a la accion: 4. Con la primera llamada pasado el 35 %: 306.
+Paginas revisadas: 393. Sin llamada a la accion: 2. Con la primera llamada pasado el 35 %: 306.
 
-Por plantilla (carpeta): demasiado abajo {'planes': 290, 'guias': 8, 'legal': 4, 'en': 4}; sin llamada {'ciudades': 2, 'guias': 2}. Si una carpeta concentra casi todo, es un solo cambio de plantilla, no cientos de arreglos.
+Por plantilla (carpeta): demasiado abajo {'planes': 290, 'guias': 8, 'legal': 4, 'en': 4}; sin llamada {'guias': 2}. Si una carpeta concentra casi todo, es un solo cambio de plantilla, no cientos de arreglos.
 
 | % del contenido | Pagina |
 |---|---|
@@ -40,6 +40,6 @@ Por plantilla (carpeta): demasiado abajo {'planes': 290, 'guias': 8, 'legal': 4,
 | 68 | planes/comersano.html |
 | 67 | planes/spa.html |
 
-Sin llamada: ciudades/en/index.html, ciudades/index.html, guias/en/index.html, guias/index.html
+Sin llamada: guias/en/index.html, guias/index.html
 
 — Brasa, Jefe de conversion de RealTribu

@@ -7,10 +7,6 @@
 - [es] ¿Que errores evitar con conocer gente en tu ciudad? → anadir a https://realtribu.com/ciudades/
 - [es] ¿Como funciona todos los planes para quedar · realtribu? → anadir a https://realtribu.com/planes/
 - [es] ¿Que errores evitar con todos los planes para quedar · realtribu? → anadir a https://realtribu.com/planes/
-- [es] ¿Como funciona política de privacidad? → anadir a https://realtribu.com/legal/privacy/
-- [es] ¿Que errores evitar con política de privacidad? → anadir a https://realtribu.com/legal/privacy/
-- [es] ¿Como funciona condiciones de uso? → anadir a https://realtribu.com/legal/terms/
-- [es] ¿Que errores evitar con condiciones de uso? → anadir a https://realtribu.com/legal/terms/
 - [es] ¿Como funciona quedar para cena con desconocidos? → anadir a https://realtribu.com/planes/desconocidos.html
 - [es] ¿Que errores evitar con quedar para cena con desconocidos? → anadir a https://realtribu.com/planes/desconocidos.html
 - [es] ¿Como funciona quedar para salir de fiesta? → anadir a https://realtribu.com/planes/fiesta.html
@@ -21,6 +17,10 @@
 - [es] ¿Que errores evitar con quedar para cenar? → anadir a https://realtribu.com/planes/cenar.html
 - [es] ¿Como funciona quedar para amigos de otros países? → anadir a https://realtribu.com/planes/amigosmundo.html
 - [es] ¿Que errores evitar con quedar para amigos de otros países? → anadir a https://realtribu.com/planes/amigosmundo.html
+- [es] ¿Como funciona política de privacidad? → anadir a https://realtribu.com/legal/privacy/
+- [es] ¿Que errores evitar con política de privacidad? → anadir a https://realtribu.com/legal/privacy/
+- [es] ¿Como funciona condiciones de uso? → anadir a https://realtribu.com/legal/terms/
+- [es] ¿Que errores evitar con condiciones de uso? → anadir a https://realtribu.com/legal/terms/
 - [es] ¿Como funciona quedar para correr? → anadir a https://realtribu.com/planes/correr.html
 - [es] ¿Que errores evitar con quedar para correr? → anadir a https://realtribu.com/planes/correr.html
 - [es] ¿Como funciona quedar para patinaje? → anadir a https://realtribu.com/planes/patinaje.html
@@ -41,15 +41,15 @@
 - [en] What mistakes should you avoid with meet people for dinner? → anadir a https://realtribu.com/planes/en/cenar.html
 - [en] How does meet people for friends from other countries work? → anadir a https://realtribu.com/planes/en/amigosmundo.html
 - [en] What mistakes should you avoid with meet people for friends from other countries? → anadir a https://realtribu.com/planes/en/amigosmundo.html
+- [en] How does privacy policy work? → anadir a https://realtribu.com/en/legal/privacy/
+- [en] What mistakes should you avoid with privacy policy? → anadir a https://realtribu.com/en/legal/privacy/
+- [en] How does terms of use work? → anadir a https://realtribu.com/en/legal/terms/
+- [en] What mistakes should you avoid with terms of use? → anadir a https://realtribu.com/en/legal/terms/
 - [en] How does meet people for running work? → anadir a https://realtribu.com/planes/en/correr.html
 - [en] What mistakes should you avoid with meet people for running? → anadir a https://realtribu.com/planes/en/correr.html
 - [en] How does meet people for skating work? → anadir a https://realtribu.com/planes/en/patinaje.html
 - [en] What mistakes should you avoid with meet people for skating? → anadir a https://realtribu.com/planes/en/patinaje.html
 - [en] How does meet people for padel work? → anadir a https://realtribu.com/planes/en/padel.html
 - [en] What mistakes should you avoid with meet people for padel? → anadir a https://realtribu.com/planes/en/padel.html
-- [en] How does meet people for gym work? → anadir a https://realtribu.com/planes/en/gimnasio.html
-- [en] What mistakes should you avoid with meet people for gym? → anadir a https://realtribu.com/planes/en/gimnasio.html
-- [en] How does meet people for concerts work? → anadir a https://realtribu.com/planes/en/conciertos.html
-- [en] What mistakes should you avoid with meet people for concerts? → anadir a https://realtribu.com/planes/en/conciertos.html
 
 — Mapa, Jefa de SEO local de RealTribu

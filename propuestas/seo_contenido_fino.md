@@ -9,12 +9,10 @@ Paginas con menos de 200 palabras: 313 de 440. Por carpeta: {'planes': 255, 'ciu
 |---|---|---|
 | planes/en/parque.html | 144 | Meet people for playground / Find people for playground in y |
 | guias/index.html | 145 | Guías para hacer amigos y quedar / RealTribu |
-| ciudades/index.html | 146 | Conocer gente en tu ciudad / RealTribu |
 | planes/cumples.html | 147 | Quedar para cumpleaños infantiles / Gente para cumpleaños in |
 | planes/meditacion.html | 147 | Quedar para meditación / Gente para meditación en tu ciudad  |
 | planes/parque.html | 147 | Quedar para parque infantil / Gente para parque infantil en  |
 | planes/primerizos.html | 147 | Quedar para padres primerizos / Gente para padres primerizos |
-| ciudades/en/index.html | 148 | Meet new people in your city / RealTribu |
 | planes/en/cuidarmascotas.html | 149 | Meet people for pet-sitting swaps / Find people for pet-sitt |
 | planes/en/cumples.html | 149 | Meet people for kids' birthdays / Find people for kids' birt |
 | planes/en/gatos.html | 149 | Meet people for cat lovers / Find people for cat lovers in y |
@@ -57,6 +55,8 @@ Paginas con menos de 200 palabras: 313 de 440. Por carpeta: {'planes': 255, 'ciu
 | planes/padel.html | 157 | Quedar para pádel / Gente para pádel en tu ciudad · RealTrib |
 | planes/patinaje.html | 157 | Quedar para patinaje / Gente para patinaje en tu ciudad · Re |
 | planes/pilates.html | 157 | Quedar para pilates / Gente para pilates en tu ciudad · Real |
+| planes/spa.html | 157 | Quedar para spa y masajes / Gente para spa y masajes en tu c |
+| planes/surf.html | 157 | Quedar para surf / Gente para surf en tu ciudad · RealTribu |
 
 Regla: ampliar con datos propios si la busqueda tiene demanda; si no, fusionar con la pagina madre o marcar noindex.
 

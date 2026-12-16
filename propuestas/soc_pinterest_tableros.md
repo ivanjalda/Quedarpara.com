@@ -7,8 +7,8 @@
 |---|---|---|---|
 | planes | es | 142 | quedar, gente, ciudad, realtribu, cine, acampada |
 | planes | en | 138 | people, meet, find, city, realtribu, cinema |
-| ciudades | en | 54 | realtribu, meet, people, christmas, year, friends |
-| ciudades | es | 27 | navidad, nochevieja, realtribu, gente, quedar, atlanta |
+| ciudades | en | 55 | realtribu, meet, people, christmas, year, friends |
+| ciudades | es | 28 | realtribu, navidad, nochevieja, gente, quedar, conocer |
 | guias | en | 5 | realtribu, friends, make, meet, people, first |
 | guias | es | 4 | realtribu, hacer, amigos, nueva, gente, cómo |
 

@@ -3,15 +3,15 @@
 > Motor `cro_friccion_checkout` · RealTribu · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas con enlace al pago o a los planes: 302. Clics minimos desde la portada: 2.
+Paginas con enlace al pago o a los planes: 358. Clics minimos desde la portada: 1.
 
 | Elemento de confianza | Paginas de pago que lo muestran |
 |---|---|
-| precio visible | 302 |
+| precio visible | 358 |
 | cancelacion | 302 |
 | pago seguro | 0 |
-| contacto | 54 |
-| sin tarjeta o prueba | 302 |
+| contacto | 110 |
+| sin tarjeta o prueba | 358 |
 | devolucion | 0 |
 
 Falta en todas: pago seguro, devolucion.

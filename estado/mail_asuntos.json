@@ -14,14 +14,6 @@
    },
    {
     "idioma": "es",
-    "asunto": "Política de privacidad: lo que debes saber"
-   },
-   {
-    "idioma": "es",
-    "asunto": "Condiciones de uso: lo que debes saber"
-   },
-   {
-    "idioma": "es",
     "asunto": "Quedar para cena con desconocidos: lo que debes saber"
    },
    {
@@ -39,6 +31,14 @@
    {
     "idioma": "es",
     "asunto": "Quedar para amigos de otros países: lo que debes saber"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Política de privacidad: lo que debes saber"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Condiciones de uso: lo que debes saber"
    },
    {
     "idioma": "es",
@@ -74,15 +74,15 @@
    },
    {
     "idioma": "en",
+    "asunto": "Privacy policy: what you need to know"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Terms of use: what you need to know"
+   },
+   {
+    "idioma": "en",
     "asunto": "Meet people for running: what you need to know"
-   },
-   {
-    "idioma": "en",
-    "asunto": "Meet people for skating: what you need to know"
-   },
-   {
-    "idioma": "en",
-    "asunto": "Meet people for padel: what you need to know"
    }
   ]
  }

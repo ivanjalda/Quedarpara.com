@@ -3,7 +3,7 @@
  "firma": "— Llama, Datos y fiabilidad de RealTribu",
  "fecha": "2026-12-16",
  "resultado": {
-  "minutos_dia_estimados": 10.9,
+  "minutos_dia_estimados": 10.8,
   "tope": 20,
   "mas_caros": [
    [
@@ -12,7 +12,7 @@
    ],
    [
     "mantenimiento.yml",
-    1.0
+    0.7
    ],
    [
     "soporte.yml",
@@ -31,11 +31,11 @@
     0.5
    ],
    [
-    "director-yarvis.yml",
+    "c16-seo-diario.yml",
     0.4
    ],
    [
-    "motores80.yml",
+    "director-yarvis.yml",
     0.4
    ]
   ]

@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-16",
- "segundos": 9.5,
+ "segundos": 11.6,
  "motores_ejecutados": 106,
  "fallos": [],
  "aplicados_total": 1,
@@ -8,7 +8,7 @@
  "motores": {
   "aprendizaje": {
    "ok": true,
-   "resumen": "132 motores puntuados (confianza baja); peores: calidad_contraste, calidad_enlaces_externos, calidad_json_ld_validez, calidad_velocidad_real, com_asistente_cobertura",
+   "resumen": "132 motores puntuados (confianza media); peores: calidad_contraste, calidad_enlaces_externos, calidad_json_ld_validez, calidad_velocidad_real, com_asistente_cobertura",
    "h": 14,
    "a": 1,
    "ap": 0,
@@ -20,7 +20,7 @@
    "h": 38,
    "a": 1,
    "ap": 0,
-   "s": 0.69
+   "s": 0.34
   },
   "calidad_contraste": {
    "ok": true,
@@ -28,7 +28,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.18
+   "s": 0.12
   },
   "calidad_enlaces_externos": {
    "ok": true,
@@ -36,7 +36,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.68
+   "s": 0.34
   },
   "calidad_json_ld_validez": {
    "ok": true,
@@ -44,7 +44,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.92
+   "s": 0.49
   },
   "captacion_directorios": {
    "ok": true,
@@ -60,7 +60,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "com_asistente_cobertura": {
    "ok": true,
@@ -68,7 +68,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "com_macros": {
    "ok": true,
@@ -76,7 +76,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.03
+   "s": 0.0
   },
   "com_nps": {
    "ok": true,
@@ -84,7 +84,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.01
   },
   "com_respuestas_resenas": {
    "ok": true,
@@ -92,47 +92,47 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "contenido_actualizacion": {
    "ok": true,
-   "resumen": "11 paginas a mano; las 12 mas antiguas llevan entre 1 y 3 dias sin cambios",
+   "resumen": "11 paginas a mano; las 12 mas antiguas llevan entre 0 y 1 dias sin cambios",
    "h": 11,
    "a": 1,
    "ap": 0,
-   "s": 0.16
+   "s": 0.09
   },
   "cro_autoridad_enlaces": {
    "ok": true,
-   "resumen": "3 de las 25 paginas con mas autoridad no llevan al alta",
-   "h": 3,
+   "resumen": "1 de las 25 paginas con mas autoridad no llevan al alta",
+   "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.07
+   "s": 0.01
   },
   "cro_boton_microcopy": {
    "ok": true,
-   "resumen": "468 botones distintos; 0 genericos y 129 largos",
+   "resumen": "470 botones distintos; 0 genericos y 129 largos",
    "h": 129,
    "a": 1,
    "ap": 0,
-   "s": 0.67
+   "s": 0.39
   },
   "cro_cta_arriba": {
    "ok": true,
-   "resumen": "4 paginas sin llamada a la accion y 306 con ella demasiado abajo (de 393); plantillas mas afectadas: planes, guias, legal",
-   "h": 310,
+   "resumen": "2 paginas sin llamada a la accion y 306 con ella demasiado abajo (de 393); plantillas mas afectadas: planes, guias, legal",
+   "h": 308,
    "a": 1,
    "ap": 0,
-   "s": 0.72
+   "s": 0.35
   },
   "cro_cta_paginas": {
    "ok": true,
-   "resumen": "4 paginas sin llamada a la accion hacia el alta/suscripcion",
-   "h": 4,
+   "resumen": "2 paginas sin llamada a la accion hacia el alta/suscripcion",
+   "h": 2,
    "a": 1,
    "ap": 0,
-   "s": 0.03
+   "s": 0.01
   },
   "cro_embudo_pasos": {
    "ok": true,
@@ -140,7 +140,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.09
+   "s": 0.02
   },
   "cro_estacional": {
    "ok": true,
@@ -148,7 +148,7 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.12
+   "s": 0.06
   },
   "cro_formularios_friccion": {
    "ok": true,
@@ -156,23 +156,23 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.62
+   "s": 0.37
   },
   "cro_friccion_checkout": {
    "ok": true,
-   "resumen": "pago a 2 clics de la portada; faltan junto al pago: pago seguro, devolucion",
+   "resumen": "pago a 1 clics de la portada; faltan junto al pago: pago seguro, devolucion",
    "h": 2,
    "a": 1,
    "ap": 0,
-   "s": 2.02
+   "s": 1.29
   },
   "cro_garantias_confianza": {
    "ok": true,
-   "resumen": "391 paginas con llamada a la accion; rasgo que mas falta: pago_seguro (381)",
-   "h": 1235,
+   "resumen": "393 paginas con llamada a la accion; rasgo que mas falta: pago_seguro (383)",
+   "h": 1239,
    "a": 1,
    "ap": 0,
-   "s": 0.72
+   "s": 0.44
   },
   "cro_landings_canal": {
    "ok": true,
@@ -180,7 +180,7 @@
    "h": 5,
    "a": 6,
    "ap": 0,
-   "s": 0.04
+   "s": 0.02
   },
   "cro_popup_salida": {
    "ok": true,
@@ -188,7 +188,7 @@
    "h": 56,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "cro_precios_coherencia": {
    "ok": true,
@@ -196,7 +196,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.17
+   "s": 0.1
   },
   "cro_prueba_ab_real": {
    "ok": true,
@@ -212,7 +212,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.16
+   "s": 0.05
   },
   "cro_upsell_momentos": {
    "ok": true,
@@ -220,15 +220,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.04
+   "s": 0.02
   },
   "cumplimiento_cambios_normativa": {
    "ok": true,
-   "resumen": "5 fuentes vigiladas; 0 con cambios",
-   "h": 0,
-   "a": 0,
+   "resumen": "5 fuentes vigiladas; 4 con cambios",
+   "h": 4,
+   "a": 1,
    "ap": 0,
-   "s": 2.25
+   "s": 4.43
   },
   "datos_alertas_caida": {
    "ok": true,
@@ -236,15 +236,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.13
+   "s": 0.08
   },
   "datos_cambios_dia": {
    "ok": true,
-   "resumen": "595 paginas: 0 nuevas, 5 cambiadas, 0 borradas desde la ultima vez",
+   "resumen": "595 paginas: 0 nuevas, 80 cambiadas, 0 borradas desde la ultima vez",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.07
+   "s": 0.03
   },
   "datos_dependencias_externas": {
    "ok": true,
@@ -252,7 +252,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.59
+   "s": 0.24
   },
   "datos_ejecuciones": {
    "ok": true,
@@ -260,7 +260,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 8.36
+   "s": 10.89
   },
   "datos_embudo_real": {
    "ok": true,
@@ -268,7 +268,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.06
+   "s": 0.03
   },
   "datos_idiomas": {
    "ok": true,
@@ -276,7 +276,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "datos_kpi": {
    "ok": true,
@@ -284,15 +284,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.02
   },
   "datos_presupuesto_minutos": {
    "ok": true,
-   "resumen": "10.9 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
+   "resumen": "10.8 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 8.39
+   "s": 10.57
   },
   "datos_secretos": {
    "ok": true,
@@ -300,7 +300,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 1.62
+   "s": 1.0
   },
   "datos_tendencia_kpi": {
    "ok": true,
@@ -312,11 +312,11 @@
   },
   "datos_vivo_status": {
    "ok": true,
-   "resumen": "17 paginas clave: 0 fallan, 0 lentas (media 133 ms)",
+   "resumen": "17 paginas clave: 0 fallan, 0 lentas (media 139 ms)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 2.27
+   "s": 2.36
   },
   "datos_workflows_audit": {
    "ok": true,
@@ -324,15 +324,15 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.16
+   "s": 0.1
   },
   "evolucion": {
    "ok": true,
-   "resumen": "14 sustituciones y 6 motores nuevos propuestos (confianza baja)",
+   "resumen": "14 sustituciones y 6 motores nuevos propuestos (confianza media)",
    "h": 14,
    "a": 20,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "informe_director": {
    "ok": true,
@@ -348,7 +348,7 @@
    "h": 15,
    "a": 10,
    "ap": 0,
-   "s": 0.07
+   "s": 0.11
   },
   "kw_preguntas": {
    "ok": true,
@@ -356,7 +356,7 @@
    "h": 48,
    "a": 20,
    "ap": 0,
-   "s": 0.1
+   "s": 0.13
   },
   "leg_avisos_pie": {
    "ok": true,
@@ -372,7 +372,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.84
+   "s": 0.47
   },
   "leg_enlaces_legales": {
    "ok": true,
@@ -388,7 +388,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.06
+   "s": 0.03
   },
   "leg_fuentes": {
    "ok": true,
@@ -404,7 +404,7 @@
    "h": 310,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.03
   },
   "mail_asuntos": {
    "ok": true,
@@ -412,7 +412,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.04
+   "s": 0.03
   },
   "mail_borradores_calidad": {
    "ok": true,
@@ -420,7 +420,7 @@
    "h": 4,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.02
   },
   "mail_estacional_campanas": {
    "ok": true,
@@ -436,7 +436,7 @@
    "h": 0,
    "a": 10,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "mail_pruebas_asunto": {
    "ok": true,
@@ -444,7 +444,7 @@
    "h": 0,
    "a": 24,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "mail_segmentos": {
    "ok": true,
@@ -460,7 +460,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.06
+   "s": 0.0
   },
   "seo_contenido_fino": {
    "ok": true,
@@ -468,7 +468,7 @@
    "h": 313,
    "a": 1,
    "ap": 0,
-   "s": 0.02
+   "s": 0.0
   },
   "seo_descripciones_ajuste": {
    "ok": true,
@@ -484,7 +484,7 @@
    "h": 1,
    "a": 0,
    "ap": 0,
-   "s": 0.19
+   "s": 0.11
   },
   "seo_enlaces_rotos": {
    "ok": true,
@@ -492,7 +492,7 @@
    "h": 12,
    "a": 1,
    "ap": 0,
-   "s": 0.32
+   "s": 0.2
   },
   "seo_hreflang_pares": {
    "ok": true,
@@ -500,7 +500,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.07
+   "s": 0.04
   },
   "seo_indexnow": {
    "ok": true,
@@ -508,7 +508,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.04
+   "s": 0.0
   },
   "seo_intencion_busqueda": {
    "ok": true,
@@ -524,7 +524,7 @@
    "h": 100,
    "a": 8,
    "ap": 0,
-   "s": 0.28
+   "s": 0.18
   },
   "seo_meta_duplicadas": {
    "ok": true,
@@ -540,7 +540,7 @@
    "h": 291,
    "a": 0,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "seo_og": {
    "ok": true,
@@ -556,7 +556,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "seo_robots": {
    "ok": true,
@@ -572,7 +572,7 @@
    "h": 3,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.02
   },
   "seo_sitemap_huerfanas": {
    "ok": true,
@@ -580,7 +580,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.35
+   "s": 0.22
   },
   "seo_titulos_arreglo": {
    "ok": true,
@@ -588,7 +588,7 @@
    "h": 284,
    "a": 0,
    "ap": 0,
-   "s": 0.05
+   "s": 0.02
   },
   "soc_bio_enlaces": {
    "ok": true,
@@ -604,7 +604,7 @@
    "h": 0,
    "a": 30,
    "ap": 0,
-   "s": 0.17
+   "s": 0.1
   },
   "soc_calidad_filtro": {
    "ok": true,
@@ -612,7 +612,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.16
+   "s": 0.07
   },
   "soc_hashtags": {
    "ok": true,
@@ -620,7 +620,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.04
+   "s": 0.07
   },
   "soc_mejor_hora": {
    "ok": true,
@@ -628,7 +628,7 @@
    "h": 0,
    "a": 12,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "soc_pinterest_tableros": {
    "ok": true,
@@ -640,11 +640,11 @@
   },
   "soc_reciclaje_contenido": {
    "ok": true,
-   "resumen": "44 piezas registradas, 0 listas para reciclar (primera: 2027-02-08)",
+   "resumen": "52 piezas registradas, 0 listas para reciclar (primera: 2027-02-08)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "soc_series_contenido": {
    "ok": true,
@@ -660,7 +660,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.12
+   "s": 0.07
   },
   "soc_ugc_ideas": {
    "ok": true,
@@ -668,7 +668,7 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "soc_utm": {
    "ok": true,
@@ -676,7 +676,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.06
+   "s": 0.04
   },
   "soc_youtube_seo": {
    "ok": true,
@@ -692,7 +692,7 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "tribu_ciudad_actividad": {
    "ok": true,
@@ -700,7 +700,7 @@
    "h": 0,
    "a": 40,
    "ap": 0,
-   "s": 0.01
+   "s": 0.04
   },
   "tribu_ciudades_duplicado": {
    "ok": true,
@@ -724,7 +724,7 @@
    "h": 317,
    "a": 1,
    "ap": 0,
-   "s": 0.53
+   "s": 0.32
   },
   "tribu_cross_sell_ciudad_plan": {
    "ok": true,
@@ -748,7 +748,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.79
+   "s": 0.59
   },
   "tribu_hubs_adultas_propuesta": {
    "ok": true,
@@ -756,7 +756,7 @@
    "h": 56,
    "a": 1,
    "ap": 0,
-   "s": 0.26
+   "s": 0.15
   },
   "tribu_invitar_amigos": {
    "ok": true,
@@ -780,7 +780,7 @@
    "h": 0,
    "a": 10,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "tribu_premium_claridad": {
    "ok": true,
@@ -788,7 +788,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.18
+   "s": 0.16
   },
   "tribu_reglas_comunidad_cobertura": {
    "ok": true,
@@ -796,7 +796,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.06
+   "s": 0.04
   },
   "tribu_rompehielos": {
    "ok": true,
@@ -812,7 +812,7 @@
    "h": 8,
    "a": 1,
    "ap": 0,
-   "s": 0.55
+   "s": 0.36
   },
   "tribu_telegram_ciudades": {
    "ok": true,
@@ -820,7 +820,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "tribu_titulos_ciudad_sin_citas": {
    "ok": true,
@@ -836,7 +836,7 @@
    "h": 440,
    "a": 1,
    "ap": 0,
-   "s": 0.06
+   "s": 0.01
   },
   "web_correo_marca": {
    "ok": true,
@@ -844,7 +844,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.02
   },
   "web_logo_marca": {
    "ok": true,
@@ -852,7 +852,7 @@
    "h": 154,
    "a": 1,
    "ap": 0,
-   "s": 1.66
+   "s": 0.97
   }
  }
 }

@@ -3,7 +3,7 @@
 > Motor `cro_boton_microcopy` · RealTribu · 2026-12-16
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Botones distintos: 468.
+Botones distintos: 470.
 
 - Genericos: 0
 - Demasiado largos: 129
