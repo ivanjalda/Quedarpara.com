@@ -68,5 +68,15 @@
   "hora": "14",
   "pregunta": "si",
   "metricas": {}
+ },
+ {
+  "id": "2026-12-16-series",
+  "fecha": "2026-12-16",
+  "plan": "series",
+  "gancho": "empieza",
+  "formato": "video",
+  "hora": "20",
+  "pregunta": "no",
+  "metricas": {}
  }
 ]
