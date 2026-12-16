@@ -35,7 +35,7 @@ TX = {
            "nuevo": "Este plan acaba de abrir. Apúntate el primero y te encontrará la gente de tu ciudad que quiere lo mismo.",
            "apoyo": "💚 Encuentros en grupo para hablar y acompañarse, siempre gratis. Si lo estás pasando muy mal, en EE. UU. llama o escribe al <b>988</b> (gratis, 24 horas; pulsa 2 para español) y en España llama al <b>024</b> (gratis, 24 horas). En una emergencia, <b>911</b> en EE. UU. o <b>112</b> en España.",
            "citas": "🔞 Solo mayores de 18 años. Respeto siempre: si alguien no quiere, es no. Puedes bloquear y denunciar cualquier perfil.",
-           "hazte": "★ Hazte Premium", "premium": "★ <b>Premium · 5 €/mes</b>: todas las secciones, planes ilimitados, tarjeta destacada y ver quién quiere quedar contigo. Cancelas cuando quieras.",
+           "hazte": "★ Hazte Premium", "verpro": "Ver Premium · 5 €/mes", "premium": "★ <b>Premium · 5 €/mes</b>: todas las secciones, planes ilimitados, tarjeta destacada y ver quién quiere quedar contigo. Cancelas cuando quieras.",
            "titulo": "Quedar para %s | Gente para %s en tu ciudad · RealTribu",
            "desc": "Encuentra gente para %s en tu ciudad. %s Crea tu perfil gratis en RealTribu.",
            "descN": "%d personas apuntadas.", "desc0": "Gente real, planes reales. Gratis.", "h1": "Quedar para <span>%s</span>",
@@ -52,7 +52,7 @@ TX = {
            "nuevo": "This plan has just opened. Be the first to join and people in your city who want the same will find you.",
            "apoyo": "💚 Group meetings to talk and support each other, always free. If you are struggling, in the US call or text <b>988</b> (free, 24/7); in Spain call <b>024</b> (free, 24 h). In an emergency, call <b>911</b> in the US or <b>112</b> in Spain.",
            "citas": "🔞 Adults only (18+). Respect always: if someone says no, it means no. You can block and report any profile.",
-           "hazte": "★ Go Premium", "premium": "★ <b>Premium · €5/month</b>: every section, unlimited plans, featured card and see who wants to meet you. Cancel anytime.",
+           "hazte": "★ Go Premium", "verpro": "See Premium · €5/month", "premium": "★ <b>Premium · €5/month</b>: every section, unlimited plans, featured card and see who wants to meet you. Cancel anytime.",
            "titulo": "Meet people for %s | Find people for %s in your city · RealTribu",
            "desc": "Find people for %s in your city. %s Create your free profile on RealTribu.",
            "descN": "%d people joined.", "desc0": "Real people, real plans. Free.", "h1": "Meet people for <span>%s</span>",
@@ -163,7 +163,7 @@ h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text
 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:30px 0}
 .num{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:20px}
 .num b{display:block;font-size:34px}.num span{color:var(--mut)}
-.cta1{margin-top:22px}
+.cta1{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
 @media(max-width:600px){.hero{padding:36px 0 24px}.hero .ic{font-size:48px}.nums{grid-template-columns:repeat(3,1fr);gap:8px;margin:22px 0}.num{padding:12px 10px;border-radius:14px}.num b{font-size:20px;line-height:1.2}.num span{font-size:12px}}
 h2{font-size:26px;margin:34px 0 14px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
@@ -263,7 +263,9 @@ def pagina_plan(p, datos, lang):
     cuerpo = ['<section class="hero"><div class="ic">%s</div><h1>%s</h1>' % (p["ic"], t["h1"] % e(nl)),
               '<p class="lead">%s</p>' % (t["lead"] % (e(nl), t["gratis"] if p["gratis"] else t["pro"])),
               # El botón va en la primera pantalla del móvil (antes quedaba debajo de las 3 cifras)
-              '<p class="cta1"><a class="btn" href="%s">%s %s</a></p>' % (entrar, t["quiero"], e(nl)),
+              # En las secciones Premium, el botón de Premium también va arriba (antes solo al final de la página)
+              '<p class="cta1"><a class="btn" href="%s">%s %s</a>%s</p>' % (entrar, t["quiero"], e(nl), "" if p["gratis"] else
+                  ' <a class="btn g" href="%s">%s</a>' % (raiz + "index.html" + ("" if lang == "es" else "?lang=en") + "#premium", t["verpro"])),
               '<div class="nums"><div class="num"><b>%d</b><span>%s</span></div>' % (len(PLANES), t["planes_n"]),
               '<div class="num"><b>50+</b><span>%s</span></div>' % t["paises_n"],
               '<div class="num"><b>%s %s</b><span>%s</span></div></div>' % (p["sec_ic"], e(sec_nom), t["sec"]),
