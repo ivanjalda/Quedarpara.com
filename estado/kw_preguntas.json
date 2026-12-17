@@ -1,7 +1,7 @@
 {
  "motor": "kw_preguntas",
  "firma": "— Mapa, Jefa de SEO local de RealTribu",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
   "preguntas": [
    {
@@ -66,16 +66,6 @@
    },
    {
     "idioma": "es",
-    "pregunta": "¿Como funciona quedar para amigos de otros países?",
-    "pagina": "https://realtribu.com/planes/amigosmundo.html"
-   },
-   {
-    "idioma": "es",
-    "pregunta": "¿Que errores evitar con quedar para amigos de otros países?",
-    "pagina": "https://realtribu.com/planes/amigosmundo.html"
-   },
-   {
-    "idioma": "es",
     "pregunta": "¿Como funciona política de privacidad?",
     "pagina": "https://realtribu.com/legal/privacy/"
    },
@@ -93,6 +83,16 @@
     "idioma": "es",
     "pregunta": "¿Que errores evitar con condiciones de uso?",
     "pagina": "https://realtribu.com/legal/terms/"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Como funciona quedar para amigos de otros países?",
+    "pagina": "https://realtribu.com/planes/amigosmundo.html"
+   },
+   {
+    "idioma": "es",
+    "pregunta": "¿Que errores evitar con quedar para amigos de otros países?",
+    "pagina": "https://realtribu.com/planes/amigosmundo.html"
    },
    {
     "idioma": "es",
@@ -116,13 +116,13 @@
    },
    {
     "idioma": "es",
-    "pregunta": "¿Como funciona quedar para pádel?",
-    "pagina": "https://realtribu.com/planes/padel.html"
+    "pregunta": "¿Como funciona quedar para gimnasio?",
+    "pagina": "https://realtribu.com/planes/gimnasio.html"
    },
    {
     "idioma": "es",
-    "pregunta": "¿Que errores evitar con quedar para pádel?",
-    "pagina": "https://realtribu.com/planes/padel.html"
+    "pregunta": "¿Que errores evitar con quedar para gimnasio?",
+    "pagina": "https://realtribu.com/planes/gimnasio.html"
    },
    {
     "idioma": "en",
@@ -236,13 +236,13 @@
    },
    {
     "idioma": "en",
-    "pregunta": "How does meet people for padel work?",
-    "pagina": "https://realtribu.com/planes/en/padel.html"
+    "pregunta": "How does meet people for gym work?",
+    "pagina": "https://realtribu.com/planes/en/gimnasio.html"
    },
    {
     "idioma": "en",
-    "pregunta": "What mistakes should you avoid with meet people for padel?",
-    "pagina": "https://realtribu.com/planes/en/padel.html"
+    "pregunta": "What mistakes should you avoid with meet people for gym?",
+    "pagina": "https://realtribu.com/planes/en/gimnasio.html"
    }
   ]
  }

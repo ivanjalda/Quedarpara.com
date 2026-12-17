@@ -1,6 +1,6 @@
 # Precios publicos de la competencia
 
-> Motor `datos_competencia_precios` · RealTribu · 2026-12-10
+> Motor `datos_competencia_precios` · RealTribu · 2026-12-17
 > Estado: **informe** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Precio propio: Premium 5 €/mes; gratis: perfil, Deportes, Grupos de apoyo, chat privado y avisos en Telegram

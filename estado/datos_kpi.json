@@ -1,13 +1,13 @@
 {
  "motor": "datos_kpi",
  "firma": "— Llama, Datos y fiabilidad de RealTribu",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
   "hoy": {
-   "paginas_publicadas": 595
+   "paginas_publicadas": 597
   },
   "cambio_vs_ultimo": {
-   "paginas_publicadas": 0
+   "paginas_publicadas": 2
   }
  }
 }

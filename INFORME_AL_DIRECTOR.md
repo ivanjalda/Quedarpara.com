@@ -1,19 +1,19 @@
 # Informe diario al Director — RealTribu
 
-**Fecha:** 2026-12-16 · **De:** equipo Fogata · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
+**Fecha:** 2026-12-17 · **De:** equipo Fogata · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
 
 **Motores:** 135 en el marco nuevo (98 de ventas y captacion) + 15 scripts existentes = **150** · ejecutados hoy: 105, con fallo: 0
 
 ## 1. Ventas y clientes nuevos
-- paginas publicadas: **595**
+- paginas publicadas: **597** (+2 vs ayer)
 - Altas y Premium viven en Firebase y Stripe: este informe no las ve. Los motores existentes (premium, gestion) las miden en el panel del dueno.
 
 ## 2. Cinco acciones principales para ALTAIR
 1. Dar de alta en «Product Hunt» _(motor captacion_directorios)_
-2. Poner la llamada a la accion en guias/index.html (mucha autoridad) _(motor cro_autoridad_enlaces)_
-3. Subir la llamada a la accion en la plantilla «planes» (290 paginas) _(motor cro_cta_arriba)_
-4. Anadir llamada a la accion en guias/index.html _(motor cro_cta_paginas)_
-5. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
+2. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
+3. Mostrar junto al boton de pago: pago seguro, devolucion _(motor cro_friccion_checkout)_
+4. Crear pagina de aterrizaje para instagram _(motor cro_landings_canal)_
+5. Decidir si se activa el aviso de salida en las paginas mas vistas _(motor cro_popup_salida)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
 - Archivos cambiados: **1**; revertidos por la puerta de calidad: **0**
@@ -31,7 +31,7 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 
 ## 6. Salud de los motores
 - Ejecutados hoy: **105**, con fallo: **0**
-- Tiempo total: 12 s · IA usada: ninguna (plantillas propias)
-- Aprendizaje: 132 motores puntuados, confianza media; menos utiles: calidad_contraste, calidad_enlaces_externos, calidad_json_ld_validez, calidad_velocidad_real, com_asistente_cobertura, cro_formularios_friccion
+- Tiempo total: 8 s · IA usada: ninguna (plantillas propias)
+- Aprendizaje: 132 motores puntuados, confianza media; menos utiles: calidad_contraste, calidad_enlaces_externos, calidad_velocidad_real, com_asistente_cobertura, cro_formularios_friccion, cro_precios_coherencia
 
 — Fogata, equipo de RealTribu · reporta a ALTAIR

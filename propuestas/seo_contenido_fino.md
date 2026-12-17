@@ -1,62 +1,62 @@
 # Paginas con poco contenido
 
-> Motor `seo_contenido_fino` · RealTribu · 2026-12-16
+> Motor `seo_contenido_fino` · RealTribu · 2026-12-17
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas con menos de 200 palabras: 313 de 440. Por carpeta: {'planes': 255, 'ciudades': 56, 'guias': 2}.
+Paginas con menos de 200 palabras: 299 de 442. Por carpeta: {'planes': 243, 'ciudades': 56}.
 
 | Pagina | Palabras | Titulo |
 |---|---|---|
-| planes/en/parque.html | 144 | Meet people for playground / Find people for playground in y |
-| guias/index.html | 145 | Guías para hacer amigos y quedar / RealTribu |
-| planes/cumples.html | 147 | Quedar para cumpleaños infantiles / Gente para cumpleaños in |
-| planes/meditacion.html | 147 | Quedar para meditación / Gente para meditación en tu ciudad  |
-| planes/parque.html | 147 | Quedar para parque infantil / Gente para parque infantil en  |
-| planes/primerizos.html | 147 | Quedar para padres primerizos / Gente para padres primerizos |
-| planes/en/cuidarmascotas.html | 149 | Meet people for pet-sitting swaps / Find people for pet-sitt |
-| planes/en/cumples.html | 149 | Meet people for kids' birthdays / Find people for kids' birt |
-| planes/en/gatos.html | 149 | Meet people for cat lovers / Find people for cat lovers in y |
-| planes/en/meditacion.html | 149 | Meet people for meditation / Find people for meditation in y |
-| planes/en/perros.html | 149 | Meet people for dog walking / Find people for dog walking in |
-| planes/en/playaperros.html | 149 | Meet people for dog beach / Find people for dog beach in you |
-| planes/en/primerizos.html | 149 | Meet people for new parents / Find people for new parents in |
-| guias/en/index.html | 150 | Guides to make friends and meet people / RealTribu |
-| planes/perros.html | 150 | Quedar para pasear perros / Gente para pasear perros en tu c |
-| planes/mindfulness.html | 152 | Quedar para paseo consciente / Gente para paseo consciente e |
-| planes/ninos.html | 152 | Quedar para planes con niños / Gente para planes con niños e |
-| planes/en/crucero.html | 154 | Meet people for cruise / Find people for cruise in your city |
-| planes/en/mindfulness.html | 154 | Meet people for mindful walk / Find people for mindful walk  |
-| planes/en/mochilero.html | 154 | Meet people for backpacking / Find people for backpacking in |
-| planes/en/ninos.html | 154 | Meet people for plans with kids / Find people for plans with |
-| planes/cuidarmascotas.html | 155 | Quedar para cuidarnos las mascotas / Gente para cuidarnos la |
-| planes/playaperros.html | 155 | Quedar para playa para perros / Gente para playa para perros |
-| planes/en/baloncesto.html | 156 | Meet people for basketball / Find people for basketball in y |
-| planes/en/boxeo.html | 156 | Meet people for boxing / Find people for boxing in your city |
-| planes/en/correr.html | 156 | Meet people for running / Find people for running in your ci |
-| planes/en/crossfit.html | 156 | Meet people for crossfit / Find people for crossfit in your  |
-| planes/en/escalada.html | 156 | Meet people for climbing / Find people for climbing in your  |
-| planes/en/gimnasio.html | 156 | Meet people for gym / Find people for gym in your city · Rea |
-| planes/en/golf.html | 156 | Meet people for golf / Find people for golf in your city · R |
-| planes/en/nadar.html | 156 | Meet people for swimming / Find people for swimming in your  |
-| planes/en/padel.html | 156 | Meet people for padel / Find people for padel in your city · |
-| planes/en/patinaje.html | 156 | Meet people for skating / Find people for skating in your ci |
-| planes/en/pilates.html | 156 | Meet people for pilates / Find people for pilates in your ci |
-| planes/en/surf.html | 156 | Meet people for surfing / Find people for surfing in your ci |
-| planes/en/tenis.html | 156 | Meet people for tennis / Find people for tennis in your city |
-| planes/baloncesto.html | 157 | Quedar para baloncesto / Gente para baloncesto en tu ciudad  |
-| planes/boxeo.html | 157 | Quedar para boxeo / Gente para boxeo en tu ciudad · RealTrib |
-| planes/comersano.html | 157 | Quedar para comer sano juntos / Gente para comer sano juntos |
-| planes/correr.html | 157 | Quedar para correr / Gente para correr en tu ciudad · RealTr |
-| planes/crossfit.html | 157 | Quedar para crossfit / Gente para crossfit en tu ciudad · Re |
-| planes/escalada.html | 157 | Quedar para escalada / Gente para escalada en tu ciudad · Re |
-| planes/gimnasio.html | 157 | Quedar para gimnasio / Gente para gimnasio en tu ciudad · Re |
-| planes/golf.html | 157 | Quedar para golf / Gente para golf en tu ciudad · RealTribu |
-| planes/nadar.html | 157 | Quedar para nadar / Gente para nadar en tu ciudad · RealTrib |
-| planes/padel.html | 157 | Quedar para pádel / Gente para pádel en tu ciudad · RealTrib |
-| planes/patinaje.html | 157 | Quedar para patinaje / Gente para patinaje en tu ciudad · Re |
-| planes/pilates.html | 157 | Quedar para pilates / Gente para pilates en tu ciudad · Real |
-| planes/spa.html | 157 | Quedar para spa y masajes / Gente para spa y masajes en tu c |
-| planes/surf.html | 157 | Quedar para surf / Gente para surf en tu ciudad · RealTribu |
+| planes/en/parque.html | 148 | Meet people for playground / Find people for playground in y |
+| planes/cumples.html | 152 | Quedar para cumpleaños infantiles / Gente para cumpleaños in |
+| planes/meditacion.html | 152 | Quedar para meditación / Gente para meditación en tu ciudad  |
+| planes/parque.html | 152 | Quedar para parque infantil / Gente para parque infantil en  |
+| planes/primerizos.html | 152 | Quedar para padres primerizos / Gente para padres primerizos |
+| planes/en/cuidarmascotas.html | 153 | Meet people for pet-sitting swaps / Find people for pet-sitt |
+| planes/en/cumples.html | 153 | Meet people for kids' birthdays / Find people for kids' birt |
+| planes/en/gatos.html | 153 | Meet people for cat lovers / Find people for cat lovers in y |
+| planes/en/meditacion.html | 153 | Meet people for meditation / Find people for meditation in y |
+| planes/en/perros.html | 153 | Meet people for dog walking / Find people for dog walking in |
+| planes/en/playaperros.html | 153 | Meet people for dog beach / Find people for dog beach in you |
+| planes/en/primerizos.html | 153 | Meet people for new parents / Find people for new parents in |
+| planes/perros.html | 155 | Quedar para pasear perros / Gente para pasear perros en tu c |
+| planes/mindfulness.html | 157 | Quedar para paseo consciente / Gente para paseo consciente e |
+| planes/ninos.html | 157 | Quedar para planes con niños / Gente para planes con niños e |
+| planes/en/crucero.html | 158 | Meet people for cruise / Find people for cruise in your city |
+| planes/en/mindfulness.html | 158 | Meet people for mindful walk / Find people for mindful walk  |
+| planes/en/mochilero.html | 158 | Meet people for backpacking / Find people for backpacking in |
+| planes/en/ninos.html | 158 | Meet people for plans with kids / Find people for plans with |
+| planes/cuidarmascotas.html | 160 | Quedar para cuidarnos las mascotas / Gente para cuidarnos la |
+| planes/playaperros.html | 160 | Quedar para playa para perros / Gente para playa para perros |
+| planes/comersano.html | 162 | Quedar para comer sano juntos / Gente para comer sano juntos |
+| planes/spa.html | 162 | Quedar para spa y masajes / Gente para spa y masajes en tu c |
+| planes/en/comersano.html | 163 | Meet people for healthy eating together / Find people for he |
+| planes/en/compartircoche.html | 163 | Meet people for car sharing / Find people for car sharing in |
+| planes/en/dejarfumar.html | 163 | Meet people for quitting smoking together / Find people for  |
+| planes/en/extranjero.html | 163 | Meet people for trip abroad / Find people for trip abroad in |
+| planes/en/findesemana.html | 163 | Meet people for weekend getaway / Find people for weekend ge |
+| planes/en/nieve.html | 163 | Meet people for snow trip / Find people for snow trip in you |
+| planes/en/roadtrip.html | 163 | Meet people for road trip / Find people for road trip in you |
+| planes/en/rural.html | 163 | Meet people for countryside house / Find people for countrys |
+| planes/en/spa.html | 163 | Meet people for spa and massage / Find people for spa and ma |
+| planes/crucero.html | 164 | Quedar para crucero / Gente para crucero en tu ciudad · Real |
+| planes/en/ajedrez.html | 165 | Meet people for chess / Find people for chess in your city · |
+| planes/gatos.html | 165 | Quedar para amantes de los gatos / Gente para amantes de los |
+| planes/ajedrez.html | 166 | Quedar para ajedrez / Gente para ajedrez en tu ciudad · Real |
+| planes/dejarfumar.html | 167 | Quedar para dejar de fumar juntos / Gente para dejar de fuma |
+| planes/emprender.html | 168 | Quedar para emprendedores / Gente para emprendedores en tu c |
+| planes/en/emprender.html | 168 | Meet people for entrepreneurs / Find people for entrepreneur |
+| planes/en/exposiciones.html | 168 | Meet people for exhibitions / Find people for exhibitions in |
+| planes/en/fotografia.html | 168 | Meet people for photography / Find people for photography in |
+| planes/en/museos.html | 168 | Meet people for museums / Find people for museums in your ci |
+| planes/en/networking.html | 168 | Meet people for networking / Find people for networking in y |
+| planes/en/pintura.html | 168 | Meet people for painting / Find people for painting in your  |
+| planes/exposiciones.html | 168 | Quedar para exposiciones / Gente para exposiciones en tu ciu |
+| planes/fotografia.html | 168 | Quedar para fotografía / Gente para fotografía en tu ciudad  |
+| planes/museos.html | 168 | Quedar para museos / Gente para museos en tu ciudad · RealTr |
+| planes/networking.html | 168 | Quedar para networking / Gente para networking en tu ciudad  |
+| planes/pintura.html | 168 | Quedar para pintar / Gente para pintar en tu ciudad · RealTr |
+| ciudades/en/christmas-philadelphia.html | 169 | Christmas & New Year's Eve in Philadelphia / RealTribu |
 
 Regla: ampliar con datos propios si la busqueda tiene demanda; si no, fusionar con la pagina madre o marcar noindex.
 

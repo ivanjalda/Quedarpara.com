@@ -1,6 +1,6 @@
 # Paginas a actualizar primero
 
-> Motor `contenido_actualizacion` · RealTribu · 2026-12-16
+> Motor `contenido_actualizacion` · RealTribu · 2026-12-17
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas escritas a mano ordenadas por dias sin cambios (fuente: historial git):
@@ -12,12 +12,13 @@ Paginas escritas a mano ordenadas por dias sin cambios (fuente: historial git):
 | 1 | legal/terms/index.html | 359 | Condiciones de uso / RealTribu |
 | 1 | en/legal/terms/index.html | 336 | Terms of use / RealTribu |
 | 1 | legal/cookies/index.html | 316 | Política de cookies / RealTribu |
+| 1 | guias/amigos-ciudad-nueva.html | 300 | Cómo hacer amigos en una ciudad nueva: guía práctica /  |
 | 1 | en/legal/cookies/index.html | 296 | Cookie policy / RealTribu |
+| 1 | guias/en/how-to-make-friends-in-a-new-city.html | 283 | How to make friends in a new city: a practical guide /  |
 | 1 | legal/index.html | 278 | Aviso legal, privacidad y normas / RealTribu |
 | 1 | en/legal/index.html | 271 | Legal notice, privacy and rules / RealTribu |
-| 0 | guias/amigos-ciudad-nueva.html | 295 | Cómo hacer amigos en una ciudad nueva: guía práctica /  |
-| 0 | guias/en/how-to-make-friends-in-a-new-city.html | 279 | How to make friends in a new city: a practical guide /  |
-| 0 | guias/primera-quedada-segura.html | 253 | Primera quedada con gente nueva: consejos / RealTribu |
+| 1 | guias/primera-quedada-segura.html | 258 | Primera quedada con gente nueva: consejos / RealTribu |
+| 1 | guias/amigos-despues-de-los-30.html | 253 | Hacer amigos después de los 30 (y de los 40) / RealTrib |
 
 ## Brief de actualizacion (para cada una)
 - Comprobar cifras, enlaces y capturas; anadir 1 dato nuevo de este mes (fuente publica o dato propio).

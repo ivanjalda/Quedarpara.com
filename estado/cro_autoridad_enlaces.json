@@ -1,115 +1,110 @@
 {
  "motor": "cro_autoridad_enlaces",
  "firma": "— Brasa, Jefe de conversion de RealTribu",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
   "top": [
    [
     "index.html",
-    21.28
+    21.25
    ],
    [
     "planes/index.html",
-    14.11
+    13.56
    ],
    [
     "ciudades/index.html",
-    11.92
+    11.77
    ],
    [
     "planes/en/index.html",
-    9.22
+    9.15
    ],
    [
     "ciudades/en/index.html",
-    8.18
+    8.17
    ],
    [
     "legal/privacy/index.html",
-    7.36
+    7.02
    ],
    [
     "legal/terms/index.html",
-    7.36
+    7.02
    ],
    [
     "legal/index.html",
-    5.9
+    5.4
    ],
    [
     "legal/cookies/index.html",
-    5.84
+    5.35
+   ],
+   [
+    "guias/propositos-ano-nuevo-hacer-amigos.html",
+    3.59
    ],
    [
     "en/legal/privacy/index.html",
-    3.3
+    3.31
    ],
    [
     "en/legal/terms/index.html",
-    3.3
+    3.31
    ],
    [
     "guias/index.html",
-    2.95
-   ],
-   [
-    "en/legal/cookies/index.html",
-    2.17
+    2.87
    ],
    [
     "planes/en/fiesta.html",
-    2.14
+    2.13
    ],
    [
-    "en/legal/index.html",
-    2.11
+    "en/legal/cookies/index.html",
+    2.09
    ],
    [
     "planes/en/desconocidos.html",
-    2.08
+    2.09
+   ],
+   [
+    "en/legal/index.html",
+    2.04
    ],
    [
     "planes/brunch.html",
-    1.9
+    1.93
    ],
    [
     "planes/cenar.html",
-    1.89
-   ],
-   [
-    "planes/fiesta.html",
-    1.8
-   ],
-   [
-    "planes/desconocidos.html",
-    1.77
+    1.93
    ],
    [
     "planes/correr.html",
-    1.73
+    1.85
+   ],
+   [
+    "planes/fiesta.html",
+    1.78
+   ],
+   [
+    "planes/desconocidos.html",
+    1.78
    ],
    [
     "planes/en/brunch.html",
-    1.73
+    1.75
    ],
    [
     "planes/en/cenar.html",
-    1.72
+    1.75
    ],
    [
-    "planes/amigosmundo.html",
-    1.72
-   ],
-   [
-    "planes/padel.html",
-    1.68
+    "planes/gimnasio.html",
+    1.74
    ]
   ],
-  "con_autoridad_sin_cta": [
-   [
-    "guias/index.html",
-    2.95
-   ]
-  ]
+  "con_autoridad_sin_cta": []
  }
 }

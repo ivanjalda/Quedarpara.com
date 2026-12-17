@@ -1,10 +1,14 @@
 {
  "motor": "seo_enlaces_rotos",
  "firma": "— Mapa, Jefa de SEO local de RealTribu",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "rotos": 12,
+  "rotos": 14,
   "ejemplos": [
+   [
+    "en/index.html",
+    "guias/en/new-years-resolution-make-new-friends.html"
+   ],
    [
     "en/index.html",
     "planes/en/"
@@ -12,6 +16,10 @@
    [
     "en/index.html",
     "ciudades/en/"
+   ],
+   [
+    "en/index.html",
+    "guias/en/"
    ],
    [
     "en/index.html",

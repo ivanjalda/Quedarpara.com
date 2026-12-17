@@ -1,11 +1,11 @@
 {
  "motor": "calidad_a11y_basica",
  "firma": "— Leña, Calidad tecnica de RealTribu",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "paginas": 440,
+  "paginas": 442,
   "problemas": {
-   "sin_enlace_de_salto": 440,
+   "sin_enlace_de_salto": 442,
    "campo_sin_etiqueta": 28,
    "salto_de_encabezados": 10
   },

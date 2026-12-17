@@ -1,9 +1,9 @@
 {
  "motor": "datos_alertas_caida",
  "firma": "— Llama, Datos y fiabilidad de RealTribu",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "paginas_indexables": 440,
+  "paginas_indexables": 442,
   "alertas": []
  }
 }

@@ -1,11 +1,11 @@
 {
  "motor": "cro_cta_arriba",
  "firma": "— Brasa, Jefe de conversion de RealTribu",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "revisadas": 393,
-  "sin_cta": 2,
-  "cta_tarde": 306,
+  "revisadas": 395,
+  "sin_cta": 0,
+  "cta_tarde": 8,
   "ejemplos_tarde": [
    [
     98,
@@ -38,39 +38,8 @@
    [
     91,
     "en/legal/index.html"
-   ],
-   [
-    72,
-    "planes/en/cuidarmascotas.html"
-   ],
-   [
-    71,
-    "planes/primerizos.html"
-   ],
-   [
-    71,
-    "planes/en/primerizos.html"
-   ],
-   [
-    71,
-    "planes/en/playaperros.html"
-   ],
-   [
-    71,
-    "planes/en/ninos.html"
-   ],
-   [
-    71,
-    "planes/en/cumples.html"
-   ],
-   [
-    71,
-    "planes/cumples.html"
    ]
   ],
-  "ejemplos_sin": [
-   "guias/en/index.html",
-   "guias/index.html"
-  ]
+  "ejemplos_sin": []
  }
 }

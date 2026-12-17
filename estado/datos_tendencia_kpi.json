@@ -1,19 +1,17 @@
 {
  "motor": "datos_tendencia_kpi",
  "firma": "— Llama, Datos y fiabilidad de RealTribu",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "dias": 8,
+  "dias": 9,
   "filas": [
    [
     "paginas_publicadas",
-    595,
-    0,
-    0
+    597,
+    2,
+    2
    ]
   ],
-  "parados_5_dias": [
-   "paginas_publicadas"
-  ]
+  "parados_5_dias": []
  }
 }

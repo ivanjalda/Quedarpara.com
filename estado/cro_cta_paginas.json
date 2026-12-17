@@ -1,18 +1,9 @@
 {
  "motor": "cro_cta_paginas",
  "firma": "— Brasa, Jefe de conversion de RealTribu",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "sin_cta": 2,
-  "mas_visibles": [
-   [
-    "guias/index.html",
-    6
-   ],
-   [
-    "guias/en/index.html",
-    5
-   ]
-  ]
+  "sin_cta": 0,
+  "mas_visibles": []
  }
 }

@@ -363,6 +363,34 @@
    "idioma": "es",
    "enlace": "https://realtribu.com/planes/brunch.html?utm_source=instagram&utm_medium=social&utm_campaign=cal_202701",
    "gancho": "Quedar para brunch: lo esencial en 30 segundos"
+  },
+  "pinterest|es|https://realtribu.com/legal/terms/": {
+   "primera_vez": "2026-12-17",
+   "canal": "pinterest",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/legal/terms/?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Lo que casi nadie te explica: Condiciones de uso"
+  },
+  "pinterest|es|https://realtribu.com/planes/caminar.html": {
+   "primera_vez": "2026-12-17",
+   "canal": "pinterest",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/caminar.html?utm_source=pinterest&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Quedar para caminar a buen ritmo: lo esencial en 30 segundos"
+  },
+  "youtube_shorts|es|https://realtribu.com/planes/futbol.html": {
+   "primera_vez": "2026-12-17",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/futbol.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202612",
+   "gancho": "Lo que casi nadie te explica: Quedar para partido de fútbol"
+  },
+  "youtube_shorts|es|https://realtribu.com/planes/escalada.html": {
+   "primera_vez": "2026-12-17",
+   "canal": "youtube_shorts",
+   "idioma": "es",
+   "enlace": "https://realtribu.com/planes/escalada.html?utm_source=youtube_shorts&utm_medium=social&utm_campaign=cal_202701",
+   "gancho": "Si te pasa esto, lee: Quedar para escalada"
   }
  }
 }

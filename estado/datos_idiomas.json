@@ -1,11 +1,11 @@
 {
  "motor": "datos_idiomas",
  "firma": "— Llama, Datos y fiabilidad de RealTribu",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
   "paginas_por_idioma": {
-   "es": 375,
-   "en": 220
+   "es": 376,
+   "en": 221
   },
   "sin_version_en_otro_idioma": 0,
   "ejemplos": []

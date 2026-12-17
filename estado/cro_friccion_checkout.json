@@ -1,16 +1,16 @@
 {
  "motor": "cro_friccion_checkout",
  "firma": "— Brasa, Jefe de conversion de RealTribu",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "resultado": {
-  "paginas_con_pago": 358,
+  "paginas_con_pago": 370,
   "clics_minimos": 1,
   "elementos": {
-   "precio visible": 358,
+   "precio visible": 370,
    "cancelacion": 302,
    "pago seguro": 0,
-   "contacto": 110,
-   "sin tarjeta o prueba": 358,
+   "contacto": 122,
+   "sin tarjeta o prueba": 370,
    "devolucion": 0
   },
   "faltan_en_todas": [
