@@ -336,6 +336,7 @@ footer a:hover{color:var(--txt)}
         <div class="price" data-i18n-html="precio">€5 <small>/ month</small></div>
         <ul data-i18n-html="lpremium"><li>All 14 sections and 154 plans</li><li>International section: people from 51 countries</li><li>Create meetups with a date in every section</li><li>Unlimited plans on your profile</li><li>Your card featured at the top</li><li>See who wants to meet you</li><li>Incognito mode: you don't show up in the list</li><li>View private albums (when they let you)</li></ul>
         <button class="btn btn-gold full" onclick="abrir('mPro')" data-i18n="hazte">Go Premium</button>
+        <p class="s" data-i18n="pro_seguro" style="margin-top:10px;font-size:13px;color:var(--mut);text-align:center">🔒 Secure payment with Stripe. No commitment: cancel anytime.</p>
       </div>
     </div>
   </section>
@@ -551,7 +552,7 @@ var I18N = {
   guias_f:"Guides",
   tem_t:"2027 resolution: make new friends", tem_s:"Free 5-step guide →",
   p_es:"Spain", p_us:"USA", pais_es:"Now showing meetups in Spain 🇪🇸", pais_us:"Now showing meetups in the USA 🇺🇸", a_mi:"%d mi away", menos_mi:"Within %d miles",
-  lema:"Real people. Real plans.", t_alpago:"Account created! Taking you to the secure Premium checkout…", pro_moneda:"The price is in euros (€5); your bank converts it to dollars automatically.", pro_seguro:"Secure payment with Stripe. No commitment: cancel anytime.", ciudades_f:"Cities",
+  lema:"Real people. Real plans.", t_alpago:"Account created! Taking you to the secure Premium checkout…", pro_moneda:"The price is in euros (€5); your bank converts it to dollars automatically.", pro_seguro:"🔒 Secure payment with Stripe. No commitment: cancel anytime.", ciudades_f:"Cities",
   of_gratis:"✅ <b>Free:</b> profile, Sports and Support groups", of_pro:"★ <b>Premium €5/month:</b> everything unlocked · cancel anytime",
   cta_unete:"Join free", cta_pro:"See Premium",
   como_h2:"How <span style=\"color:var(--gold)\">RealTribu</span> works",
@@ -628,7 +629,7 @@ var I18N = {
 };
 var NOM_EN = {};
 CATALOGO.forEach(function(c){ NOM_EN[c.id] = c.en; c.planes.forEach(function(p){ NOM_EN[p[0]] = p[3]; }); });
-var ES_TXT = {t_alpago:"¡Cuenta creada! Te llevamos al pago seguro de Premium…", pro_moneda:"El precio es en euros (5 €); tu banco lo cambia solo a tu moneda.", pro_seguro:"Pago seguro con Stripe. Sin permanencia: cancelas cuando quieras.", ciudades_f:"Ciudades", quieren_t:"🙋 Quieren quedar contigo", quieren_pro:"%d personas quieren quedar contigo. Hazte Premium para ver quiénes son.", quieren_vacio:"Aún nadie. Añade más planes a tu perfil para que te encuentre más gente.", escribir:"Escribir", p_int:"Internacional", pais_ok:"Ahora ves gente de %s", pais_int:"Modo internacional: gente de todo el mundo 🌍", st_paises:"países", st_idiomas:"idiomas", tg_txt:"📲 Recibe en tu Telegram, solo para ti, un aviso cuando alguien te escriba o quiera quedar contigo.", tg_btn:"Conectar Telegram", tg_ok:"Telegram conectado: te avisaremos de tus mensajes. Para pararlo escribe /parar al bot.", p_es:"España", p_us:"EE. UU.", pais_es:"Ahora ves quedadas en España 🇪🇸", pais_us:"Ahora ves quedadas en Estados Unidos 🇺🇸", a_mi:"a %d millas", menos_mi:"A menos de %d millas", edad:"Edad", a_km:"a %d km", menos_km:"A menos de %d km", cualquier_dist:"Cualquier distancia", vq_cualquiera:"Quién viene: todos",
+var ES_TXT = {t_alpago:"¡Cuenta creada! Te llevamos al pago seguro de Premium…", pro_moneda:"El precio es en euros (5 €); tu banco lo cambia solo a tu moneda.", pro_seguro:"🔒 Pago seguro con Stripe. Sin permanencia: cancelas cuando quieras.", ciudades_f:"Ciudades", quieren_t:"🙋 Quieren quedar contigo", quieren_pro:"%d personas quieren quedar contigo. Hazte Premium para ver quiénes son.", quieren_vacio:"Aún nadie. Añade más planes a tu perfil para que te encuentre más gente.", escribir:"Escribir", p_int:"Internacional", pais_ok:"Ahora ves gente de %s", pais_int:"Modo internacional: gente de todo el mundo 🌍", st_paises:"países", st_idiomas:"idiomas", tg_txt:"📲 Recibe en tu Telegram, solo para ti, un aviso cuando alguien te escriba o quiera quedar contigo.", tg_btn:"Conectar Telegram", tg_ok:"Telegram conectado: te avisaremos de tus mensajes. Para pararlo escribe /parar al bot.", p_es:"España", p_us:"EE. UU.", pais_es:"Ahora ves quedadas en España 🇪🇸", pais_us:"Ahora ves quedadas en Estados Unidos 🇺🇸", a_mi:"a %d millas", menos_mi:"A menos de %d millas", edad:"Edad", a_km:"a %d km", menos_km:"A menos de %d km", cualquier_dist:"Cualquier distancia", vq_cualquiera:"Quién viene: todos",
  v_solo:"Vengo solo/a", v_amigo:"Con un amigo o amiga", v_pareja:"En pareja", v_abierto:"Según el plan",
  vq_todos:"Todo el mundo", vq_solo:"Para quien viene solo/a", vq_amigo:"Para quien viene con amigo/a", vq_pareja:"Para parejas",
  geo_usar:"Usar mi ubicación", geo_ok:"Ubicación guardada (aproximada)", geo_no:"No se pudo obtener la ubicación. Revisa el permiso del navegador.",
