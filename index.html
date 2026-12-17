@@ -232,6 +232,7 @@ footer a:hover{color:var(--txt)}
 .legal p{line-height:1.6;margin-bottom:8px}
 @media(max-width:560px){.search{flex-wrap:wrap;border-radius:20px}.search input+input{border-left:0;border-top:1px solid var(--line);max-width:none}.search .btn{width:100%}.top .btn{padding:9px 14px;font-size:14px}}
 .selpais{appearance:none;-webkit-appearance:none;cursor:pointer;max-width:190px;font:inherit;font-weight:600}.selpais option{background:#12121c;color:#f3f3f8}
+.temporada{display:flex;align-items:center;justify-content:center;gap:6px 10px;flex-wrap:wrap;max-width:560px;margin:14px auto 0;padding:10px 16px;border-radius:16px;border:1px solid var(--gold);background:var(--bg2);color:#fff;text-decoration:none;font-size:15px;line-height:1.35;text-align:center}.temporada b{color:var(--gold)}.temporada span{color:#dcdcea;text-decoration:underline}.temporada[hidden]{display:none}
 .oferta{display:flex;justify-content:center;gap:10px 22px;flex-wrap:wrap;margin:18px auto 0;font-size:15px;color:#dcdcea}
 .oferta span{background:var(--bg2);border:1px solid var(--line);padding:8px 14px;border-radius:999px}
 .ctas{display:flex;justify-content:center;gap:10px;margin-top:16px;flex-wrap:wrap}
@@ -302,6 +303,8 @@ footer a:hover{color:var(--txt)}
       <button class="btn btn-main" onclick="modoRegistro(true);abrir('mAuth')" data-i18n="cta_unete">Únete gratis</button>
       <button class="btn btn-gold" onclick="abrir('mPro')" data-i18n="cta_pro">Ver Premium</button>
     </div>
+    <a class="temporada" id="bnTemporada" hidden href="guias/propositos-ano-nuevo-hacer-amigos.html" data-href-es="guias/propositos-ano-nuevo-hacer-amigos.html" data-href-en="guias/en/new-years-resolution-make-new-friends.html">🎆 <b data-i18n="tem_t">Propósito 2027: hacer amigos nuevos</b> <span data-i18n="tem_s">Guía gratis en 5 pasos →</span></a>
+<script>(function(){var b=document.getElementById("bnTemporada");if(!b)return;var d=new Date(),m=d.getMonth()+1;if(m===12||m===1||m===2)b.hidden=false;})();</script>
     <div class="stats">
       <div><b id="sPlanes">0</b><span data-i18n="st2">planes distintos</span></div>
       <div><b id="sPaises">0</b><span data-i18n="st_paises">países</span></div>
@@ -609,6 +612,7 @@ var COLORES = ["#ff3d7f,#7b2ff7","#ff9a3d,#ff3d7f","#2fd48a,#0b7cff","#7b2ff7,#0
 var I18N = {
  es: {},
  en: {
+  tem_t:"2027 resolution: make new friends", tem_s:"Free 5-step guide →",
   p_es:"Spain", p_us:"USA", pais_es:"Now showing meetups in Spain 🇪🇸", pais_us:"Now showing meetups in the USA 🇺🇸", a_mi:"%d mi away", menos_mi:"Within %d miles",
   lema:"Real people. Real plans.", t_alpago:"Account created! Taking you to the secure Premium checkout…", pro_moneda:"The price is in euros (€5); your bank converts it to dollars automatically.", pro_seguro:"Secure payment with Stripe. No commitment: cancel anytime.", ciudades_f:"Cities",
   of_gratis:"✅ <b>Free:</b> profile, Sports and Support groups", of_pro:"★ <b>Premium €5/month:</b> everything unlocked · cancel anytime",
@@ -793,6 +797,7 @@ function aplicarIdioma(){
   });
   document.title = LANG === "en" ? "RealTribu · Real people to meet today" : "RealTribu · Gente real para quedar hoy";
   $("bLang").textContent = LANG === "en" ? "ES" : "EN";
+  var bt=$("bnTemporada"); if(bt) bt.href = LANG === "en" ? bt.getAttribute("data-href-en") : bt.getAttribute("data-href-es");
   aplicarPruebas();
   pintarPaises();
 }
