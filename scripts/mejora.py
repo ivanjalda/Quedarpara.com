@@ -249,6 +249,12 @@ def pagina(lang, titulo, descripcion, pid, cuerpo):
        "/ciudades/" if lang == "es" else "/ciudades/en/", t["ciudades"], t["act"], AHORA.strftime("%d/%m/%Y"))
 
 
+TEMPORADA = {
+    "es": '<div class="aviso">🎆 <b>Propósito 2027: hacer amigos nuevos.</b> Hacer deporte con gente es la forma más fácil de cumplirlo. <a href="/guias/propositos-ano-nuevo-hacer-amigos.html" style="color:var(--gold);text-decoration:underline">Lee la guía gratis en 5 pasos →</a></div>',
+    "en": '<div class="aviso">🎆 <b>2027 resolution: make new friends.</b> Working out with other people is the easiest way to keep it. <a href="/guias/en/new-years-resolution-make-new-friends.html" style="color:var(--gold);text-decoration:underline">Read the free 5-step guide →</a></div>',
+}
+
+
 def pagina_plan(p, datos, lang):
     t = TX[lang]
     nom = p["nom"] if lang == "es" else p["en"]
@@ -271,6 +277,9 @@ def pagina_plan(p, datos, lang):
               '<div class="num"><b>%s %s</b><span>%s</span></div></div>' % (p["sec_ic"], e(sec_nom), t["sec"]),
               '<p class="lead">%s</p><p class="lead" style="margin-top:8px">%s</p></section>'
               % (frase, t["modos"])]
+    # De diciembre a febrero, los planes de Deportes (gratis) enlazan la guia del proposito de Año Nuevo
+    if p["sec"] == "deportes" and AHORA.month in (12, 1, 2):
+        cuerpo.append(TEMPORADA[lang])
     if p["sec"] == "apoyo":
         cuerpo.append('<div class="aviso">%s</div>' % t["apoyo"])
     if p["sec"] == "citas":
