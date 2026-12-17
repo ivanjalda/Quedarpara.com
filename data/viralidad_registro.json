@@ -78,5 +78,15 @@
   "hora": "20",
   "pregunta": "no",
   "metricas": {}
+ },
+ {
+  "id": "2026-12-17-disfraces",
+  "fecha": "2026-12-17",
+  "plan": "disfraces",
+  "gancho": "pregunta",
+  "formato": "video",
+  "hora": "14",
+  "pregunta": "si",
+  "metricas": {}
  }
 ]

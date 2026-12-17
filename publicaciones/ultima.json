@@ -1,23 +1,23 @@
 {
- "fecha": "2026-12-16",
- "plan": "series",
- "plan_nombre": "Maratón de series",
+ "fecha": "2026-12-17",
+ "plan": "disfraces",
+ "plan_nombre": "Ruta de bares disfrazados",
  "apuntados": 0,
- "imagen_es": "publicaciones/2026-12-16/es.png",
- "imagen_en": "publicaciones/2026-12-16/en.png",
- "video_es": "publicaciones/2026-12-16/es.mp4",
- "video_en": "publicaciones/2026-12-16/en.mp4",
- "es": "Tu próximo plan empieza aquí.\n\nPlan de hoy: Maratón de series 🙌 ¿No tienes con quién?\n\nEn RealTribu eliges tu plan y encuentras gente de tu ciudad que quiere exactamente lo mismo. Gente real, planes reales. Crear tu perfil es gratis.\n\n👉 https://realtribu.com/planes/series.html?utm_content=2026-12-16-series\n\n#RealTribu #quedadas #conocergente #planes #amigos #planesconamigos #ocio #series",
- "en": "Your next plan starts here.\n\nToday's plan: TV series marathon 🙌 Nobody to go with?\n\nOn RealTribu you pick your plan and find people in your city who want exactly the same. Real people, real plans. Creating your profile is free.\n\n👉 https://realtribu.com/planes/en/series.html?utm_content=2026-12-16-series\n\n#RealTribu #meetpeople #makefriends #plans #socialclub #thingstodo #series",
+ "imagen_es": "publicaciones/2026-12-17/es.png",
+ "imagen_en": "publicaciones/2026-12-17/en.png",
+ "video_es": "publicaciones/2026-12-17/es.mp4",
+ "video_en": "publicaciones/2026-12-17/en.mp4",
+ "es": "¿Tienes plan y nadie con quién ir?\n\nPlan de hoy: Ruta de bares disfrazados 🙌 ¿No tienes con quién?\n\nEn RealTribu eliges tu plan y encuentras gente de tu ciudad que quiere exactamente lo mismo. Gente real, planes reales. Crear tu perfil es gratis.\n\n👉 https://realtribu.com/planes/disfraces.html?utm_content=2026-12-17-disfraces\n\n#RealTribu #quedadas #conocergente #planes #amigos #planesconamigos #ocio #disfraces",
+ "en": "Got a plan but nobody to go with?\n\nToday's plan: Bar crawl in costume 🙌 Nobody to go with?\n\nOn RealTribu you pick your plan and find people in your city who want exactly the same. Real people, real plans. Creating your profile is free.\n\n👉 https://realtribu.com/planes/en/disfraces.html?utm_content=2026-12-17-disfraces\n\n#RealTribu #meetpeople #makefriends #plans #socialclub #thingstodo #disfraces",
  "pinterest": {
-  "es": "Quedar para maratón de series: encuentra gente en tu ciudad",
-  "en": "Meet people for tv series marathon in your city"
+  "es": "Quedar para ruta de bares disfrazados: encuentra gente en tu ciudad",
+  "en": "Meet people for bar crawl in costume in your city"
  },
- "enlace_es": "https://realtribu.com/planes/series.html",
- "enlace_en": "https://realtribu.com/planes/en/series.html",
- "gancho": "empieza",
- "pregunta": "no",
+ "enlace_es": "https://realtribu.com/planes/disfraces.html",
+ "enlace_en": "https://realtribu.com/planes/en/disfraces.html",
+ "gancho": "pregunta",
+ "pregunta": "si",
  "formato": "video",
- "hora_utc": "20",
- "id_viral": "2026-12-16-series"
+ "hora_utc": "14",
+ "id_viral": "2026-12-17-disfraces"
 }
