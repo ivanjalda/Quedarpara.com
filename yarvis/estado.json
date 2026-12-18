@@ -3,7 +3,7 @@
  "repo": "Quedarpara.com",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-18T00:28:42+00:00",
+ "actualizado": "2026-12-18T09:26:51+00:00",
  "dominio": "realtribu.com",
  "web": {
   "responde": true,
@@ -77,34 +77,34 @@
   ]
  },
  "ejecuciones": {
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T23:42:00Z",
-   "fallos_recientes": 0
-  },
-  "soporte.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T23:37:50Z",
-   "fallos_recientes": 0
-  },
   "telegram.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T23:30:02Z",
+   "fecha": "2026-12-18T08:48:22Z",
    "fallos_recientes": 0
   },
   "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T22:29:41Z",
+   "fecha": "2026-12-18T05:55:21Z",
+   "fallos_recientes": 0
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T05:38:24Z",
+   "fallos_recientes": 0
+  },
+  "soporte.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T05:19:19Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T00:28:48Z",
    "fallos_recientes": 0
   },
   "relaciones.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T21:11:00Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T19:42:01Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
