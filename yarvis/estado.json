@@ -3,7 +3,7 @@
  "repo": "Quedarpara.com",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-17T19:41:54+00:00",
+ "actualizado": "2026-12-18T00:28:42+00:00",
  "dominio": "realtribu.com",
  "web": {
   "responde": true,
@@ -77,9 +77,34 @@
   ]
  },
  "ejecuciones": {
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T23:42:00Z",
+   "fallos_recientes": 0
+  },
+  "soporte.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T23:37:50Z",
+   "fallos_recientes": 0
+  },
+  "telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T23:30:02Z",
+   "fallos_recientes": 0
+  },
   "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T18:03:47Z",
+   "fecha": "2026-12-17T22:29:41Z",
+   "fallos_recientes": 0
+  },
+  "relaciones.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T21:11:00Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T19:42:01Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
@@ -92,29 +117,9 @@
    "fecha": "2026-12-17T16:06:28Z",
    "fallos_recientes": 0
   },
-  "telegram.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T15:40:10Z",
-   "fallos_recientes": 0
-  },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T15:12:49Z",
-   "fallos_recientes": 0
-  },
-  "soporte.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T14:26:53Z",
-   "fallos_recientes": 0
-  },
   "gestion.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T13:48:26Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T12:53:09Z",
    "fallos_recientes": 0
   },
   "asistente.yml": {
@@ -135,16 +140,6 @@
   "c16-viralidad.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T11:10:44Z",
-   "fallos_recientes": 0
-  },
-  "relaciones.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T23:25:59Z",
-   "fallos_recientes": 0
-  },
-  "c16-prediccion.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T05:19:35Z",
    "fallos_recientes": 0
   }
  },
