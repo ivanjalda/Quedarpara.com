@@ -1,9 +1,15 @@
 {
  "motor": "tribu_guardia_adultas_total",
  "firma": "— Guardia, Seguridad y legal de RealTribu",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
-  "fugas": [],
+  "fugas": [
+   [
+    "propuestas/soc_prensa.md",
+    "palabra",
+    " acudir a sitios de citas o a categorías para"
+   ]
+  ],
   "bloques_automaticos_con_enlaces": []
  }
 }

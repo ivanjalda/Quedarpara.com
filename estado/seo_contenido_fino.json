@@ -1,93 +1,93 @@
 {
  "motor": "seo_contenido_fino",
  "firma": "— Mapa, Jefa de SEO local de RealTribu",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
-  "finas": 299,
+  "finas": 314,
   "por_carpeta": {
-   "planes": 243,
+   "planes": 258,
    "ciudades": 56
   },
   "peores": [
    [
     "planes/en/parque.html",
-    148
+    143
    ],
    [
     "planes/cumples.html",
-    152
-   ],
-   [
-    "planes/meditacion.html",
-    152
-   ],
-   [
-    "planes/parque.html",
-    152
-   ],
-   [
-    "planes/primerizos.html",
-    152
+    147
    ],
    [
     "planes/en/cuidarmascotas.html",
-    153
+    147
    ],
    [
     "planes/en/cumples.html",
-    153
+    147
    ],
    [
     "planes/en/gatos.html",
-    153
-   ],
-   [
-    "planes/en/meditacion.html",
-    153
+    147
    ],
    [
     "planes/en/perros.html",
-    153
+    147
    ],
    [
     "planes/en/playaperros.html",
-    153
+    147
    ],
    [
     "planes/en/primerizos.html",
-    153
+    147
+   ],
+   [
+    "planes/parque.html",
+    147
+   ],
+   [
+    "planes/primerizos.html",
+    147
+   ],
+   [
+    "planes/en/meditacion.html",
+    148
+   ],
+   [
+    "planes/meditacion.html",
+    148
    ],
    [
     "planes/perros.html",
-    155
-   ],
-   [
-    "planes/mindfulness.html",
-    157
-   ],
-   [
-    "planes/ninos.html",
-    157
-   ],
-   [
-    "planes/en/crucero.html",
-    158
-   ],
-   [
-    "planes/en/mindfulness.html",
-    158
-   ],
-   [
-    "planes/en/mochilero.html",
-    158
+    150
    ],
    [
     "planes/en/ninos.html",
-    158
+    151
+   ],
+   [
+    "planes/ninos.html",
+    151
+   ],
+   [
+    "planes/en/mindfulness.html",
+    152
+   ],
+   [
+    "planes/mindfulness.html",
+    152
+   ],
+   [
+    "planes/en/crucero.html",
+    153
+   ],
+   [
+    "planes/en/mochilero.html",
+    153
    ],
    [
     "planes/cuidarmascotas.html",
-    160
+    154
    ]
   ]
  }

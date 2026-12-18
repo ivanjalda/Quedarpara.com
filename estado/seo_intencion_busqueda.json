@@ -1,16 +1,17 @@
 {
  "motor": "seo_intencion_busqueda",
  "firma": "— Mapa, Jefa de SEO local de RealTribu",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "por_idioma": {
    "es": {
     "local": 174,
     "aprender": 3,
-    "otra": 9
+    "otra": 9,
+    "compra": 3
    },
    "en": {
-    "compra": 29,
+    "compra": 32,
     "local": 201,
     "otra": 7,
     "aprender": 3
@@ -20,7 +21,7 @@
    [
     "es",
     "compra",
-    0
+    3
    ],
    [
     "es",

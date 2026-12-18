@@ -1,12 +1,12 @@
 # Tableros de Pinterest
 
-> Motor `soc_pinterest_tableros` · RealTribu · 2026-12-17
+> Motor `soc_pinterest_tableros` · RealTribu · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Seccion | Idioma | Paginas | Palabras clave del tablero |
 |---|---|---|---|
-| planes | es | 146 | quedar, gente, ciudad, realtribu, cine, acampada |
-| planes | en | 145 | people, meet, find, city, realtribu, cinema |
+| planes | es | 142 | quedar, ciudad, realtribu, cine, acampada, afterwork |
+| planes | en | 138 | meet, people, city, realtribu, cinema, camping |
 | ciudades | en | 55 | realtribu, meet, people, christmas, year, friends |
 | ciudades | es | 28 | realtribu, navidad, nochevieja, gente, quedar, conocer |
 | guias | es | 6 | realtribu, hacer, amigos, nueva, gente, cómo |

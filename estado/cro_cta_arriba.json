@@ -1,9 +1,9 @@
 {
  "motor": "cro_cta_arriba",
  "firma": "— Brasa, Jefe de conversion de RealTribu",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
-  "revisadas": 395,
+  "revisadas": 401,
   "sin_cta": 0,
   "cta_tarde": 8,
   "ejemplos_tarde": [

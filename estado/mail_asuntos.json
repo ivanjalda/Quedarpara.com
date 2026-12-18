@@ -1,7 +1,7 @@
 {
  "motor": "mail_asuntos",
  "firma": "— Ascua, Email y retencion de RealTribu",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "asuntos": [
    {
@@ -14,19 +14,15 @@
    },
    {
     "idioma": "es",
-    "asunto": "Quedar para cena con desconocidos: lo que debes saber"
+    "asunto": "Quedar para cena con desconocidos en tu ciudad: lo que…"
    },
    {
     "idioma": "es",
-    "asunto": "Quedar para salir de fiesta: lo que debes saber"
+    "asunto": "Quedar para salir de fiesta en tu ciudad: lo que debes saber"
    },
    {
     "idioma": "es",
-    "asunto": "Quedar para brunch: lo que debes saber"
-   },
-   {
-    "idioma": "es",
-    "asunto": "Quedar para cenar: lo que debes saber"
+    "asunto": "Quedar para brunch en tu ciudad: lo que debes saber"
    },
    {
     "idioma": "es",
@@ -38,11 +34,15 @@
    },
    {
     "idioma": "es",
-    "asunto": "Quedar para amigos de otros países: lo que debes saber"
+    "asunto": "Quedar para cenar en tu ciudad: lo que debes saber"
    },
    {
     "idioma": "es",
-    "asunto": "Quedar para correr: lo que debes saber"
+    "asunto": "Quedar para amigos de otros países en tu ciudad: lo que…"
+   },
+   {
+    "idioma": "es",
+    "asunto": "Quedar para correr en tu ciudad: lo que debes saber"
    },
    {
     "idioma": "en",
@@ -54,23 +54,15 @@
    },
    {
     "idioma": "en",
-    "asunto": "Meet people for dinner with strangers: what you need to know"
+    "asunto": "Meet people for dinner with strangers in your city: what…"
    },
    {
     "idioma": "en",
-    "asunto": "Meet people for partying: what you need to know"
+    "asunto": "Meet people for partying in your city: what you need to know"
    },
    {
     "idioma": "en",
-    "asunto": "Meet people for brunch: what you need to know"
-   },
-   {
-    "idioma": "en",
-    "asunto": "Meet people for dinner: what you need to know"
-   },
-   {
-    "idioma": "en",
-    "asunto": "Meet people for friends from other countries: what you…"
+    "asunto": "Meet people for brunch in your city: what you need to know"
    },
    {
     "idioma": "en",
@@ -82,7 +74,15 @@
    },
    {
     "idioma": "en",
-    "asunto": "Meet people for running: what you need to know"
+    "asunto": "Meet people for dinner in your city: what you need to know"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Meet people for friends from other countries in your city:…"
+   },
+   {
+    "idioma": "en",
+    "asunto": "Meet people for running in your city: what you need to know"
    }
   ]
  }

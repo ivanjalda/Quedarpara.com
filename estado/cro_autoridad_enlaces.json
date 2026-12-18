@@ -1,80 +1,80 @@
 {
  "motor": "cro_autoridad_enlaces",
  "firma": "— Brasa, Jefe de conversion de RealTribu",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "top": [
    [
     "index.html",
-    21.25
+    21.54
    ],
    [
     "planes/index.html",
-    13.56
+    13.71
    ],
    [
     "ciudades/index.html",
-    11.77
+    11.86
    ],
    [
     "planes/en/index.html",
-    9.15
+    9.26
    ],
    [
     "ciudades/en/index.html",
-    8.17
+    8.22
    ],
    [
     "legal/privacy/index.html",
-    7.02
+    7.18
    ],
    [
     "legal/terms/index.html",
-    7.02
+    7.18
    ],
    [
     "legal/index.html",
-    5.4
+    5.5
    ],
    [
     "legal/cookies/index.html",
-    5.35
+    5.44
    ],
    [
     "guias/propositos-ano-nuevo-hacer-amigos.html",
-    3.59
+    4.13
    ],
    [
     "en/legal/privacy/index.html",
-    3.31
+    3.42
    ],
    [
     "en/legal/terms/index.html",
-    3.31
+    3.42
    ],
    [
     "guias/index.html",
-    2.87
-   ],
-   [
-    "planes/en/fiesta.html",
-    2.13
+    2.95
    ],
    [
     "en/legal/cookies/index.html",
-    2.09
+    2.14
+   ],
+   [
+    "planes/en/fiesta.html",
+    2.14
    ],
    [
     "planes/en/desconocidos.html",
-    2.09
+    2.12
    ],
    [
     "en/legal/index.html",
-    2.04
+    2.09
    ],
    [
     "planes/brunch.html",
-    1.93
+    1.95
    ],
    [
     "planes/cenar.html",
@@ -82,27 +82,27 @@
    ],
    [
     "planes/correr.html",
-    1.85
+    1.9
+   ],
+   [
+    "planes/desconocidos.html",
+    1.8
    ],
    [
     "planes/fiesta.html",
     1.78
    ],
    [
-    "planes/desconocidos.html",
-    1.78
+    "planes/gimnasio.html",
+    1.77
    ],
    [
     "planes/en/brunch.html",
-    1.75
+    1.77
    ],
    [
     "planes/en/cenar.html",
     1.75
-   ],
-   [
-    "planes/gimnasio.html",
-    1.74
    ]
   ],
   "con_autoridad_sin_cta": []

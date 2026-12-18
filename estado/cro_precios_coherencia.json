@@ -1,13 +1,13 @@
 {
  "motor": "cro_precios_coherencia",
  "firma": "— Brasa, Jefe de conversion de RealTribu",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "precios_oficiales": [
    5.0
   ],
   "precios_en_web": {
-   "5.0": 408
+   "5.0": 420
   },
   "no_coinciden": {}
  }

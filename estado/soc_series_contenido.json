@@ -1,14 +1,14 @@
 {
  "motor": "soc_series_contenido",
  "firma": "— Humo, Redes sociales de RealTribu",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "series": [
    {
     "serie": "Serie «Planes»",
     "dia": "lunes",
     "formato": "video vertical 20 s",
-    "origen": "291 paginas en /planes/",
+    "origen": "280 paginas en /planes/",
     "pagina_ejemplo": "planes/acampada.html",
     "gancho": "Quedar para acampada: lo esencial en 30 segundos"
    },

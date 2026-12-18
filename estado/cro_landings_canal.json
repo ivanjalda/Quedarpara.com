@@ -1,28 +1,25 @@
 {
  "motor": "cro_landings_canal",
  "firma": "— Brasa, Jefe de conversion de RealTribu",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "canales": 6,
   "sin_pagina_propia": [
-   "instagram",
-   "tiktok",
-   "pinterest",
    "facebook",
    "youtube_shorts"
   ],
   "enlaces": [
    [
     "instagram",
-    "https://realtribu.com/?utm_source=instagram&utm_medium=social&utm_campaign=landing"
+    "https://realtribu.com/en/instagram.html?utm_source=instagram&utm_medium=social&utm_campaign=landing"
    ],
    [
     "tiktok",
-    "https://realtribu.com/?utm_source=tiktok&utm_medium=social&utm_campaign=landing"
+    "https://realtribu.com/en/tiktok.html?utm_source=tiktok&utm_medium=social&utm_campaign=landing"
    ],
    [
     "pinterest",
-    "https://realtribu.com/?utm_source=pinterest&utm_medium=social&utm_campaign=landing"
+    "https://realtribu.com/en/pinterest.html?utm_source=pinterest&utm_medium=social&utm_campaign=landing"
    ],
    [
     "facebook",

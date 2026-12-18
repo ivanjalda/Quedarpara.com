@@ -1,8 +1,13 @@
 {
- "fecha": "2026-12-17",
- "cambios_aceptados": 1,
+ "fecha": "2026-12-18",
+ "cambios_aceptados": 6,
  "rechazados": [],
  "archivos": [
+  "en/instagram.html",
+  "en/pinterest.html",
+  "en/tiktok.html",
+  "planes/en/index.html",
+  "planes/index.html",
   "robots.txt"
  ]
 }

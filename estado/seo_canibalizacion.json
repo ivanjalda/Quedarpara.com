@@ -1,15 +1,32 @@
 {
  "motor": "seo_canibalizacion",
  "firma": "— Mapa, Jefa de SEO local de RealTribu",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
-  "grupos": 1,
+  "grupos": 3,
   "ejemplos": [
    [
-    "beach meet people",
+    "city meet people",
+    [
+     "ciudades/en/index.html",
+     "planes/en/conocer.html",
+     "planes/en/gimnasio.html",
+     "planes/en/mas40.html",
+     "planes/en/mas50.html"
+    ]
+   ],
+   [
+    "beach city meet people",
     [
      "planes/en/playa.html",
      "planes/en/playaperros.html"
+    ]
+   ],
+   [
+    "ciudad mayores quedar",
+    [
+     "planes/mas40.html",
+     "planes/mas50.html"
     ]
    ]
   ]

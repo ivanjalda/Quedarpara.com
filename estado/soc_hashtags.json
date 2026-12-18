@@ -1,21 +1,21 @@
 {
  "motor": "soc_hashtags",
  "firma": "— Humo, Redes sociales de RealTribu",
- "fecha": "2026-12-17",
+ "fecha": "2026-12-18",
  "resultado": {
   "hashtags": {
    "es": [
     "#gente",
-    "#gratis",
-    "#realtribu",
-    "#planes",
-    "#quedar",
     "#ciudad",
+    "#gratis",
+    "#planes",
+    "#realtribu",
+    "#quedar",
     "#encuentra",
     "#reales",
     "#perfil",
-    "#conocer",
     "#amigos",
+    "#conocer",
     "#correr",
     "#salir",
     "#fiesta",
@@ -29,14 +29,14 @@
     "#profile",
     "#friends",
     "#dates",
-    "#dinner",
     "#language",
-    "#miami",
-    "#angeles",
+    "#dinner",
     "#running",
-    "#cinema",
     "#sports",
-    "#dinners"
+    "#dinners",
+    "#nightlife",
+    "#exchange",
+    "#today"
    ]
   }
  }

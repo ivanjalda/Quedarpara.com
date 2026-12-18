@@ -1,6 +1,6 @@
 # Nichos de publico y alianzas
 
-> Motor `tribu_nichos_alianzas` · RealTribu · 2026-12-17
+> Motor `tribu_nichos_alianzas` · RealTribu · 2026-12-18
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 | Nicho | Pagina de destino | Socios posibles |
