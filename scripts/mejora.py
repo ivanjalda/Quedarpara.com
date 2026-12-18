@@ -414,7 +414,7 @@ def main():
     import glob
     urls += [BASE + "legal/", BASE + "en/legal/"] + [BASE + b + "legal/" + k + "/" for b in ("", "en/") for k in ("privacy", "terms", "cookies")]
     # Páginas de aterrizaje por red social (scripts/landing_redes.py).
-    urls += [BASE + r for r in ("instagram.html", "en/instagram.html") if os.path.exists(r)]
+    urls += [BASE + r for r in [x + n + ".html" for n in ("instagram", "tiktok", "pinterest") for x in ("", "en/")] if os.path.exists(r)]
     for carpeta in ("ciudades", "guias"):
         for ruta in sorted(glob.glob(carpeta + "/**/*.html", recursive=True)):
             ruta = ruta.replace(os.sep, "/")

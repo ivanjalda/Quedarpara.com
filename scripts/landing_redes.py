@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Página de aterrizaje para quien llega desde Instagram (ES y EN).
+"""Páginas de aterrizaje para quien llega desde Instagram, TikTok o Pinterest (ES y EN).
 
-Motor cro_landings_canal: Instagram no tenía página propia. Esta página repite
+Motor cro_landings_canal: cada red no tenía página propia. Cada página repite
 la promesa de las publicaciones (planes reales con gente de tu ciudad) y deja
 una sola acción clara. Usa los mismos textos, precio y enlaces que las guías
 ya publicadas; no crea precios ni enlaces de pago nuevos. Sin categorías +18.
 
-Uso: python3 scripts/landing_redes.py  (genera instagram.html y en/instagram.html)
+Uso: python3 scripts/landing_redes.py  (genera instagram, tiktok y pinterest .html y en/*.html)
 """
 import html
 import os
@@ -21,7 +21,7 @@ PLANES = ["desconocidos", "afterwork", "brunch", "correr", "padel", "idiomas",
           "senderismo", "nuevociudad"]
 CIUDADES = ["madrid", "barcelona", "miami", "new-york", "los-angeles", "houston"]
 
-T = {
+T0 = {
     "es": {
         "lang": "es", "otro": "en", "url": "/instagram.html", "url_otro": "/en/instagram.html",
         "title": "Vienes de Instagram: encuentra gente real para tu plan | RealTribu",
@@ -98,6 +98,36 @@ T = {
     },
 }
 
+CANALES = {
+    "instagram": {"nombre": "Instagram", "emoji": "📸"},
+    "tiktok": {"nombre": "TikTok", "emoji": "🎵"},
+    "pinterest": {"nombre": "Pinterest", "emoji": "📌"},
+}
+GANCHO = {
+    "es": {"instagram": "Ahora, el plan de verdad", "tiktok": "Del vídeo al plan de verdad", "pinterest": "De la idea al plan de verdad"},
+    "en": {"instagram": "Now make the plan real", "tiktok": "From the video to a real plan", "pinterest": "From the idea to a real plan"},
+}
+
+
+def textos(canal):
+    """Textos de un canal: copia los de Instagram cambiando solo el nombre de la red y el gancho."""
+    import copy
+    n = CANALES[canal]["nombre"]
+    r = copy.deepcopy(T0)
+    for l, c in r.items():
+        c["canal"] = canal
+        c["emoji"] = CANALES[canal]["emoji"]
+        c["nombre"] = n
+        c["url"] = c["url"].replace("instagram", canal)
+        c["url_otro"] = c["url_otro"].replace("instagram", canal)
+        for k in ("title", "desc", "h_faq"):
+            c[k] = c[k].replace("Instagram", n)
+        c["h1"] = c["h1"].replace("Instagram", n).replace(T0[l]["h1"].split("<span>")[1][:-7], GANCHO[l][canal])
+    return r
+
+
+T = textos("instagram")
+
 
 def titulo_de(ruta, pre):
     """Nombre corto del plan o ciudad leído de su propia página (h1 o title)."""
@@ -135,7 +165,7 @@ def pagina(c):
     return f"""<!doctype html>
 <html lang="{c['lang']}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(c['title'])}</title><meta name="description" content="{e(c['desc'])}"><link rel="canonical" href="{url}">
-<link rel="alternate" hreflang="es" href="{BASE}/instagram.html"><link rel="alternate" hreflang="en" href="{BASE}/en/instagram.html"><link rel="alternate" hreflang="x-default" href="{BASE}/instagram.html">
+<link rel="alternate" hreflang="es" href="{BASE}/{c['canal']}.html"><link rel="alternate" hreflang="en" href="{BASE}/en/{c['canal']}.html"><link rel="alternate" hreflang="x-default" href="{BASE}/{c['canal']}.html">
 <meta property="og:title" content="{e(c['title'])}"><meta property="og:description" content="{e(c['desc'])}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{BASE}/og.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0b12"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -146,7 +176,7 @@ def pagina(c):
 </head><body>
 <header><div class="wrap top"><a class="logo" href="{c['home']}"><img src="/favicon.svg" alt="RealTribu">Real<b>Tribu</b></a>
 <div class="acc"><a class="btn g" href="{c['url_otro']}" hreflang="{c['otro']}">{c['otro_txt']}</a><a class="btn" href="{c['home']}">{e(c['entrar'])}</a></div></div></header>
-<main class="wrap"><section class="hero"><span class="ig">📸 Instagram → RealTribu</span><h1>{c['h1']}</h1><p class="lead">{e(c['lead'])}</p>{ctas}<p style="color:var(--mut);font-size:14px">{e(c['seguro'])}</p></section>
+<main class="wrap"><section class="hero"><span class="ig">{c['emoji']} {c['nombre']} → RealTribu</span><h1>{c['h1']}</h1><p class="lead">{e(c['lead'])}</p>{ctas}<p style="color:var(--mut);font-size:14px">{e(c['seguro'])}</p></section>
 <h2>{e(c['como'])}</h2><div class="pasos">{pasos}</div>
 <h2>{e(c['h_planes'])}</h2><div class="grid">{planes}</div>
 <h2>{e(c['h_ciudades'])}</h2><div class="grid">{ciudades}</div>
@@ -162,11 +192,12 @@ def pagina(c):
 
 
 def main():
-    for c in T.values():
-        destino = os.path.join(RAIZ, c["url"].lstrip("/"))
-        with open(destino, "w", encoding="utf-8") as f:
-            f.write(pagina(c))
-        print("escrita", c["url"])
+    for canal in CANALES:
+        for c in textos(canal).values():
+            destino = os.path.join(RAIZ, c["url"].lstrip("/"))
+            with open(destino, "w", encoding="utf-8") as f:
+                f.write(pagina(c))
+            print("escrita", c["url"])
 
 
 if __name__ == "__main__":
