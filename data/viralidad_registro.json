@@ -88,5 +88,15 @@
   "hora": "14",
   "pregunta": "si",
   "metricas": {}
+ },
+ {
+  "id": "2026-12-18-tesoro",
+  "fecha": "2026-12-18",
+  "plan": "tesoro",
+  "gancho": "directo",
+  "formato": "video",
+  "hora": "17",
+  "pregunta": "no",
+  "metricas": {}
  }
 ]
