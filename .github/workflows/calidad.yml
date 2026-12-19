@@ -1,0 +1,33 @@
+name: Motor de calidad
+
+# Revisa la web antes y despues de cada cambio: codigo sin errores, oferta y precio correctos,
+# sin promesas falsas, enlaces y datos para Google. Si algo falla, avisa al dueno por Telegram.
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+    paths: ["index.html", "analitica.js", "planes/**", "ciudades/**", "publicaciones/ultima.json", "scripts/**"]
+  schedule:
+    - cron: "29 */6 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: calidad-realtribu
+  cancel-in-progress: true
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Revisar antes de publicar
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: PYTHONPATH=scripts python3 -u scripts/revisor.py --informar
