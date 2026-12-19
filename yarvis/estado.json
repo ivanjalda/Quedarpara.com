@@ -3,7 +3,7 @@
  "repo": "Quedarpara.com",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-19T04:59:09+00:00",
+ "actualizado": "2026-12-19T11:54:52+00:00",
  "dominio": "realtribu.com",
  "web": {
   "responde": true,
@@ -77,29 +77,49 @@
   ]
  },
  "ejecuciones": {
-  "telegram.yml": {
+  "asistente.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T02:26:58Z",
+   "fecha": "2026-12-19T10:58:29Z",
    "fallos_recientes": 0
   },
-  "premium.yml": {
+  "mejora.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T01:25:39Z",
+   "fecha": "2026-12-19T10:41:35Z",
    "fallos_recientes": 0
   },
-  "soporte.yml": {
+  "pruebas.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T01:17:09Z",
+   "fecha": "2026-12-19T10:16:25Z",
+   "fallos_recientes": 0
+  },
+  "c16-viralidad.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T10:14:13Z",
    "fallos_recientes": 0
   },
   "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T00:54:15Z",
+   "fecha": "2026-12-19T09:39:00Z",
+   "fallos_recientes": 0
+  },
+  "telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T08:22:13Z",
+   "fallos_recientes": 0
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T08:07:59Z",
+   "fallos_recientes": 0
+  },
+  "soporte.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T06:22:11Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T21:53:42Z",
+   "fecha": "2026-12-19T04:59:14Z",
    "fallos_recientes": 0
   },
   "relaciones.yml": {
@@ -120,26 +140,6 @@
   "gestion.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T13:24:20Z",
-   "fallos_recientes": 0
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T11:35:34Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T11:12:56Z",
-   "fallos_recientes": 0
-  },
-  "pruebas.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T10:46:37Z",
-   "fallos_recientes": 0
-  },
-  "c16-viralidad.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T10:43:29Z",
    "fallos_recientes": 0
   }
  },
