@@ -3,7 +3,7 @@
  "repo": "Quedarpara.com",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-19T11:54:52+00:00",
+ "actualizado": "2026-12-19T16:56:49+00:00",
  "dominio": "realtribu.com",
  "web": {
   "responde": true,
@@ -77,6 +77,41 @@
   ]
  },
  "ejecuciones": {
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T15:12:36Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T15:12:47Z",
+   "fallos_recientes": 0
+  },
+  "telegram.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T14:27:20Z",
+   "fallos_recientes": 0
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T14:22:30Z",
+   "fallos_recientes": 0
+  },
+  "soporte.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T13:14:06Z",
+   "fallos_recientes": 0
+  },
+  "gestion.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T12:47:19Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T11:54:59Z",
+   "fallos_recientes": 0
+  },
   "asistente.yml": {
    "resultado": "success",
    "fecha": "2026-12-19T10:58:29Z",
@@ -97,31 +132,6 @@
    "fecha": "2026-12-19T10:14:13Z",
    "fallos_recientes": 0
   },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T09:39:00Z",
-   "fallos_recientes": 0
-  },
-  "telegram.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T08:22:13Z",
-   "fallos_recientes": 0
-  },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T08:07:59Z",
-   "fallos_recientes": 0
-  },
-  "soporte.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T06:22:11Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T04:59:14Z",
-   "fallos_recientes": 0
-  },
   "relaciones.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T21:07:23Z",
@@ -130,16 +140,6 @@
   "motores80.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T17:46:40Z",
-   "fallos_recientes": 0
-  },
-  "c16-seo-diario.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T15:58:23Z",
-   "fallos_recientes": 0
-  },
-  "gestion.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T13:24:20Z",
    "fallos_recientes": 0
   }
  },
