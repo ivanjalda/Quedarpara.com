@@ -1,9 +1,9 @@
 {
- "fecha": "2026-12-18",
- "segundos": 10.3,
- "motores_ejecutados": 105,
+ "fecha": "2026-12-19",
+ "segundos": 10.0,
+ "motores_ejecutados": 106,
  "fallos": [],
- "aplicados_total": 7,
+ "aplicados_total": 1,
  "ia_usada": {
   "groq": 3
  },
@@ -22,7 +22,7 @@
    "h": 38,
    "a": 1,
    "ap": 0,
-   "s": 0.65
+   "s": 0.17
   },
   "calidad_contraste": {
    "ok": true,
@@ -30,7 +30,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.07
+   "s": 0.02
   },
   "calidad_enlaces_externos": {
    "ok": true,
@@ -38,23 +38,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.66
+   "s": 0.14
   },
   "calidad_json_ld_validez": {
    "ok": true,
-   "resumen": "528 bloques JSON-LD; 0 invalidos, 0 sin tipo, 0 tipos repetidos",
+   "resumen": "527 bloques JSON-LD; 0 invalidos, 0 sin tipo, 0 tipos repetidos",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.64
-  },
-  "captacion_colaboradores": {
-   "ok": true,
-   "resumen": "8 tipos de colaborador con mensaje (IA)",
-   "h": 0,
-   "a": 8,
-   "ap": 0,
-   "s": 3.0
+   "s": 0.13
   },
   "captacion_directorios": {
    "ok": true,
@@ -72,21 +64,13 @@
    "ap": 0,
    "s": 0.0
   },
-  "captacion_podcasts": {
-   "ok": true,
-   "resumen": "ficha de invitado y 3 angulos (IA)",
-   "h": 0,
-   "a": 3,
-   "ap": 0,
-   "s": 4.98
-  },
   "com_asistente_cobertura": {
    "ok": true,
    "resumen": "este negocio aun no tiene base de conocimiento del asistente",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "com_respuestas_resenas": {
    "ok": true,
@@ -102,7 +86,7 @@
    "h": 12,
    "a": 1,
    "ap": 0,
-   "s": 0.13
+   "s": 0.01
   },
   "cro_autoridad_enlaces": {
    "ok": true,
@@ -110,7 +94,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.04
+   "s": 0.02
   },
   "cro_boton_microcopy": {
    "ok": true,
@@ -118,7 +102,7 @@
    "h": 129,
    "a": 1,
    "ap": 0,
-   "s": 0.64
+   "s": 0.16
   },
   "cro_cta_arriba": {
    "ok": true,
@@ -126,7 +110,7 @@
    "h": 8,
    "a": 1,
    "ap": 0,
-   "s": 0.68
+   "s": 0.18
   },
   "cro_cta_paginas": {
    "ok": true,
@@ -142,7 +126,7 @@
    "h": 6,
    "a": 0,
    "ap": 0,
-   "s": 0.05
+   "s": 0.03
   },
   "cro_estacional": {
    "ok": true,
@@ -150,7 +134,7 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.13
+   "s": 0.05
   },
   "cro_formularios_friccion": {
    "ok": true,
@@ -158,7 +142,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.55
+   "s": 0.11
   },
   "cro_friccion_checkout": {
    "ok": true,
@@ -166,15 +150,15 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 1.91
+   "s": 0.7
   },
   "cro_garantias_confianza": {
    "ok": true,
    "resumen": "403 paginas con llamada a la accion; rasgo que mas falta: pago_seguro (387)",
-   "h": 1248,
+   "h": 1250,
    "a": 1,
    "ap": 0,
-   "s": 0.64
+   "s": 0.22
   },
   "cro_landings_canal": {
    "ok": true,
@@ -182,7 +166,15 @@
    "h": 2,
    "a": 6,
    "ap": 0,
-   "s": 0.04
+   "s": 0.02
+  },
+  "cro_paquetes": {
+   "ok": true,
+   "resumen": "propuesta de estructura de planes (IA)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 3.23
   },
   "cro_popup_salida": {
    "ok": true,
@@ -198,7 +190,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.18
+   "s": 0.06
   },
   "cro_prueba_ab_real": {
    "ok": true,
@@ -206,7 +198,7 @@
    "h": 0,
    "a": 8,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "cro_prueba_social": {
    "ok": true,
@@ -214,7 +206,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.06
+   "s": 0.01
   },
   "cro_upsell_momentos": {
    "ok": true,
@@ -222,7 +214,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.02
   },
   "datos_alertas_caida": {
    "ok": true,
@@ -230,15 +222,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.05
+   "s": 0.06
   },
   "datos_cambios_dia": {
    "ok": true,
-   "resumen": "603 paginas: 6 nuevas, 364 cambiadas, 0 borradas desde la ultima vez",
+   "resumen": "603 paginas: 0 nuevas, 0 cambiadas, 0 borradas desde la ultima vez",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "datos_dependencias_externas": {
    "ok": true,
@@ -246,15 +238,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.26
-  },
-  "datos_dns_correo": {
-   "ok": true,
-   "resumen": "correo del dominio: 2 de 6 comprobaciones ok (falta: SPF incluye Brevo, DMARC, DKIM (mail._domainkey), Codigo de Brevo)",
-   "h": 4,
-   "a": 1,
-   "ap": 0,
-   "s": 0.2
+   "s": 0.17
   },
   "datos_ejecuciones": {
    "ok": true,
@@ -262,7 +246,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 9.19
+   "s": 9.39
   },
   "datos_embudo_real": {
    "ok": true,
@@ -270,7 +254,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "datos_idiomas": {
    "ok": true,
@@ -286,15 +270,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "datos_presupuesto_minutos": {
    "ok": true,
-   "resumen": "11.6 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
+   "resumen": "11.8 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 9.19
+   "s": 9.37
   },
   "datos_secretos": {
    "ok": true,
@@ -302,7 +286,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 1.37
+   "s": 0.46
   },
   "datos_tendencia_kpi": {
    "ok": true,
@@ -314,11 +298,11 @@
   },
   "datos_vivo_status": {
    "ok": true,
-   "resumen": "17 paginas clave: 0 fallan, 0 lentas (media 94 ms)",
+   "resumen": "17 paginas clave: 0 fallan, 0 lentas (media 74 ms)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 1.6
+   "s": 1.27
   },
   "datos_workflows_audit": {
    "ok": true,
@@ -326,7 +310,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.09
+   "s": 0.01
   },
   "evolucion": {
    "ok": true,
@@ -334,7 +318,15 @@
    "h": 14,
    "a": 20,
    "ap": 0,
-   "s": 0.05
+   "s": 0.04
+  },
+  "idiomas_nuevos": {
+   "ok": true,
+   "resumen": "paridad ES/EN 100 %; listo para abrir es",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 0.0
   },
   "informe_director": {
    "ok": true,
@@ -350,7 +342,7 @@
    "h": 15,
    "a": 10,
    "ap": 0,
-   "s": 0.1
+   "s": 0.09
   },
   "kw_preguntas": {
    "ok": true,
@@ -358,12 +350,12 @@
    "h": 48,
    "a": 20,
    "ap": 0,
-   "s": 0.18
+   "s": 0.05
   },
   "leg_avisos_pie": {
    "ok": true,
-   "resumen": "0 avisos anadidos; 0 paginas aun por cubrir",
-   "h": 0,
+   "resumen": "0 avisos anadidos; 2 paginas aun por cubrir",
+   "h": 2,
    "a": 0,
    "ap": 0,
    "s": 0.0
@@ -374,14 +366,14 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.43
+   "s": 0.22
   },
   "leg_enlaces_legales": {
    "ok": true,
-   "resumen": "2 paginas con enlaces legales anadidos; 308 aun sin ellos",
+   "resumen": "0 paginas con enlaces legales anadidos; 310 aun sin ellos",
    "h": 310,
    "a": 0,
-   "ap": 2,
+   "ap": 0,
    "s": 0.01
   },
   "leg_frases_prohibidas": {
@@ -390,7 +382,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.04
+   "s": 0.02
   },
   "leg_fuentes": {
    "ok": true,
@@ -414,7 +406,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.02
+   "s": 0.0
   },
   "mail_borradores_calidad": {
    "ok": true,
@@ -422,7 +414,7 @@
    "h": 4,
    "a": 1,
    "ap": 0,
-   "s": 0.02
+   "s": 0.0
   },
   "mail_estacional_campanas": {
    "ok": true,
@@ -438,7 +430,7 @@
    "h": 0,
    "a": 24,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "mail_segmentos": {
    "ok": true,
@@ -446,7 +438,7 @@
    "h": 0,
    "a": 9,
    "ap": 0,
-   "s": 0.02
+   "s": 0.0
   },
   "seo_canibalizacion": {
    "ok": true,
@@ -454,7 +446,7 @@
    "h": 3,
    "a": 1,
    "ap": 0,
-   "s": 0.03
+   "s": 0.02
   },
   "seo_contenido_fino": {
    "ok": true,
@@ -462,7 +454,7 @@
    "h": 314,
    "a": 1,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "seo_descripciones_ajuste": {
    "ok": true,
@@ -478,7 +470,7 @@
    "h": 1,
    "a": 0,
    "ap": 0,
-   "s": 0.2
+   "s": 0.1
   },
   "seo_enlaces_rotos": {
    "ok": true,
@@ -486,7 +478,7 @@
    "h": 14,
    "a": 1,
    "ap": 0,
-   "s": 0.32
+   "s": 0.12
   },
   "seo_hreflang_pares": {
    "ok": true,
@@ -494,15 +486,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.06
+   "s": 0.03
   },
   "seo_indexnow": {
    "ok": true,
-   "resumen": "IndexNow aceptado (200) para 5 URL",
+   "resumen": "sin clave IndexNow o sin paginas cambiadas hoy (0)",
    "h": 0,
-   "a": 5,
+   "a": 0,
    "ap": 0,
-   "s": 0.6
+   "s": 0.03
   },
   "seo_intencion_busqueda": {
    "ok": true,
@@ -518,7 +510,7 @@
    "h": 100,
    "a": 8,
    "ap": 0,
-   "s": 0.25
+   "s": 0.13
   },
   "seo_meta_duplicadas": {
    "ok": true,
@@ -530,11 +522,11 @@
   },
   "seo_migas_schema": {
    "ok": true,
-   "resumen": "4 paginas con miga de pan estructurada anadida hoy; 294 candidatas en total",
-   "h": 294,
+   "resumen": "0 paginas con miga de pan estructurada anadida hoy; 291 candidatas en total",
+   "h": 291,
    "a": 0,
-   "ap": 4,
-   "s": 0.01
+   "ap": 0,
+   "s": 0.0
   },
   "seo_og": {
    "ok": true,
@@ -543,6 +535,14 @@
    "a": 0,
    "ap": 0,
    "s": 0.0
+  },
+  "seo_paginas_pais_ciudad": {
+   "ok": true,
+   "resumen": "36 huecos de busqueda local en 11 mercados",
+   "h": 36,
+   "a": 5,
+   "ap": 0,
+   "s": 0.04
   },
   "seo_profundidad_clics": {
    "ok": true,
@@ -558,7 +558,7 @@
    "h": 0,
    "a": 0,
    "ap": 1,
-   "s": 0.01
+   "s": 0.0
   },
   "seo_sitemap_calidad": {
    "ok": true,
@@ -574,7 +574,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.37
+   "s": 0.2
   },
   "seo_titulos_arreglo": {
    "ok": true,
@@ -582,7 +582,7 @@
    "h": 12,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.02
   },
   "soc_bio_enlaces": {
    "ok": true,
@@ -590,7 +590,7 @@
    "h": 0,
    "a": 6,
    "ap": 0,
-   "s": 0.03
+   "s": 0.0
   },
   "soc_calendario": {
    "ok": true,
@@ -598,7 +598,7 @@
    "h": 0,
    "a": 30,
    "ap": 0,
-   "s": 0.15
+   "s": 0.06
   },
   "soc_calidad_filtro": {
    "ok": true,
@@ -606,7 +606,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.09
+   "s": 0.05
+  },
+  "soc_foros": {
+   "ok": true,
+   "resumen": "borradores para 5 comunidades (IA)",
+   "h": 0,
+   "a": 6,
+   "ap": 0,
+   "s": 4.37
   },
   "soc_hashtags": {
    "ok": true,
@@ -614,7 +622,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.09
+   "s": 0.04
   },
   "soc_mejor_hora": {
    "ok": true,
@@ -622,7 +630,7 @@
    "h": 0,
    "a": 12,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "soc_pinterest_tableros": {
    "ok": true,
@@ -630,15 +638,7 @@
    "h": 0,
    "a": 6,
    "ap": 0,
-   "s": 0.01
-  },
-  "soc_prensa": {
-   "ok": true,
-   "resumen": "angulos de prensa (IA)",
-   "h": 0,
-   "a": 1,
-   "ap": 0,
-   "s": 2.96
+   "s": 0.0
   },
   "soc_reciclaje_contenido": {
    "ok": true,
@@ -646,7 +646,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "soc_series_contenido": {
    "ok": true,
@@ -654,7 +654,15 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
+  },
+  "soc_telegram_posts": {
+   "ok": true,
+   "resumen": "12 ideas para Telegram (IA)",
+   "h": 0,
+   "a": 6,
+   "ap": 0,
+   "s": 1.97
   },
   "soc_ugc_ideas": {
    "ok": true,
@@ -662,7 +670,7 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "soc_utm": {
    "ok": true,
@@ -670,7 +678,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.05
+   "s": 0.03
   },
   "soc_youtube_seo": {
    "ok": true,
@@ -678,7 +686,7 @@
    "h": 0,
    "a": 6,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "tribu_actividades_estacion": {
    "ok": true,
@@ -694,7 +702,7 @@
    "h": 0,
    "a": 40,
    "ap": 0,
-   "s": 0.02
+   "s": 0.0
   },
   "tribu_ciudades_duplicado": {
    "ok": true,
@@ -702,7 +710,7 @@
    "h": 4,
    "a": 1,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
   },
   "tribu_ciudades_huecos": {
    "ok": true,
@@ -718,7 +726,7 @@
    "h": 317,
    "a": 1,
    "ap": 0,
-   "s": 0.17
+   "s": 0.03
   },
   "tribu_cross_sell_ciudad_plan": {
    "ok": true,
@@ -742,7 +750,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.29
+   "s": 0.09
   },
   "tribu_hubs_adultas_propuesta": {
    "ok": true,
@@ -750,7 +758,7 @@
    "h": 56,
    "a": 1,
    "ap": 0,
-   "s": 0.11
+   "s": 0.08
   },
   "tribu_invitar_amigos": {
    "ok": true,
@@ -782,7 +790,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.15
+   "s": 0.02
   },
   "tribu_reglas_comunidad_cobertura": {
    "ok": true,
@@ -790,7 +798,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.04
+   "s": 0.01
   },
   "tribu_rompehielos": {
    "ok": true,
@@ -806,7 +814,7 @@
    "h": 8,
    "a": 1,
    "ap": 0,
-   "s": 0.43
+   "s": 0.04
   },
   "tribu_telegram_ciudades": {
    "ok": true,
@@ -822,7 +830,7 @@
    "h": 27,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "web_ancho_completo": {
    "ok": true,
@@ -830,7 +838,7 @@
    "h": 448,
    "a": 1,
    "ap": 0,
-   "s": 0.1
+   "s": 0.02
   },
   "web_correo_marca": {
    "ok": true,
@@ -846,7 +854,7 @@
    "h": 154,
    "a": 1,
    "ap": 0,
-   "s": 1.4
+   "s": 0.52
   }
  }
 }

@@ -1,11 +1,11 @@
 {
  "motor": "idiomas_nuevos",
  "firma": "— Plan, Editor de planes y ciudades de RealTribu",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-19",
  "resultado": {
   "paginas_por_idioma": {
-   "es": 220,
-   "en": 220
+   "es": 224,
+   "en": 224
   },
   "paridad_es_en": 1.0,
   "siguiente_idioma": "es",

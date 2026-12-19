@@ -1,9 +1,9 @@
 {
  "motor": "calidad_json_ld_validez",
  "firma": "— Leña, Calidad tecnica de RealTribu",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
-  "bloques": 528,
+  "bloques": 527,
   "json_invalido": 0,
   "sin_tipo": 0,
   "tipo_repetido": 0,

@@ -1,6 +1,6 @@
 # Paginas con poco contenido
 
-> Motor `seo_contenido_fino` · RealTribu · 2026-12-18
+> Motor `seo_contenido_fino` · RealTribu · 2026-12-19
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas con menos de 200 palabras: 314 de 448. Por carpeta: {'planes': 258, 'ciudades': 56}.

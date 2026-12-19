@@ -1,6 +1,6 @@
 # Frases de confianza junto a la llamada a la accion
 
-> Motor `cro_garantias_confianza` · RealTribu · 2026-12-18
+> Motor `cro_garantias_confianza` · RealTribu · 2026-12-19
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
 Paginas con llamada a la accion revisadas: 403.
@@ -8,8 +8,8 @@ Paginas con llamada a la accion revisadas: 403.
 | Rasgo de confianza | Paginas donde falta | Ejemplos |
 |---|---|---|
 | pago_seguro | 387 | ciudades/en/atlanta.html, ciudades/en/austin.html, ciudades/en/barcelona.html |
+| privacidad | 292 | planes/acampada.html, planes/afterwork.html, planes/ajedrez.html |
 | contacto | 292 | planes/acampada.html, planes/afterwork.html, planes/ajedrez.html |
-| privacidad | 290 | planes/acampada.html, planes/afterwork.html, planes/ajedrez.html |
 | cancelacion | 279 | ciudades/en/atlanta.html, ciudades/en/austin.html, ciudades/en/barcelona.html |
 
 ## Frases que la propia web ya usa (reutilizar tal cual, sin inventar garantias nuevas)

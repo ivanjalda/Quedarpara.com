@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "total": 603,
  "vistas": {
   "acampada.html": "2026-12-09",
@@ -1211,14 +1211,7 @@
   "voley.html": "a0979bca",
   "yoga.html": "a0979bca"
  },
- "nuevas_hoy": [
-  "en/instagram.html",
-  "en/pinterest.html",
-  "en/tiktok.html",
-  "instagram.html",
-  "pinterest.html",
-  "tiktok.html"
- ],
+ "nuevas_hoy": [],
  "borradas_hoy": [],
  "nuevas_7d": [
   "en/instagram.html",

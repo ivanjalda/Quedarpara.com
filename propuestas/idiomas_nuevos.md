@@ -1,9 +1,9 @@
 # Siguiente idioma a anadir
 
-> Motor `idiomas_nuevos` · RealTribu · 2026-12-12
+> Motor `idiomas_nuevos` · RealTribu · 2026-12-19
 > Estado: **propuesta** (solo propuesta; no se publica ni se envia nada sin pasar por la revision y por el aviso de Telegram con «No publicar»).
 
-Paginas actuales por idioma: {'es': 220, 'en': 220}. Paridad ES/EN: 100 %.
+Paginas actuales por idioma: {'es': 224, 'en': 224}. Paridad ES/EN: 100 %.
 
 **Regla:** no abrir un tercer idioma hasta que la paridad entre los dos actuales supere el 60 % en las paginas que venden; antes rinde mas completar el segundo idioma.
 

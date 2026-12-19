@@ -1,7 +1,7 @@
 {
  "motor": "contenido_actualizacion",
  "firma": "— Plan, Editor de planes y ciudades de RealTribu",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "revisadas": 21,
   "mas_antiguas": [
@@ -11,6 +11,14 @@
    ],
    [
     "legal/privacy/index.html",
+    2
+   ],
+   [
+    "guias/propositos-ano-nuevo-hacer-amigos.html",
+    2
+   ],
+   [
+    "guias/en/new-years-resolution-make-new-friends.html",
     2
    ],
    [
@@ -43,14 +51,6 @@
    ],
    [
     "en/legal/index.html",
-    2
-   ],
-   [
-    "guias/primera-quedada-segura.html",
-    2
-   ],
-   [
-    "guias/amigos-despues-de-los-30.html",
     2
    ]
   ]

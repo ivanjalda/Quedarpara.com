@@ -1,13 +1,13 @@
 {
  "motor": "cro_garantias_confianza",
  "firma": "— Brasa, Jefe de conversion de RealTribu",
- "fecha": "2026-12-18",
+ "fecha": "2026-12-19",
  "resultado": {
   "paginas_con_cta": 403,
   "falta": {
    "cancelacion": 279,
    "pago_seguro": 387,
-   "privacidad": 290,
+   "privacidad": 292,
    "contacto": 292
   }
  }
