@@ -98,5 +98,15 @@
   "hora": "17",
   "pregunta": "no",
   "metricas": {}
+ },
+ {
+  "id": "2026-12-19-terror",
+  "fecha": "2026-12-19",
+  "plan": "terror",
+  "gancho": "empieza",
+  "formato": "video",
+  "hora": "20",
+  "pregunta": "no",
+  "metricas": {}
  }
 ]
