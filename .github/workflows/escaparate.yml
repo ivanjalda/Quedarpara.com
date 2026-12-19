@@ -1,0 +1,27 @@
+name: Motor del escaparate de quedadas
+
+# Cada hora: quedadas reales (sin datos de personas) para la portada.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: escaparate-realtribu
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Publicar quedadas reales
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+        run: PYTHONPATH=scripts python3 -u scripts/escaparate.py
