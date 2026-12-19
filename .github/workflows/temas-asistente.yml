@@ -1,0 +1,24 @@
+name: Motor de temas del asistente
+
+# Cada dia: que preguntan al asistente Tribu que aun no sabe; resumen al dueño los lunes.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11 7 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Analizar preguntas
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: PYTHONPATH=scripts python3 -u scripts/temas_asistente.py
