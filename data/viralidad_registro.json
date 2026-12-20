@@ -108,5 +108,15 @@
   "hora": "20",
   "pregunta": "no",
   "metricas": {}
+ },
+ {
+  "id": "2026-12-20-globos",
+  "fecha": "2026-12-20",
+  "plan": "globos",
+  "gancho": "pregunta",
+  "formato": "video",
+  "hora": "14",
+  "pregunta": "si",
+  "metricas": {}
  }
 ]
