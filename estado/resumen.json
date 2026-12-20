@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-19",
- "segundos": 10.0,
- "motores_ejecutados": 106,
+ "fecha": "2026-12-20",
+ "segundos": 10.1,
+ "motores_ejecutados": 108,
  "fallos": [],
  "aplicados_total": 1,
  "ia_usada": {
@@ -22,7 +22,7 @@
    "h": 38,
    "a": 1,
    "ap": 0,
-   "s": 0.17
+   "s": 0.11
   },
   "calidad_contraste": {
    "ok": true,
@@ -30,7 +30,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.0
   },
   "calidad_enlaces_externos": {
    "ok": true,
@@ -38,7 +38,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.14
+   "s": 0.02
   },
   "calidad_json_ld_validez": {
    "ok": true,
@@ -46,7 +46,15 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.13
+   "s": 0.02
+  },
+  "calidad_velocidad_real": {
+   "ok": true,
+   "resumen": "3 paginas medidas hoy; 0 con nota bajo 70",
+   "h": 0,
+   "a": 0,
+   "ap": 0,
+   "s": 0.17
   },
   "captacion_directorios": {
    "ok": true,
@@ -94,7 +102,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.03
   },
   "cro_boton_microcopy": {
    "ok": true,
@@ -102,7 +110,7 @@
    "h": 129,
    "a": 1,
    "ap": 0,
-   "s": 0.16
+   "s": 0.03
   },
   "cro_cta_arriba": {
    "ok": true,
@@ -110,7 +118,7 @@
    "h": 8,
    "a": 1,
    "ap": 0,
-   "s": 0.18
+   "s": 0.02
   },
   "cro_cta_paginas": {
    "ok": true,
@@ -118,7 +126,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.04
+   "s": 0.02
   },
   "cro_embudo_pasos": {
    "ok": true,
@@ -126,7 +134,7 @@
    "h": 6,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.07
   },
   "cro_estacional": {
    "ok": true,
@@ -134,7 +142,15 @@
    "h": 0,
    "a": 3,
    "ap": 0,
-   "s": 0.05
+   "s": 0.03
+  },
+  "cro_faq_objeciones": {
+   "ok": true,
+   "resumen": "4 objeciones preparadas (IA)",
+   "h": 0,
+   "a": 4,
+   "ap": 0,
+   "s": 1.41
   },
   "cro_formularios_friccion": {
    "ok": true,
@@ -142,7 +158,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.11
+   "s": 0.01
   },
   "cro_friccion_checkout": {
    "ok": true,
@@ -150,7 +166,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.7
+   "s": 0.44
   },
   "cro_garantias_confianza": {
    "ok": true,
@@ -158,7 +174,15 @@
    "h": 1250,
    "a": 1,
    "ap": 0,
-   "s": 0.22
+   "s": 0.12
+  },
+  "cro_imanes": {
+   "ok": true,
+   "resumen": "5 imanes de captacion propuestos (IA)",
+   "h": 0,
+   "a": 5,
+   "ap": 0,
+   "s": 3.34
   },
   "cro_landings_canal": {
    "ok": true,
@@ -168,21 +192,13 @@
    "ap": 0,
    "s": 0.02
   },
-  "cro_paquetes": {
-   "ok": true,
-   "resumen": "propuesta de estructura de planes (IA)",
-   "h": 0,
-   "a": 1,
-   "ap": 0,
-   "s": 3.23
-  },
   "cro_popup_salida": {
    "ok": true,
    "resumen": "aviso de salida preparado para 65 paginas candidatas",
    "h": 65,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "cro_precios_coherencia": {
    "ok": true,
@@ -206,7 +222,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.07
   },
   "cro_upsell_momentos": {
    "ok": true,
@@ -222,7 +238,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.06
+   "s": 0.0
   },
   "datos_cambios_dia": {
    "ok": true,
@@ -238,7 +254,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.17
+   "s": 0.03
   },
   "datos_ejecuciones": {
    "ok": true,
@@ -246,7 +262,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 9.39
+   "s": 9.03
   },
   "datos_embudo_real": {
    "ok": true,
@@ -254,7 +270,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "datos_idiomas": {
    "ok": true,
@@ -274,11 +290,11 @@
   },
   "datos_presupuesto_minutos": {
    "ok": true,
-   "resumen": "11.8 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
+   "resumen": "12.3 min/dia estimados en todos los flujos (tope 20; repositorio publico: minutos gratis)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 9.37
+   "s": 9.46
   },
   "datos_secretos": {
    "ok": true,
@@ -286,7 +302,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.46
+   "s": 0.11
   },
   "datos_tendencia_kpi": {
    "ok": true,
@@ -298,11 +314,11 @@
   },
   "datos_vivo_status": {
    "ok": true,
-   "resumen": "17 paginas clave: 0 fallan, 0 lentas (media 74 ms)",
+   "resumen": "17 paginas clave: 0 fallan, 0 lentas (media 123 ms)",
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 1.27
+   "s": 2.11
   },
   "datos_workflows_audit": {
    "ok": true,
@@ -310,21 +326,13 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "evolucion": {
    "ok": true,
    "resumen": "14 sustituciones y 6 motores nuevos propuestos (confianza media)",
    "h": 14,
    "a": 20,
-   "ap": 0,
-   "s": 0.04
-  },
-  "idiomas_nuevos": {
-   "ok": true,
-   "resumen": "paridad ES/EN 100 %; listo para abrir es",
-   "h": 0,
-   "a": 1,
    "ap": 0,
    "s": 0.0
   },
@@ -342,7 +350,7 @@
    "h": 15,
    "a": 10,
    "ap": 0,
-   "s": 0.09
+   "s": 0.1
   },
   "kw_preguntas": {
    "ok": true,
@@ -350,7 +358,7 @@
    "h": 48,
    "a": 20,
    "ap": 0,
-   "s": 0.05
+   "s": 0.09
   },
   "leg_avisos_pie": {
    "ok": true,
@@ -366,7 +374,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.22
+   "s": 0.38
   },
   "leg_enlaces_legales": {
    "ok": true,
@@ -432,6 +440,14 @@
    "ap": 0,
    "s": 0.01
   },
+  "mail_reactivacion": {
+   "ok": true,
+   "resumen": "3 correos de reactivacion (plantilla)",
+   "h": 0,
+   "a": 3,
+   "ap": 0,
+   "s": 3.32
+  },
   "mail_segmentos": {
    "ok": true,
    "resumen": "9 segmentos definidos (3 por interes)",
@@ -446,7 +462,15 @@
    "h": 3,
    "a": 1,
    "ap": 0,
-   "s": 0.02
+   "s": 0.01
+  },
+  "seo_comparativas": {
+   "ok": true,
+   "resumen": "8 briefs de comparativa (plantilla)",
+   "h": 0,
+   "a": 8,
+   "ap": 0,
+   "s": 2.92
   },
   "seo_contenido_fino": {
    "ok": true,
@@ -454,7 +478,7 @@
    "h": 314,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.0
   },
   "seo_descripciones_ajuste": {
    "ok": true,
@@ -470,7 +494,7 @@
    "h": 1,
    "a": 0,
    "ap": 0,
-   "s": 0.1
+   "s": 0.12
   },
   "seo_enlaces_rotos": {
    "ok": true,
@@ -478,7 +502,7 @@
    "h": 14,
    "a": 1,
    "ap": 0,
-   "s": 0.12
+   "s": 0.16
   },
   "seo_hreflang_pares": {
    "ok": true,
@@ -510,7 +534,7 @@
    "h": 100,
    "a": 8,
    "ap": 0,
-   "s": 0.13
+   "s": 0.16
   },
   "seo_meta_duplicadas": {
    "ok": true,
@@ -535,14 +559,6 @@
    "a": 0,
    "ap": 0,
    "s": 0.0
-  },
-  "seo_paginas_pais_ciudad": {
-   "ok": true,
-   "resumen": "36 huecos de busqueda local en 11 mercados",
-   "h": 36,
-   "a": 5,
-   "ap": 0,
-   "s": 0.04
   },
   "seo_profundidad_clics": {
    "ok": true,
@@ -574,7 +590,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.2
+   "s": 0.22
   },
   "seo_titulos_arreglo": {
    "ok": true,
@@ -583,6 +599,14 @@
    "a": 0,
    "ap": 0,
    "s": 0.02
+  },
+  "soc_backlinks": {
+   "ok": true,
+   "resumen": "4 tipos de objetivo de enlaces (plantilla)",
+   "h": 0,
+   "a": 1,
+   "ap": 0,
+   "s": 3.32
   },
   "soc_bio_enlaces": {
    "ok": true,
@@ -606,15 +630,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.05
-  },
-  "soc_foros": {
-   "ok": true,
-   "resumen": "borradores para 5 comunidades (IA)",
-   "h": 0,
-   "a": 6,
-   "ap": 0,
-   "s": 4.37
+   "s": 0.04
   },
   "soc_hashtags": {
    "ok": true,
@@ -622,7 +638,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.04
+   "s": 0.02
   },
   "soc_mejor_hora": {
    "ok": true,
@@ -656,13 +672,13 @@
    "ap": 0,
    "s": 0.0
   },
-  "soc_telegram_posts": {
+  "soc_tiktok": {
    "ok": true,
-   "resumen": "12 ideas para Telegram (IA)",
+   "resumen": "16 ideas para TikTok (IA)",
    "h": 0,
-   "a": 6,
+   "a": 8,
    "ap": 0,
-   "s": 1.97
+   "s": 4.18
   },
   "soc_ugc_ideas": {
    "ok": true,
@@ -678,7 +694,7 @@
    "h": 0,
    "a": 1,
    "ap": 0,
-   "s": 0.03
+   "s": 0.01
   },
   "soc_youtube_seo": {
    "ok": true,
@@ -726,7 +742,7 @@
    "h": 317,
    "a": 1,
    "ap": 0,
-   "s": 0.03
+   "s": 0.22
   },
   "tribu_cross_sell_ciudad_plan": {
    "ok": true,
@@ -750,7 +766,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.09
+   "s": 0.39
   },
   "tribu_hubs_adultas_propuesta": {
    "ok": true,
@@ -758,7 +774,7 @@
    "h": 56,
    "a": 1,
    "ap": 0,
-   "s": 0.08
+   "s": 0.14
   },
   "tribu_invitar_amigos": {
    "ok": true,
@@ -774,7 +790,7 @@
    "h": 0,
    "a": 6,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "tribu_plan_semilla": {
    "ok": true,
@@ -790,7 +806,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.02
+   "s": 0.18
   },
   "tribu_reglas_comunidad_cobertura": {
    "ok": true,
@@ -798,7 +814,7 @@
    "h": 1,
    "a": 1,
    "ap": 0,
-   "s": 0.01
+   "s": 0.03
   },
   "tribu_rompehielos": {
    "ok": true,
@@ -814,7 +830,7 @@
    "h": 8,
    "a": 1,
    "ap": 0,
-   "s": 0.04
+   "s": 0.0
   },
   "tribu_telegram_ciudades": {
    "ok": true,
@@ -830,7 +846,7 @@
    "h": 27,
    "a": 1,
    "ap": 0,
-   "s": 0.0
+   "s": 0.01
   },
   "web_ancho_completo": {
    "ok": true,
@@ -846,7 +862,7 @@
    "h": 0,
    "a": 0,
    "ap": 0,
-   "s": 0.03
+   "s": 0.02
   },
   "web_logo_marca": {
    "ok": true,
@@ -854,7 +870,7 @@
    "h": 154,
    "a": 1,
    "ap": 0,
-   "s": 0.52
+   "s": 0.2
   }
  }
 }

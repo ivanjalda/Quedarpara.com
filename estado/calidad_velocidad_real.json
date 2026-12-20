@@ -1,11 +1,11 @@
 {
  "motor": "calidad_velocidad_real",
  "firma": "— Leña, Calidad tecnica de RealTribu",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-20",
  "resultado": {
   "paginas": {
    "https://realtribu.com/": {
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-20",
     "error": "HTTP 429"
    },
    "https://realtribu.com/ciudades/": {
@@ -26,6 +26,14 @@
    },
    "https://realtribu.com/planes/desconocidos.html": {
     "fecha": "2026-12-13",
+    "error": "HTTP 429"
+   },
+   "https://realtribu.com/planes/fiesta.html": {
+    "fecha": "2026-12-20",
+    "error": "HTTP 429"
+   },
+   "https://realtribu.com/planes/brunch.html": {
+    "fecha": "2026-12-20",
     "error": "HTTP 429"
    }
   },

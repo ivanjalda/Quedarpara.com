@@ -1,8 +1,8 @@
 # Informe diario al Director — RealTribu
 
-**Fecha:** 2026-12-19 · **De:** equipo Fogata · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
+**Fecha:** 2026-12-20 · **De:** equipo Fogata · **Para:** ALTAIR (Direccion de Producto, Contenido y Portafolio) → SIRIUS (CEO) → dueno
 
-**Motores:** 135 en el marco nuevo (98 de ventas y captacion) + 15 scripts existentes = **150** · ejecutados hoy: 105, con fallo: 0
+**Motores:** 135 en el marco nuevo (98 de ventas y captacion) + 15 scripts existentes = **150** · ejecutados hoy: 107, con fallo: 0
 
 ## 1. Ventas y clientes nuevos
 - paginas publicadas: **603**
@@ -13,7 +13,7 @@
 2. Preparar contenido para Despues de Navidad: nuevos objetivos de ano (2026-12-26) _(motor cro_estacional)_
 3. Mostrar junto al boton de pago: devolucion _(motor cro_friccion_checkout)_
 4. Crear pagina de aterrizaje para facebook _(motor cro_landings_canal)_
-5. Decidir estructura de planes (propuesta cro_paquetes) _(motor cro_paquetes)_
+5. Decidir si se activa el aviso de salida en las paginas mas vistas _(motor cro_popup_salida)_
 
 ## 3. Aplicado hoy en la web (solo cambios seguros que pasaron la puerta de calidad)
 - Archivos cambiados: **1**; revertidos por la puerta de calidad: **0**
@@ -29,7 +29,7 @@ Todo lo que redacte una IA de respaldo lo revisa Claude antes de publicarse.
 - Token de Meta para publicar y medir viralidad.
 
 ## 6. Salud de los motores
-- Ejecutados hoy: **105**, con fallo: **0**
+- Ejecutados hoy: **107**, con fallo: **0**
 - Tiempo total: 10 s · IA usada: {'groq': 3}
 - Aprendizaje: 132 motores puntuados, confianza media; menos utiles: calidad_contraste, calidad_enlaces_externos, calidad_velocidad_real, com_asistente_cobertura, cro_formularios_friccion, cro_precios_coherencia
 
