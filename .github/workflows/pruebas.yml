@@ -25,6 +25,10 @@ jobs:
         env:
           FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
         run: PYTHONPATH=scripts python3 -u scripts/diseno.py
+      - name: Motor de competencia (Meetup, Timeleft, Bumble For Friends)
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+        run: PYTHONPATH=scripts python3 -u scripts/competencia.py || true
       - name: Motor de psicologia
         env:
           FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
