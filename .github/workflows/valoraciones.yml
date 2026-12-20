@@ -1,0 +1,24 @@
+name: Motor de valoraciones
+
+# Cada dia: nota media de las quedadas y aviso al dueño de las de 1-2 estrellas.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "3 18 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: pip install -q firebase-admin
+      - name: Resumir valoraciones
+        env:
+          FIREBASE_CUENTA: ${{ secrets.FIREBASE_CUENTA }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: PYTHONPATH=scripts python3 -u scripts/valoraciones.py
