@@ -3,7 +3,7 @@
  "repo": "Quedarpara.com",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-20T17:13:33+00:00",
+ "actualizado": "2026-12-20T21:29:15+00:00",
  "dominio": "realtribu.com",
  "web": {
   "responde": true,
@@ -77,14 +77,39 @@
   ]
  },
  "ejecuciones": {
+  "relaciones.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T20:34:17Z",
+   "fallos_recientes": 0
+  },
   "soporte.yml": {
    "resultado": "success",
-   "fecha": "2026-12-20T16:08:30Z",
+   "fecha": "2026-12-20T20:03:28Z",
    "fallos_recientes": 0
   },
   "telegram.yml": {
    "resultado": "success",
-   "fecha": "2026-12-20T15:48:56Z",
+   "fecha": "2026-12-20T19:39:14Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T19:36:11Z",
+   "fallos_recientes": 0
+  },
+  "premium.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T18:37:38Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T17:26:55Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-20T17:13:40Z",
    "fallos_recientes": 0
   },
   "c16-seo-diario.yml": {
@@ -92,24 +117,9 @@
    "fecha": "2026-12-20T15:27:30Z",
    "fallos_recientes": 0
   },
-  "premium.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-20T13:33:53Z",
-   "fallos_recientes": 0
-  },
   "gestion.yml": {
    "resultado": "success",
    "fecha": "2026-12-20T12:53:13Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-20T12:52:53Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-20T12:00:21Z",
    "fallos_recientes": 0
   },
   "asistente.yml": {
@@ -130,16 +140,6 @@
   "c16-viralidad.yml": {
    "resultado": "success",
    "fecha": "2026-12-20T10:18:55Z",
-   "fallos_recientes": 0
-  },
-  "relaciones.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T20:14:21Z",
-   "fallos_recientes": 0
-  },
-  "motores80.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T17:13:06Z",
    "fallos_recientes": 0
   }
  },
