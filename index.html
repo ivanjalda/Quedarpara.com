@@ -30,7 +30,68 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-[{"@context":"https://schema.org","@type":"Organization","name":"RealTribu","url":"https://realtribu.com/","logo":"https://realtribu.com/logo-512.png","email":"hola@realtribu.com","slogan":"Gente real. Planes reales.","areaServed":["ES","US"],"parentOrganization":{"@type":"Organization","name":"Community16 LLC","address":{"@type":"PostalAddress","streetAddress":"500 4th St NW, Suite 102 #1327","addressLocality":"Albuquerque","addressRegion":"NM","postalCode":"87102","addressCountry":"US"},"telephone":"+1 505 437 5675"}},{"@context":"https://schema.org","@type":"WebSite","name":"RealTribu","url":"https://realtribu.com/","inLanguage":["es","en"]}]
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "RealTribu",
+    "url": "https://realtribu.com/",
+    "logo": "https://realtribu.com/logo-512.png",
+    "email": "hola@realtribu.com",
+    "slogan": "Gente real. Planes reales.",
+    "areaServed": ["ES", "US"],
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Community16 LLC",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "500 4th St NW, Suite 102 #1327",
+        "addressLocality": "Albuquerque",
+        "addressRegion": "NM",
+        "postalCode": "87102",
+        "addressCountry": "US"
+      },
+      "telephone": "+1 505 437 5675"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "RealTribu",
+    "url": "https://realtribu.com/",
+    "inLanguage": ["es", "en"]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Es gratis RealTribu?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Crear tu perfil, la sección Deportes, los Grupos de apoyo, el chat privado y los avisos en Telegram son gratis. Premium cuesta 5 € al mes y desbloquea todas las secciones."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿En qué países funciona RealTribu?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En 51 países, entre ellos España, Estados Unidos, México, Argentina, Colombia y el resto de Latinoamérica y Europa."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Es seguro RealTribu?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Solo para mayores de 18, con chats privados entre dos personas, bloqueo y denuncia con un toque y ubicación siempre aproximada."
+        }
+      }
+    ]
+  }
+]
 </script>
 <style>
 :root{
@@ -259,7 +320,6 @@ footer a:hover{color:var(--txt)}
 @media(max-width:640px){#bPro{display:none}.selpais{max-width:92px;padding:8px 10px}.actions{gap:6px}.actions .btn{padding:8px 11px;font-size:14px}.top .logo span{font-size:19px}.oferta{font-size:14px}.oferta span{border-radius:14px}}
 .lema{display:inline-block;margin-bottom:14px;padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-weight:600;font-size:14px;letter-spacing:.3px;color:var(--gold)}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es gratis RealTribu?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Crear tu perfil, la sección Deportes, los Grupos de apoyo, el chat privado y los avisos en Telegram son gratis. Premium cuesta 5 € al mes y desbloquea todas las secciones."}}, {"@type": "Question", "name": "¿En qué países funciona RealTribu?", "acceptedAnswer": {"@type": "Answer", "text": "En 51 países, entre ellos España, Estados Unidos, México, Argentina, Colombia y el resto de Latinoamérica y Europa."}}, {"@type": "Question", "name": "¿Es seguro RealTribu?", "acceptedAnswer": {"@type": "Answer", "text": "Solo para mayores de 18, con chats privados entre dos personas, bloqueo y denuncia con un toque y ubicación siempre aproximada."}}]}</script>
 </head>
 <body>
 
@@ -421,9 +481,6 @@ footer a:hover{color:var(--txt)}
   <div class="msgs" id="chatMsgs"></div>
   <div class="escribir"><input id="chatTxt" maxlength="1000" data-i18n-ph="ph_msg" placeholder="Escribe un mensaje…" onkeydown="if(event.key==='Enter')enviarMsg()"><button class="btn btn-main" onclick="enviarMsg()">➤</button></div>
 </div></div>
-
-<!-- Atención al cliente automática -->
-<!-- Asistente virtual Tribu (asistente.js) -->
 
 <!-- Nueva quedada -->
 <div class="modal" id="mQuedada"><div class="box">
