@@ -118,5 +118,15 @@
   "hora": "14",
   "pregunta": "si",
   "metricas": {}
+ },
+ {
+  "id": "2026-12-21-cineairelibre",
+  "fecha": "2026-12-21",
+  "plan": "cineairelibre",
+  "gancho": "directo",
+  "formato": "video",
+  "hora": "17",
+  "pregunta": "no",
+  "metricas": {}
  }
 ]
